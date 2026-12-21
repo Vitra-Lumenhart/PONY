@@ -1,0 +1,17 @@
+quantity,unit,method,value,uncertainty,source_revision,status
+front_to_rear_hip_axis_spacing,mm,calipers/pivot survey,,,,unmeasured
+left_to_right_hip_axis_spacing,mm,calipers/pivot survey,,,,unmeasured
+joint_axis_12,unit_vector,pose survey per named joint,,,,unmeasured
+servo_zero_12,deg,nonpowered mechanical reference,,,,unmeasured
+chest_LED_00_to_10_center,mm,per-emitter body-frame survey,,,,unmeasured
+chest_LED_00_to_10_normal,unit_vector,per-emitter optical axis survey,,,,unmeasured
+HAT_LED_00_to_04_center_normal,mixed,per-emitter survey,,,,unmeasured
+Pi_LED_00_to_01_center_normal,mixed,board-specific survey,,,,unmeasured
+camera_fx_fy_cx_cy,pixels,calibration target,,,,unmeasured
+camera_distortion,coefficients,calibration target,,,,unmeasured
+camera_mount_transform,SE3,extrinsic calibration,,,,unmeasured
+IMU_mount_transform,SE3,mechanical/6-face orientation survey,,,,unmeasured
+IMU_gyro_bias,dps,stationary repeated temperature sessions,,,,unmeasured
+IMU_rate,Hz,monotonic timestamp logs,,,,unmeasured
+antenna_mount_transform,SE3,board and physical survey,,,,unmeasured
+RF_anchor_fingerprint,dBm,consented fixed geometry repeated sessions,,,,unmeasured

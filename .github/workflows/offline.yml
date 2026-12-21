@@ -1,0 +1,19 @@
+name: Offline validation
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: make check
+      - name: Reproduce optical study from the two archives
+        run: |
+          python3 optics/r002/calibration_sequence.py
+          python3 optics/r002/compare.py
+          python3 tools/compare_view.py
+          git diff --exit-code -- optics/r002/*.json docs/chest-projection.svg
