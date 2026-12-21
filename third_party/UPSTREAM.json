@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "mode": "selected exact-file snapshots, not upstream Git history",
+  "sources": [
+    {
+      "directory": "joel_pidog_ros2",
+      "repository": "https://github.com/Joel-Baptista/pidog_ros2",
+      "commit": "1e207df947c814a96358539da2b98d189b2f0d2e",
+      "license": "MIT (repository and pidog_description)",
+      "files": {
+        "LICENSE": "f4ca9322162a4fc5675cbaa49240612da08731e0",
+        "README.md": "eee4b9faf7ab71723886918216495e51b2f5d527",
+        "pidog_description/LICENSE": "30e8e2ece557688ae98a9f6f0e1b4cf450a85ae2",
+        "pidog_description/meshes/acrylic.dae": "6723b668ca06f9a52854a9826728375e73fc3fd9",
+        "pidog_description/meshes/body.dae": "b14a022593678f990d556195d92fd1583d626ac7",
+        "pidog_description/meshes/eyes.dae": "5d8770f2d41d6867c92a18486eaeef2f904701e3",
+        "pidog_description/meshes/head.dae": "8bf73b1968eef1769c0bc1668f2e80150dce5518",
+        "pidog_description/meshes/leg_a.dae": "252f16c0ae598d7efc85eba78e499f5fff9ca31e",
+        "pidog_description/meshes/leg_b.dae": "c4b2c6ff2650b27daf7260dde468e56283c1fb6f",
+        "pidog_description/meshes/motor.dae": "0bcff0a7665632dd85758ebbcb178484ce3e525a",
+        "pidog_description/meshes/neck1.dae": "73e5aa23363f6c158212e707b59ae276623dd6de",
+        "pidog_description/meshes/neck2.dae": "9f53d95c6e10bbe1492c044e2e4283cd473dfffa",
+        "pidog_description/meshes/neck3.dae": "107183bc786363d7f7f6c02cdb498d8b55560b9e",
+        "pidog_description/meshes/tail.dae": "eff4381c3312d10881aa6750a636800d025aeeb5",
+        "pidog_description/resource/get_center.blend": "a02c444a43679f7e270aa01976831b0680ca52b8",
+        "pidog_description/urdf/pidog.urdf": "1698d27907fd60f91286cb5581d8e863b6ea7ea9"
+      }
+    },
+    {
+      "directory": "xio_fusion",
+      "repository": "https://github.com/xioTechnologies/Fusion",
+      "commit": "1c688c3e924e22b3173c4475b334a9f2cf48f551",
+      "license": "MIT",
+      "files": {
+        "Fusion/CMakeLists.txt": "5c3c7a1bcbec353da0409ba20c2031a26b6c82db",
+        "Fusion/Fusion.h": "0a80277714b6d3d00a874833652fb53317fb701d",
+        "Fusion/FusionAhrs.c": "8cab6d622b370e47e7b1f9935287e8cb4a219792",
+        "Fusion/FusionAhrs.h": "09e09df0186305bdf2ac47291fbebc2a98bbc909",
+        "Fusion/FusionBias.c": "65097933ed2c81e4528597d1132a115bae8f0ccc",
+        "Fusion/FusionBias.h": "3f130177fac74882a5dfef366af2090b1eb3c122",
+        "Fusion/FusionCompass.c": "aef0c3b9fd62be503d42ade7528b819a2b4007b2",
+        "Fusion/FusionCompass.h": "74f166985532e0e58adfb37cb421e166c1e795ea",
+        "Fusion/FusionConfig.h": "4f0304af7a8f0071573d8539fa78bacda848db33",
+        "Fusion/FusionConvention.c": "12b00779ed3a9e6d76175196899b107f46634758",
+        "Fusion/FusionConvention.h": "0e1c47ce4018a621100452b8a3825b3f581d1fb2",
+        "Fusion/FusionInline.h": "0a51e4f3e0abee90db5b13c0bffe2783206fd58f",
+        "Fusion/FusionMath.h": "d33103b4ea8dbcb1af7e20752d8ae7a47c3fd17b",
+        "Fusion/FusionModel.h": "2d307c7544387ebf62f150dcd90e73e3480a6b31",
+        "Fusion/FusionRemap.c": "f4db09ee35aedcc34f3b19dbb2756f98352fb0b7",
+        "Fusion/FusionRemap.h": "7135254ab997c9312e13df2800ed05e813a457dd",
+        "LICENSE.md": "e9b84dece5fc3de3f652a8a51756ec84191813bf",
+        "README.md": "730c47972bcaaedc793b5a5c8199dee101328736"
+      }
+    }
+  ]
+}
