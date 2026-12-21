@@ -1,0 +1,501 @@
+{
+  "status": "synthetic_uncalibrated",
+  "view_id": 3,
+  "basis": [
+    {
+      "emitter": "RGB chest candidate 01",
+      "channel": "R",
+      "xy_norm": [
+        0.053077,
+        0.373964
+      ],
+      "blur_px_reference": 17.210266,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        1.894155,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 01",
+      "channel": "G",
+      "xy_norm": [
+        0.053077,
+        0.373964
+      ],
+      "blur_px_reference": 17.210266,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        1.894155,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 01",
+      "channel": "B",
+      "xy_norm": [
+        0.053077,
+        0.373964
+      ],
+      "blur_px_reference": 17.210266,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        1.894155
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 02",
+      "channel": "R",
+      "xy_norm": [
+        0.063173,
+        0.367388
+      ],
+      "blur_px_reference": 17.521359,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        1.974386,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 02",
+      "channel": "G",
+      "xy_norm": [
+        0.063173,
+        0.367388
+      ],
+      "blur_px_reference": 17.521359,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        1.974386,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 02",
+      "channel": "B",
+      "xy_norm": [
+        0.063173,
+        0.367388
+      ],
+      "blur_px_reference": 17.521359,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        1.974386
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 03",
+      "channel": "R",
+      "xy_norm": [
+        0.073536,
+        0.360639
+      ],
+      "blur_px_reference": 17.840653,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        2.059057,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 03",
+      "channel": "G",
+      "xy_norm": [
+        0.073536,
+        0.360639
+      ],
+      "blur_px_reference": 17.840653,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        2.059057,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 03",
+      "channel": "B",
+      "xy_norm": [
+        0.073536,
+        0.360639
+      ],
+      "blur_px_reference": 17.840653,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        2.059057
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 04",
+      "channel": "R",
+      "xy_norm": [
+        0.084175,
+        0.353709
+      ],
+      "blur_px_reference": 18.168448,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        2.148465,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 04",
+      "channel": "G",
+      "xy_norm": [
+        0.084175,
+        0.353709
+      ],
+      "blur_px_reference": 18.168448,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        2.148465,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 04",
+      "channel": "B",
+      "xy_norm": [
+        0.084175,
+        0.353709
+      ],
+      "blur_px_reference": 18.168448,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        2.148465
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 05",
+      "channel": "R",
+      "xy_norm": [
+        0.095102,
+        0.346592
+      ],
+      "blur_px_reference": 18.505063,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        2.242934,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 05",
+      "channel": "G",
+      "xy_norm": [
+        0.095102,
+        0.346592
+      ],
+      "blur_px_reference": 18.505063,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        2.242934,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 05",
+      "channel": "B",
+      "xy_norm": [
+        0.095102,
+        0.346592
+      ],
+      "blur_px_reference": 18.505063,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        2.242934
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 06",
+      "channel": "R",
+      "xy_norm": [
+        0.106328,
+        0.33928
+      ],
+      "blur_px_reference": 18.850824,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        2.342811,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 06",
+      "channel": "G",
+      "xy_norm": [
+        0.106328,
+        0.33928
+      ],
+      "blur_px_reference": 18.850824,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        2.342811,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 06",
+      "channel": "B",
+      "xy_norm": [
+        0.106328,
+        0.33928
+      ],
+      "blur_px_reference": 18.850824,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        2.342811
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 07",
+      "channel": "R",
+      "xy_norm": [
+        0.117867,
+        0.331765
+      ],
+      "blur_px_reference": 19.206073,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        2.448473,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 07",
+      "channel": "G",
+      "xy_norm": [
+        0.117867,
+        0.331765
+      ],
+      "blur_px_reference": 19.206073,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        2.448473,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 07",
+      "channel": "B",
+      "xy_norm": [
+        0.117867,
+        0.331765
+      ],
+      "blur_px_reference": 19.206073,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        2.448473
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 08",
+      "channel": "R",
+      "xy_norm": [
+        0.129731,
+        0.324038
+      ],
+      "blur_px_reference": 19.571167,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        2.560325,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 08",
+      "channel": "G",
+      "xy_norm": [
+        0.129731,
+        0.324038
+      ],
+      "blur_px_reference": 19.571167,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        2.560325,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 08",
+      "channel": "B",
+      "xy_norm": [
+        0.129731,
+        0.324038
+      ],
+      "blur_px_reference": 19.571167,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        2.560325
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 09",
+      "channel": "R",
+      "xy_norm": [
+        0.141934,
+        0.316089
+      ],
+      "blur_px_reference": 19.946477,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        2.678806,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 09",
+      "channel": "G",
+      "xy_norm": [
+        0.141934,
+        0.316089
+      ],
+      "blur_px_reference": 19.946477,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        2.678806,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 09",
+      "channel": "B",
+      "xy_norm": [
+        0.141934,
+        0.316089
+      ],
+      "blur_px_reference": 19.946477,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        2.678806
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 10",
+      "channel": "R",
+      "xy_norm": [
+        0.154492,
+        0.307911
+      ],
+      "blur_px_reference": 20.332396,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        2.80439,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 10",
+      "channel": "G",
+      "xy_norm": [
+        0.154492,
+        0.307911
+      ],
+      "blur_px_reference": 20.332396,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        2.80439,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 10",
+      "channel": "B",
+      "xy_norm": [
+        0.154492,
+        0.307911
+      ],
+      "blur_px_reference": 20.332396,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        2.80439
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 11",
+      "channel": "R",
+      "xy_norm": [
+        0.167419,
+        0.299491
+      ],
+      "blur_px_reference": 20.729327,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        2.93759,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 11",
+      "channel": "G",
+      "xy_norm": [
+        0.167419,
+        0.299491
+      ],
+      "blur_px_reference": 20.729327,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        2.93759,
+        0.0
+      ]
+    },
+    {
+      "emitter": "RGB chest candidate 11",
+      "channel": "B",
+      "xy_norm": [
+        0.167419,
+        0.299491
+      ],
+      "blur_px_reference": 20.729327,
+      "visibility": "visible",
+      "sensor_rgb_per_unit": [
+        0.0,
+        0.0,
+        2.93759
+      ]
+    }
+  ]
+}
