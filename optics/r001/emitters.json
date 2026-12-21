@@ -1,0 +1,398 @@
+[
+  {
+    "id": "RGB chest candidate 01",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      -28.0,
+      0
+    ],
+    "world_m": [
+      0.07720000296831131,
+      -0.0279999990016222,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "RGB chest candidate 02",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      -22.4,
+      0
+    ],
+    "world_m": [
+      0.07720000296831131,
+      -0.02239999920129776,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "RGB chest candidate 03",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      -16.799999999999997,
+      0
+    ],
+    "world_m": [
+      0.07720000296831131,
+      -0.01679999753832817,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "RGB chest candidate 04",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      -11.2,
+      0
+    ],
+    "world_m": [
+      0.07719999551773071,
+      -0.01119999960064888,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "RGB chest candidate 05",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      -5.6,
+      0
+    ],
+    "world_m": [
+      0.07719999551773071,
+      -0.00559999980032444,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "RGB chest candidate 06",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      0.0,
+      0
+    ],
+    "world_m": [
+      0.07719999551773071,
+      0.0,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "RGB chest candidate 07",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      5.6,
+      0
+    ],
+    "world_m": [
+      0.07719999551773071,
+      0.00559999980032444,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "RGB chest candidate 08",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      11.2,
+      0
+    ],
+    "world_m": [
+      0.07719999551773071,
+      0.01119999960064888,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "RGB chest candidate 09",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      16.799999999999997,
+      0
+    ],
+    "world_m": [
+      0.07719999551773071,
+      0.01679999753832817,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "RGB chest candidate 10",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      22.4,
+      0
+    ],
+    "world_m": [
+      0.07719999551773071,
+      0.02239999920129776,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "RGB chest candidate 11",
+    "group": "chest",
+    "link": "base_link",
+    "candidate_local_mm": [
+      77.2,
+      28.0,
+      0
+    ],
+    "world_m": [
+      0.07719999551773071,
+      0.0279999990016222,
+      0.08800000697374344
+    ],
+    "normal": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "status": "unmeasured",
+    "material": "RGB sample cyan"
+  },
+  {
+    "id": "HAT CHG candidate",
+    "group": "hat",
+    "link": "base_link",
+    "candidate_local_mm": [
+      32,
+      -22,
+      50.4
+    ],
+    "world_m": [
+      0.03199999779462814,
+      -0.02199999988079071,
+      0.13840001821517944
+    ],
+    "normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "status": "unmeasured",
+    "material": "RED provisional"
+  },
+  {
+    "id": "HAT PWR candidate",
+    "group": "hat",
+    "link": "base_link",
+    "candidate_local_mm": [
+      26,
+      -22,
+      50.4
+    ],
+    "world_m": [
+      0.026000000536441803,
+      -0.02199999988079071,
+      0.13840001821517944
+    ],
+    "normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "status": "unmeasured",
+    "material": "GREEN provisional"
+  },
+  {
+    "id": "HAT BAT1 candidate",
+    "group": "hat",
+    "link": "base_link",
+    "candidate_local_mm": [
+      20,
+      -22,
+      50.4
+    ],
+    "world_m": [
+      0.020000003278255463,
+      -0.02199999988079071,
+      0.13840001821517944
+    ],
+    "normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "status": "unmeasured",
+    "material": "GREEN provisional"
+  },
+  {
+    "id": "HAT BAT2 candidate",
+    "group": "hat",
+    "link": "base_link",
+    "candidate_local_mm": [
+      16,
+      -22,
+      50.4
+    ],
+    "world_m": [
+      0.01600000262260437,
+      -0.02199999988079071,
+      0.13840001821517944
+    ],
+    "normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "status": "unmeasured",
+    "material": "GREEN provisional"
+  },
+  {
+    "id": "HAT USER candidate",
+    "group": "hat",
+    "link": "base_link",
+    "candidate_local_mm": [
+      -2,
+      19,
+      50.4
+    ],
+    "world_m": [
+      -0.001999998465180397,
+      0.01899999938905239,
+      0.13840001821517944
+    ],
+    "normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "status": "unmeasured",
+    "material": "RED provisional"
+  },
+  {
+    "id": "Pi PWR candidate",
+    "group": "pi",
+    "link": "base_link",
+    "candidate_local_mm": [
+      -37,
+      -25,
+      30.2
+    ],
+    "world_m": [
+      -0.03699999302625656,
+      -0.02499999850988388,
+      0.11820001155138016
+    ],
+    "normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "status": "unmeasured",
+    "material": "RED provisional"
+  },
+  {
+    "id": "Pi ACT candidate",
+    "group": "pi",
+    "link": "base_link",
+    "candidate_local_mm": [
+      -34,
+      -25,
+      30.2
+    ],
+    "world_m": [
+      -0.03399999439716339,
+      -0.02499999850988388,
+      0.11820001155138016
+    ],
+    "normal": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "status": "unmeasured",
+    "material": "GREEN provisional"
+  }
+]

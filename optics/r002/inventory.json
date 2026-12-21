@@ -1,0 +1,214 @@
+{
+  "known_candidates": [
+    {
+      "id": "RGB chest candidate 01",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "RGB chest candidate 02",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "RGB chest candidate 03",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "RGB chest candidate 04",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "RGB chest candidate 05",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "RGB chest candidate 06",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "RGB chest candidate 07",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "RGB chest candidate 08",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "RGB chest candidate 09",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "RGB chest candidate 10",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "RGB chest candidate 11",
+      "basis": [
+        "R",
+        "G",
+        "B"
+      ],
+      "role": "active",
+      "confidence": "11 documented; physical order and coordinates pending",
+      "adapter": "RGBStrip.display"
+    },
+    {
+      "id": "HAT CHG candidate",
+      "basis": [
+        "native spectrum unknown"
+      ],
+      "role": "passive_status",
+      "confidence": "documented HAT V5 indicator; coordinate/spectrum unmeasured",
+      "adapter": "observe only"
+    },
+    {
+      "id": "HAT PWR candidate",
+      "basis": [
+        "native spectrum unknown"
+      ],
+      "role": "passive_status",
+      "confidence": "documented HAT V5 indicator; coordinate/spectrum unmeasured",
+      "adapter": "observe only"
+    },
+    {
+      "id": "HAT BAT1 candidate",
+      "basis": [
+        "native spectrum unknown"
+      ],
+      "role": "passive_status",
+      "confidence": "documented HAT V5 indicator; coordinate/spectrum unmeasured",
+      "adapter": "observe only"
+    },
+    {
+      "id": "HAT BAT2 candidate",
+      "basis": [
+        "native spectrum unknown"
+      ],
+      "role": "passive_status",
+      "confidence": "documented HAT V5 indicator; coordinate/spectrum unmeasured",
+      "adapter": "observe only"
+    },
+    {
+      "id": "HAT USER candidate",
+      "basis": [
+        "native spectrum unknown"
+      ],
+      "role": "optional_active",
+      "confidence": "documented HAT V5 indicator; coordinate/spectrum unmeasured",
+      "adapter": "qualified BCM26 polarity"
+    },
+    {
+      "id": "Pi PWR candidate",
+      "basis": [
+        "native spectrum unknown"
+      ],
+      "role": "passive_status",
+      "confidence": "Pi4 onboard LEDs; Ethernet positions and colors are hypotheses",
+      "adapter": "observe only"
+    },
+    {
+      "id": "Pi ACT candidate",
+      "basis": [
+        "native spectrum unknown"
+      ],
+      "role": "optional_active",
+      "confidence": "Pi4 onboard LEDs; Ethernet positions and colors are hypotheses",
+      "adapter": "explicit qualified ACT sysfs only"
+    },
+    {
+      "id": "Pi ETH LINK candidate",
+      "basis": [
+        "native spectrum unknown"
+      ],
+      "role": "passive_status",
+      "confidence": "Pi4 onboard LEDs; Ethernet positions and colors are hypotheses",
+      "adapter": "observe only"
+    },
+    {
+      "id": "Pi ETH ACT candidate",
+      "basis": [
+        "native spectrum unknown"
+      ],
+      "role": "passive_status",
+      "confidence": "Pi4 onboard LEDs; Ethernet positions and colors are hypotheses",
+      "adapter": "observe only"
+    }
+  ],
+  "unlocated_candidates": [
+    "camera module indicator if present",
+    "touch module indicator if present",
+    "IMU module indicator if present",
+    "sound module indicator if present",
+    "any board-revision-specific emitters or light pipes"
+  ],
+  "policy": "survey all installed boards; no assumption that unlocated modules have an LED; observe only until identified"
+}

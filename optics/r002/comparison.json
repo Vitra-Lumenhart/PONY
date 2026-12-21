@@ -1,0 +1,187 @@
+{
+  "note": "Synthetic paired study, estimated geometry, same camera draws. Not actual detector performance.",
+  "views": 4096,
+  "common_rows": 73728,
+  "r002_rows": 81920,
+  "r001_state_counts": {
+    "out_of_frame": 3743,
+    "backface": 38058,
+    "visible": 20129,
+    "occluded": 11798
+  },
+  "r002_common_state_counts": {
+    "out_of_frame": 3554,
+    "backface": 37483,
+    "visible": 22836,
+    "occluded": 9855
+  },
+  "r002_new_ethernet_states": {
+    "out_of_frame": 257,
+    "visible": 2600,
+    "backface": 4189,
+    "occluded": 1146
+  },
+  "changed_classifications": 7149,
+  "chest_changed_classifications": 7149,
+  "paired_classifications": [
+    {
+      "r001": "backface",
+      "r002": "backface",
+      "n": 34520
+    },
+    {
+      "r001": "backface",
+      "r002": "occluded",
+      "n": 754
+    },
+    {
+      "r001": "backface",
+      "r002": "out_of_frame",
+      "n": 1
+    },
+    {
+      "r001": "backface",
+      "r002": "visible",
+      "n": 2783
+    },
+    {
+      "r001": "occluded",
+      "r002": "backface",
+      "n": 2297
+    },
+    {
+      "r001": "occluded",
+      "r002": "occluded",
+      "n": 9015
+    },
+    {
+      "r001": "occluded",
+      "r002": "visible",
+      "n": 486
+    },
+    {
+      "r001": "out_of_frame",
+      "r002": "backface",
+      "n": 96
+    },
+    {
+      "r001": "out_of_frame",
+      "r002": "occluded",
+      "n": 18
+    },
+    {
+      "r001": "out_of_frame",
+      "r002": "out_of_frame",
+      "n": 3553
+    },
+    {
+      "r001": "out_of_frame",
+      "r002": "visible",
+      "n": 76
+    },
+    {
+      "r001": "visible",
+      "r002": "backface",
+      "n": 570
+    },
+    {
+      "r001": "visible",
+      "r002": "occluded",
+      "n": 68
+    },
+    {
+      "r001": "visible",
+      "r002": "visible",
+      "n": 19491
+    }
+  ],
+  "chest_classifications": [
+    {
+      "r001": "backface",
+      "r002": "backface",
+      "n": 19619
+    },
+    {
+      "r001": "backface",
+      "r002": "occluded",
+      "n": 754
+    },
+    {
+      "r001": "backface",
+      "r002": "out_of_frame",
+      "n": 1
+    },
+    {
+      "r001": "backface",
+      "r002": "visible",
+      "n": 2783
+    },
+    {
+      "r001": "occluded",
+      "r002": "backface",
+      "n": 2297
+    },
+    {
+      "r001": "occluded",
+      "r002": "occluded",
+      "n": 4026
+    },
+    {
+      "r001": "occluded",
+      "r002": "visible",
+      "n": 486
+    },
+    {
+      "r001": "out_of_frame",
+      "r002": "backface",
+      "n": 96
+    },
+    {
+      "r001": "out_of_frame",
+      "r002": "occluded",
+      "n": 18
+    },
+    {
+      "r001": "out_of_frame",
+      "r002": "out_of_frame",
+      "n": 2827
+    },
+    {
+      "r001": "out_of_frame",
+      "r002": "visible",
+      "n": 76
+    },
+    {
+      "r001": "visible",
+      "r002": "backface",
+      "n": 570
+    },
+    {
+      "r001": "visible",
+      "r002": "occluded",
+      "n": 68
+    },
+    {
+      "r001": "visible",
+      "r002": "visible",
+      "n": 11435
+    }
+  ],
+  "both_visible_projection_shift_all": {
+    "n": 19491,
+    "median_px": 1.7399271046800189,
+    "p95_px": 21.227410962093323,
+    "max_px": 66.01230640176115
+  },
+  "both_visible_projection_shift_chest": {
+    "n": 11435,
+    "median_px": 5.235889616101507,
+    "p95_px": 26.32163735514948,
+    "max_px": 66.01230640176115
+  },
+  "candidate_visibility_by_view": {
+    "at_least_one_chest": 1822,
+    "at_least_four_total_sites": 2866,
+    "chest_and_nonchest": 579
+  }
+}

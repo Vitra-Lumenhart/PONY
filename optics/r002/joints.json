@@ -1,0 +1,194 @@
+[
+  {
+    "name": "fl_hip_joint",
+    "parent": "base_link",
+    "origin_mm": [
+      58.5,
+      49,
+      0
+    ],
+    "axis": "Y",
+    "offset_deg": 0,
+    "limits_deg": [
+      -90,
+      90
+    ],
+    "pin": 2
+  },
+  {
+    "name": "fl_knee_joint",
+    "parent": "fl_hip_joint",
+    "origin_mm": [
+      0,
+      0,
+      -42
+    ],
+    "axis": "Y",
+    "offset_deg": -90,
+    "limits_deg": [
+      -90,
+      90
+    ],
+    "pin": 3
+  },
+  {
+    "name": "fr_hip_joint",
+    "parent": "base_link",
+    "origin_mm": [
+      58.5,
+      -49,
+      0
+    ],
+    "axis": "Y",
+    "offset_deg": 0,
+    "limits_deg": [
+      -90,
+      90
+    ],
+    "pin": 7
+  },
+  {
+    "name": "fr_knee_joint",
+    "parent": "fr_hip_joint",
+    "origin_mm": [
+      0,
+      0,
+      -42
+    ],
+    "axis": "Y",
+    "offset_deg": -90,
+    "limits_deg": [
+      -90,
+      90
+    ],
+    "pin": 8
+  },
+  {
+    "name": "hl_hip_joint",
+    "parent": "base_link",
+    "origin_mm": [
+      -58.5,
+      49,
+      0
+    ],
+    "axis": "Y",
+    "offset_deg": 0,
+    "limits_deg": [
+      -90,
+      90
+    ],
+    "pin": 0
+  },
+  {
+    "name": "hl_knee_joint",
+    "parent": "hl_hip_joint",
+    "origin_mm": [
+      0,
+      0,
+      -42
+    ],
+    "axis": "Y",
+    "offset_deg": -90,
+    "limits_deg": [
+      -90,
+      90
+    ],
+    "pin": 1
+  },
+  {
+    "name": "hr_hip_joint",
+    "parent": "base_link",
+    "origin_mm": [
+      -58.5,
+      -49,
+      0
+    ],
+    "axis": "Y",
+    "offset_deg": 0,
+    "limits_deg": [
+      -90,
+      90
+    ],
+    "pin": 10
+  },
+  {
+    "name": "hr_knee_joint",
+    "parent": "hr_hip_joint",
+    "origin_mm": [
+      0,
+      0,
+      -42
+    ],
+    "axis": "Y",
+    "offset_deg": -90,
+    "limits_deg": [
+      -90,
+      90
+    ],
+    "pin": 11
+  },
+  {
+    "name": "head_yaw_joint",
+    "parent": "base_link",
+    "origin_mm": [
+      68.5,
+      0,
+      15
+    ],
+    "axis": "Z",
+    "offset_deg": 0,
+    "limits_deg": [
+      -90,
+      90
+    ],
+    "pin": 4
+  },
+  {
+    "name": "head_roll_joint",
+    "parent": "head_yaw_joint",
+    "origin_mm": [
+      0,
+      0,
+      0
+    ],
+    "axis": "X",
+    "offset_deg": 0,
+    "limits_deg": [
+      -70,
+      70
+    ],
+    "pin": 6
+  },
+  {
+    "name": "head_pitch_joint",
+    "parent": "head_roll_joint",
+    "origin_mm": [
+      0,
+      0,
+      0
+    ],
+    "axis": "Y",
+    "offset_deg": 45,
+    "limits_deg": [
+      -45,
+      30
+    ],
+    "pin": 5
+  },
+  {
+    "name": "tail_joint",
+    "parent": "base_link",
+    "origin_mm": [
+      -68.5,
+      0,
+      20
+    ],
+    "axis": "Y",
+    "offset_deg": 0,
+    "limits_deg": [
+      -90,
+      90
+    ],
+    "pin": 9
+  }
+]

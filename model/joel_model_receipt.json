@@ -1,0 +1,327 @@
+{
+  "source_commit": "1e207df947c814a96358539da2b98d189b2f0d2e",
+  "root_link": "body",
+  "link_count": 31,
+  "joint_count": 30,
+  "revolute_count": 12,
+  "unique_mesh_files": 11,
+  "visual_object_count": 31,
+  "triangles_instanced": 46436,
+  "max_fk_error_m_zero": 1.4901161193847656e-08,
+  "max_fk_error_m_mixed": 3.3527612686157227e-08,
+  "hip_crosscheck": [
+    {
+      "joint": "hr_hip_joint",
+      "joel_mm": [
+        -60.0,
+        -40.5,
+        0.0
+      ],
+      "r001_mm": [
+        -58.5,
+        -49,
+        0
+      ],
+      "delta_mm": 8.63134
+    },
+    {
+      "joint": "fr_hip_joint",
+      "joel_mm": [
+        60.0,
+        -40.5,
+        0.0
+      ],
+      "r001_mm": [
+        58.5,
+        -49,
+        0
+      ],
+      "delta_mm": 8.63134
+    },
+    {
+      "joint": "hl_hip_joint",
+      "joel_mm": [
+        -60.0,
+        40.5,
+        0.0
+      ],
+      "r001_mm": [
+        -58.5,
+        49,
+        0
+      ],
+      "delta_mm": 8.63134
+    },
+    {
+      "joint": "fl_hip_joint",
+      "joel_mm": [
+        60.0,
+        40.5,
+        0.0
+      ],
+      "r001_mm": [
+        58.5,
+        49,
+        0
+      ],
+      "delta_mm": 8.63134
+    }
+  ],
+  "upstream_bounds_mm": [
+    [
+      -100.177,
+      -72.516,
+      31.75
+    ],
+    [
+      145.142,
+      72.506,
+      217.313
+    ]
+  ],
+  "candidate_markers": 18,
+  "limits": "source URDF only; geometry and V2 correspondence unverified",
+  "render_pose": "zero-joint reference, not physical standing guarantee",
+  "joint_records": [
+    {
+      "name": "body_to_back_right_leg_b",
+      "parent_link": "body",
+      "child_link": "back_right_leg_b",
+      "bone_parent": "base_link",
+      "pivot_m": [
+        -0.05999999865889549,
+        -0.04049999639391899,
+        0.08799999952316284
+      ],
+      "axis_world": [
+        -0.0007963177049532533,
+        -0.9999993443489075,
+        0.0007962742820382118
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "back_right_leg_b_to_a",
+      "parent_link": "back_right_leg_b",
+      "child_link": "back_right_leg_a",
+      "bone_parent": "body_to_back_right_leg_b",
+      "pivot_m": [
+        -0.060007594525814056,
+        -0.05003741383552551,
+        0.04100758209824562
+      ],
+      "axis_world": [
+        -0.0007963177049532533,
+        -0.9999993443489075,
+        0.0007962742820382118
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "body_to_front_right_leg_b",
+      "parent_link": "body",
+      "child_link": "front_right_leg_b",
+      "bone_parent": "base_link",
+      "pivot_m": [
+        0.05999999865889549,
+        -0.04050000384449959,
+        0.08799999952316284
+      ],
+      "axis_world": [
+        -0.0007963177049532533,
+        -0.9999993443489075,
+        0.0007962742820382118
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "front_right_leg_b_to_a",
+      "parent_link": "front_right_leg_b",
+      "child_link": "front_right_leg_a",
+      "bone_parent": "body_to_front_right_leg_b",
+      "pivot_m": [
+        0.05999240279197693,
+        -0.05003742128610611,
+        0.04100758209824562
+      ],
+      "axis_world": [
+        -0.0007963177049532533,
+        -0.9999993443489075,
+        0.0007962742820382118
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "body_to_back_left_leg_b",
+      "parent_link": "body",
+      "child_link": "back_left_leg_b",
+      "bone_parent": "base_link",
+      "pivot_m": [
+        -0.05999999865889549,
+        0.04050000384449959,
+        0.08799999952316284
+      ],
+      "axis_world": [
+        0.0007963177049532533,
+        0.9999993443489075,
+        0.0007962742820382118
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "back_left_leg_b_to_a",
+      "parent_link": "back_left_leg_b",
+      "child_link": "back_left_leg_a",
+      "bone_parent": "body_to_back_left_leg_b",
+      "pivot_m": [
+        -0.05999240279197693,
+        0.05003742128610611,
+        0.04100758209824562
+      ],
+      "axis_world": [
+        0.0007963177049532533,
+        0.9999993443489075,
+        0.0007962742820382118
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "body_to_front_left_leg_b",
+      "parent_link": "body",
+      "child_link": "front_left_leg_b",
+      "bone_parent": "base_link",
+      "pivot_m": [
+        0.05999999865889549,
+        0.04049999639391899,
+        0.08799999952316284
+      ],
+      "axis_world": [
+        0.0007963177049532533,
+        0.9999993443489075,
+        0.0007962742820382118
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "front_left_leg_b_to_a",
+      "parent_link": "front_left_leg_b",
+      "child_link": "front_left_leg_a",
+      "bone_parent": "body_to_front_left_leg_b",
+      "pivot_m": [
+        0.060007594525814056,
+        0.05003741383552551,
+        0.04100758209824562
+      ],
+      "axis_world": [
+        0.0007963177049532533,
+        0.9999993443489075,
+        0.0007962742820382118
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "motor_8_to_tail",
+      "parent_link": "motor_8",
+      "child_link": "tail",
+      "bone_parent": "base_link",
+      "pivot_m": [
+        -0.07255672663450241,
+        3.171555240655266e-09,
+        0.11265698820352554
+      ],
+      "axis_world": [
+        -0.7070903778076172,
+        3.090790201554228e-08,
+        0.7071231603622437
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "neck1_to_motor_9",
+      "parent_link": "neck1",
+      "child_link": "motor_9",
+      "bone_parent": "base_link",
+      "pivot_m": [
+        0.08745681494474411,
+        0.009999504312872887,
+        0.12060684710741043
+      ],
+      "axis_world": [
+        -4.371213435661048e-08,
+        -1.0,
+        2.1464074961841106e-09
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "neck2_to_motor_10",
+      "parent_link": "neck2",
+      "child_link": "motor_10",
+      "bone_parent": "neck1_to_motor_9",
+      "pivot_m": [
+        0.06545709818601608,
+        0.0004995050840079784,
+        0.11460582166910172
+      ],
+      "axis_world": [
+        -0.9999999403953552,
+        -4.628499300451949e-05,
+        4.628498572856188e-05
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    },
+    {
+      "name": "neck3_to_motor_11",
+      "parent_link": "neck3",
+      "child_link": "motor_11",
+      "bone_parent": "neck2_to_motor_10",
+      "pivot_m": [
+        0.07795882970094681,
+        0.0005000837263651192,
+        0.15210524201393127
+      ],
+      "axis_world": [
+        -4.371395334601402e-08,
+        -1.4699352846037073e-13,
+        0.9999999403953552
+      ],
+      "limits_rad": [
+        -1.57,
+        1.57
+      ]
+    }
+  ]
+}

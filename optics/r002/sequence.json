@@ -1,0 +1,6506 @@
+{
+  "schema": "little-wonder.optical.sequence.v2",
+  "run_type": "simulation plan",
+  "duration_s": 158.9,
+  "frames": [
+    {
+      "frame_id": 0,
+      "label": "initial baseline",
+      "phase": "baseline",
+      "hold_s": 3,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 0
+    },
+    {
+      "frame_id": 1,
+      "label": "chest 01 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 3
+    },
+    {
+      "frame_id": 2,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 4.6
+    },
+    {
+      "frame_id": 3,
+      "label": "chest 01 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 6.2
+    },
+    {
+      "frame_id": 4,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 7.8
+    },
+    {
+      "frame_id": 5,
+      "label": "chest 01 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 9.4
+    },
+    {
+      "frame_id": 6,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 11.0
+    },
+    {
+      "frame_id": 7,
+      "label": "chest 02 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 12.6
+    },
+    {
+      "frame_id": 8,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 14.2
+    },
+    {
+      "frame_id": 9,
+      "label": "chest 02 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 15.8
+    },
+    {
+      "frame_id": 10,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 17.4
+    },
+    {
+      "frame_id": 11,
+      "label": "chest 02 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 19.0
+    },
+    {
+      "frame_id": 12,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 20.6
+    },
+    {
+      "frame_id": 13,
+      "label": "chest 03 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 22.2
+    },
+    {
+      "frame_id": 14,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 23.8
+    },
+    {
+      "frame_id": 15,
+      "label": "chest 03 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 25.4
+    },
+    {
+      "frame_id": 16,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 27.0
+    },
+    {
+      "frame_id": 17,
+      "label": "chest 03 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 28.6
+    },
+    {
+      "frame_id": 18,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 30.2
+    },
+    {
+      "frame_id": 19,
+      "label": "chest 04 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 31.8
+    },
+    {
+      "frame_id": 20,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 33.4
+    },
+    {
+      "frame_id": 21,
+      "label": "chest 04 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 35.0
+    },
+    {
+      "frame_id": 22,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 36.6
+    },
+    {
+      "frame_id": 23,
+      "label": "chest 04 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 38.2
+    },
+    {
+      "frame_id": 24,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 39.8
+    },
+    {
+      "frame_id": 25,
+      "label": "chest 05 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 41.4
+    },
+    {
+      "frame_id": 26,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 43.0
+    },
+    {
+      "frame_id": 27,
+      "label": "chest 05 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 44.6
+    },
+    {
+      "frame_id": 28,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 46.2
+    },
+    {
+      "frame_id": 29,
+      "label": "chest 05 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 47.8
+    },
+    {
+      "frame_id": 30,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 49.4
+    },
+    {
+      "frame_id": 31,
+      "label": "chest 06 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 51.0
+    },
+    {
+      "frame_id": 32,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 52.6
+    },
+    {
+      "frame_id": 33,
+      "label": "chest 06 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 54.2
+    },
+    {
+      "frame_id": 34,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 55.8
+    },
+    {
+      "frame_id": 35,
+      "label": "chest 06 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 57.4
+    },
+    {
+      "frame_id": 36,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 59.0
+    },
+    {
+      "frame_id": 37,
+      "label": "chest 07 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 60.6
+    },
+    {
+      "frame_id": 38,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 62.2
+    },
+    {
+      "frame_id": 39,
+      "label": "chest 07 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 63.8
+    },
+    {
+      "frame_id": 40,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 65.4
+    },
+    {
+      "frame_id": 41,
+      "label": "chest 07 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 67.0
+    },
+    {
+      "frame_id": 42,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 68.6
+    },
+    {
+      "frame_id": 43,
+      "label": "chest 08 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 70.2
+    },
+    {
+      "frame_id": 44,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 71.8
+    },
+    {
+      "frame_id": 45,
+      "label": "chest 08 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 73.4
+    },
+    {
+      "frame_id": 46,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 75.0
+    },
+    {
+      "frame_id": 47,
+      "label": "chest 08 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 76.6
+    },
+    {
+      "frame_id": 48,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 78.2
+    },
+    {
+      "frame_id": 49,
+      "label": "chest 09 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 79.8
+    },
+    {
+      "frame_id": 50,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 81.4
+    },
+    {
+      "frame_id": 51,
+      "label": "chest 09 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 83.0
+    },
+    {
+      "frame_id": 52,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 84.6
+    },
+    {
+      "frame_id": 53,
+      "label": "chest 09 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 86.2
+    },
+    {
+      "frame_id": 54,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 87.8
+    },
+    {
+      "frame_id": 55,
+      "label": "chest 10 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 89.4
+    },
+    {
+      "frame_id": 56,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 91.0
+    },
+    {
+      "frame_id": 57,
+      "label": "chest 10 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 92.6
+    },
+    {
+      "frame_id": 58,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 94.2
+    },
+    {
+      "frame_id": 59,
+      "label": "chest 10 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 95.8
+    },
+    {
+      "frame_id": 60,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 97.4
+    },
+    {
+      "frame_id": 61,
+      "label": "chest 11 R",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 99.0
+    },
+    {
+      "frame_id": 62,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 100.6
+    },
+    {
+      "frame_id": 63,
+      "label": "chest 11 G",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 102.2
+    },
+    {
+      "frame_id": 64,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 103.8
+    },
+    {
+      "frame_id": 65,
+      "label": "chest 11 B",
+      "phase": "individual basis",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          48
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 105.4
+    },
+    {
+      "frame_id": 66,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 107.0
+    },
+    {
+      "frame_id": 67,
+      "label": "HAT USER only",
+      "phase": "optional isolated indicator",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 1,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 108.6
+    },
+    {
+      "frame_id": 68,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 110.2
+    },
+    {
+      "frame_id": 69,
+      "label": "Pi ACT only",
+      "phase": "optional isolated indicator",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 1,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 111.8
+    },
+    {
+      "frame_id": 70,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 113.4
+    },
+    {
+      "frame_id": 71,
+      "label": "all chest red 16/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 115.0
+    },
+    {
+      "frame_id": 72,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 116.6
+    },
+    {
+      "frame_id": 73,
+      "label": "all chest green 16/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 118.2
+    },
+    {
+      "frame_id": 74,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 119.8
+    },
+    {
+      "frame_id": 75,
+      "label": "all chest blue 16/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          16
+        ],
+        [
+          0,
+          0,
+          16
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 121.4
+    },
+    {
+      "frame_id": 76,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 123.0
+    },
+    {
+      "frame_id": 77,
+      "label": "all chest white 16/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ],
+        [
+          16,
+          16,
+          16
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 124.6
+    },
+    {
+      "frame_id": 78,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 126.2
+    },
+    {
+      "frame_id": 79,
+      "label": "all chest red 32/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          32,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 127.8
+    },
+    {
+      "frame_id": 80,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 129.4
+    },
+    {
+      "frame_id": 81,
+      "label": "all chest green 32/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 131.0
+    },
+    {
+      "frame_id": 82,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 132.6
+    },
+    {
+      "frame_id": 83,
+      "label": "all chest blue 32/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          32
+        ],
+        [
+          0,
+          0,
+          32
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 134.2
+    },
+    {
+      "frame_id": 84,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 135.8
+    },
+    {
+      "frame_id": 85,
+      "label": "all chest white 32/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 137.4
+    },
+    {
+      "frame_id": 86,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 139.0
+    },
+    {
+      "frame_id": 87,
+      "label": "all chest red 48/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          48,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 140.6
+    },
+    {
+      "frame_id": 88,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 142.2
+    },
+    {
+      "frame_id": 89,
+      "label": "all chest green 48/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ],
+        [
+          0,
+          48,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 143.8
+    },
+    {
+      "frame_id": 90,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 145.4
+    },
+    {
+      "frame_id": 91,
+      "label": "all chest blue 48/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          48
+        ],
+        [
+          0,
+          0,
+          48
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 147.0
+    },
+    {
+      "frame_id": 92,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 148.6
+    },
+    {
+      "frame_id": 93,
+      "label": "all chest white 48/255",
+      "phase": "aggregate exposure bracket",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ],
+        [
+          48,
+          48,
+          48
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 150.2
+    },
+    {
+      "frame_id": 94,
+      "label": "baseline",
+      "phase": "baseline",
+      "hold_s": 1.6,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 151.8
+    },
+    {
+      "frame_id": 95,
+      "label": "all qualified controllable emitters",
+      "phase": "full constellation",
+      "hold_s": 2.5,
+      "chest_rgb": [
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ],
+        [
+          32,
+          32,
+          32
+        ]
+      ],
+      "hat_user": 1,
+      "pi_act": 1,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 153.4
+    },
+    {
+      "frame_id": 96,
+      "label": "final controlled dark; passive status unchanged",
+      "phase": "baseline",
+      "hold_s": 3,
+      "chest_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "hat_user": 0,
+      "pi_act": 0,
+      "passive_indicators": "observe actual state; never force",
+      "planned_start_s": 155.9
+    }
+  ]
+}

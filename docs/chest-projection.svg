@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 332" width="1200" height="332" role="img">
+<title>Simulated chest emitter projections, camera sample 806</title>
+<desc>Matched camera view. Eleven circles mark the baseline and eleven crosses the revised board.</desc>
+<rect width="1200" height="332" rx="18" fill="#101f2b"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#ecf5f6">
+<text x="50" y="53" font-size="29" font-weight="bold">Where does the camera see each LED?</text>
+<text x="1150" y="52" text-anchor="end" font-size="18" fill="#b6cbd3">SIMULATION  /  VIEW 806</text>
+<path d="M60 84v152" stroke="#223b4a"/>
+<path d="M120 84v152" stroke="#223b4a"/>
+<path d="M180 84v152" stroke="#223b4a"/>
+<path d="M240 84v152" stroke="#223b4a"/>
+<path d="M300 84v152" stroke="#223b4a"/>
+<path d="M360 84v152" stroke="#223b4a"/>
+<path d="M420 84v152" stroke="#223b4a"/>
+<path d="M480 84v152" stroke="#223b4a"/>
+<path d="M540 84v152" stroke="#223b4a"/>
+<path d="M600 84v152" stroke="#223b4a"/>
+<path d="M660 84v152" stroke="#223b4a"/>
+<path d="M720 84v152" stroke="#223b4a"/>
+<path d="M780 84v152" stroke="#223b4a"/>
+<path d="M840 84v152" stroke="#223b4a"/>
+<path d="M900 84v152" stroke="#223b4a"/>
+<path d="M960 84v152" stroke="#223b4a"/>
+<path d="M1020 84v152" stroke="#223b4a"/>
+<path d="M1080 84v152" stroke="#223b4a"/>
+<path d="M1140 84v152" stroke="#223b4a"/>
+<path d="M60 90h1080" stroke="#223b4a"/>
+<path d="M60 125h1080" stroke="#223b4a"/>
+<path d="M60 160h1080" stroke="#223b4a"/>
+<path d="M60 195h1080" stroke="#223b4a"/>
+<path d="M60 230h1080" stroke="#223b4a"/>
+<path d="M1113.38 214.96L1118.06 175.62" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="1113.38" cy="214.96" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M1110.06 175.62h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M1007.51 208.00L1013.01 168.84" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="1007.51" cy="208.00" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M1005.01 168.84h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M902.32 201.08L908.63 162.10" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="902.32" cy="201.08" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M900.63 162.10h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M797.81 194.20L804.91 155.40" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="797.81" cy="194.20" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M796.91 155.40h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M693.96 187.37L701.86 148.75" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="693.96" cy="187.37" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M693.86 148.75h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M590.78 180.58L599.45 142.13" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="590.78" cy="180.58" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M591.45 142.13h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M488.25 173.84L497.69 135.56" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="488.25" cy="173.84" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M489.69 135.56h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M386.38 167.14L396.57 129.03" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="386.38" cy="167.14" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M388.57 129.03h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M285.14 160.48L296.08 122.54" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="285.14" cy="160.48" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M288.08 122.54h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M184.55 153.86L196.22 116.09" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="184.55" cy="153.86" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M188.22 116.09h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<path d="M84.58 147.28L96.98 109.69" stroke="#7d97a7" stroke-width="1.7" stroke-dasharray="4 3"/>
+<circle cx="84.58" cy="147.28" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M88.98 109.69h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<circle cx="61.00" cy="283.00" r="7.5" stroke="#ffb579" stroke-width="3.5" fill="#101f2b"/>
+<path d="M322.00 283.00h16m-8 -8v16" stroke="#75efcb" stroke-width="4" stroke-linecap="round"/>
+<text x="83" y="290" font-size="21">R001 · vertical</text>
+<text x="354" y="290" font-size="21">R002 · tilted 28°</text>
+<text x="1150" y="290" font-size="21" text-anchor="end" fill="#c6dae2">Median shift in this crop: 41.1 px</text>
+</g></svg>
