@@ -42,6 +42,10 @@ All inputs synthetic. No hardware was accessed.
 
 [Replay your own data](docs/REPLAY.md) · [Inspect the timecode](src/pony/timecode.py) · [Explore Raspberry Pi 4 sensing](docs/IMU_RF_PI4.md)
 
+## CLOARKS instrument commissioning
+
+[Read the commissioning plan and run the read-only preflight](optics/cloarks/README.md). It inventories an explicitly identified development camera without issuing actuator commands. The physical motion qualification and camera calibration remain separate from the offline optics demo.
+
 ## Open the rig
 
 <p align="center"><img src="model/joel_reference_preview.png" width="600" alt="Three-quarter Blender render of the articulated PiDog reference in its zero-joint pose"></p>
