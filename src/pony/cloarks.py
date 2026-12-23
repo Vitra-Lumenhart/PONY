@@ -52,7 +52,7 @@ SAFE_HOST = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,252}\Z")
 def receipt(status, *, inventory=None):
     return {
         "schema": SCHEMA,
-        "source": "live_read_only",
+        "source": "local_validation" if status == "invalid_arguments" else "live_read_only",
         "status": status,
         "recovery": recovery(status),
         "inventory": inventory or {},
