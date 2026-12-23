@@ -6,11 +6,17 @@ from pathlib import Path
 import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
-from pony.cloarks import probe
+from pony.cloarks import probe, receipt
+
+
+class ReceiptParser(argparse.ArgumentParser):
+    def error(self, message):
+        print(json.dumps(receipt("invalid_arguments"), indent=2, sort_keys=True))
+        raise SystemExit(2)
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = ReceiptParser(description=__doc__)
     parser.add_argument("--ssh-alias", required=True)
     parser.add_argument("--expect-hostname", required=True)
     args = parser.parse_args()
