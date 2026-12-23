@@ -41,6 +41,37 @@ For offline development:
 PYTHONPATH=src python3 -m unittest discover -s tests -p test_cloarks.py -v
 ```
 
+## R034: recoverable failure contract
+
+Preflight retains its original status and exit convention (0 ready for review,
+1 blocked, 2 invalid arguments), with a nested `recovery` object. The stable
+`code`, `phase`, `next_action.id`, instruction and verification predicate
+allow simple agents to choose a single recovery action without parsing logs.
+`automatic_retry` and `actuation_authorized` are always false. A retry after
+verification means only the failed non-actuating phase, never movement.
+
+The separate offline tool classifies known build and recording-guard failures:
+
+```sh
+printf '%s\n' 'STOP: ARM toolchain unavailable' | python3 tools/cloarks_recovery.py --phase build
+printf '%s\n' 'undefined reference to __aeabi_idivmod' | python3 tools/cloarks_recovery.py --phase build
+printf '%s\n' 'sh: awk: not found' | python3 tools/cloarks_recovery.py --phase recording_guard
+python3 tools/cloarks_recovery.py --phase motion --code restoration_unverified
+```
+
+Build and guard advice is valid only when those phases precede motor dispatch.
+Unknown failures stop for review; an unknown or interrupted motion has unknown
+side effects. Do not replay a movement after timeout or lost acknowledgement.
+A successful classifier identifies a known recovery, not a successful repair.
+The recording guard can already have changed before its verification fails.
+Read the effective mount state before any further handoff. Raw diagnostics,
+hostnames, credentials and media are not emitted.
+
+These rules are implemented in the read-only commissioning tools, not yet in
+the native motor executable or a live runtime. Future motion operations should
+emit a unique operation ID, phase, dispatch/acknowledgement and restoration
+evidence, with a chassis-local deadline and no replay after ambiguous dispatch.
+
 ## Next commissioning gates
 
 1. **Connectivity:** authenticated, bounded SSH; explicit device identity.
