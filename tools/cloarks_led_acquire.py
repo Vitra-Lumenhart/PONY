@@ -99,7 +99,8 @@ def acquire(fetch, seed, full_scan=True, budget=100):
         except (OSError, ValueError, TypeError, KeyError) as exc:
             errors.append({"roi": roi, "code": type(exc).__name__})
     out = dict(schema="pony.cloarks.led_acquire.v1", native_size=[W,H],
-               frames_saved=False, camera_writes=False, actuation_authorized=False,
+               frames_saved=False, camera_writes=False, automatic_tracking_authorized=False,
+               motor_command_sent=False, manual_motor_control="independent_backend",
                identity_verified=False, blender_registration="unqualified",
                attempted_rois=attempts, valid_samples=samples, errors=errors,
                stable_sequences=[], observations={}, optical_error_px=None,
@@ -124,7 +125,7 @@ def acquire(fetch, seed, full_scan=True, budget=100):
                    observations=brief(s),
                    candidate_rois=[{"roi": r, "seq": f["seq"], "colors": list(peaks(f))}
                                    for r,f in candidates],
-                   next_action="Keep scene fixed; inspect reported ROI in /triad. Check visibility/occlusion and color response; do not steer from a partial fit.")
+                   next_action="Keep scene fixed; inspect reported ROI in /triad. Check visibility/occlusion and color response; do not derive autonomous steering from a partial fit; manual motor commands remain independent.")
     else:
         out.update(status="no_candidate" if samples else "source_unavailable",
                    next_action="Check /triad and /stream/A or B for fresh native frames; use visible fixed illumination and inspect field of view.")
@@ -154,7 +155,7 @@ def selftest():
     seq=iter([a,b,sample(3,3)])
     out=acquire(lambda *_:next(seq),(100,200),False)
     assert out["status"]=="repeatable_triad_candidate"
-    assert not out["identity_verified"] and not out["actuation_authorized"]
+    assert not out["identity_verified"] and not out["automatic_tracking_authorized"]
     assert out["optical_error_px"] is not None
     out=acquire(lambda *_:sample(1,n=1),(100,200),False)
     assert out["status"]=="partial_or_unstable" and out["optical_error_px"] is None
