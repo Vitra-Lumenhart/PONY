@@ -20,7 +20,8 @@ is checked between requests; in-flight fits can overrun it.
 
 1. Keep ambient illumination fixed; require stable color and fresh streams.
 2. Recover peaks in each camera's own native pixel space. Partial evidence
-   is diagnostic only; it cannot authorize a turn.
+   is diagnostic only; it cannot calculate an autonomous LED-following turn.
+   Explicit operator-directed motor requests are independent of LED acquisition.
 3. Associate individual persistent emitters with the physical PiDog LED
    IDs and their Blender coordinates. A red/amber/green triangle alone
    does not establish correspondence. A same-color emitter seen by each
@@ -39,6 +40,10 @@ is checked between requests; in-flight fits can overrun it.
 6. Once qualified, use the measured local image-to-step Jacobian, a deadband,
    bounded commands, fresh feedback and stop-on-loss. Motor counters are
    not optical pose. Revalidate the camera extrinsic after a turn.
+
+Manual motor commands retain their own dedicated backend and mechanical limits;
+loss of tracking is not an interlock for an explicit operator command. This
+release does not install or modify that backend.
 
 No world positions, motor directions, effective focal lengths, or motor
 step conversion are inferred by the R038 reacquisition tool. Its pixel
