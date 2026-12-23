@@ -4,6 +4,8 @@ from __future__ import annotations
 import re
 import subprocess
 
+from pony.cloarks_recovery import recovery
+
 SCHEMA = "pony.cloarks.preflight.v1"
 # Only categorical inventory leaves the remote shell; no serials, logs,
 # configuration values, network addresses, media or raw descriptors.
@@ -52,6 +54,7 @@ def receipt(status, *, inventory=None):
         "schema": SCHEMA,
         "source": "live_read_only",
         "status": status,
+        "recovery": recovery(status),
         "inventory": inventory or {},
         "recording_state": "unverified",
         "physical_movement": "unattested",
