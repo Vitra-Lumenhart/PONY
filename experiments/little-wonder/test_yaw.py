@@ -27,6 +27,15 @@ class TestYaw(unittest.TestCase):
             with self.assertRaises(ValueError):
                 yaw.parse_trim('head_servo_offset_list='+row)
 
+    def test_recovery(self):
+        key='head_servo_offset_list='
+        conflict=key+'[2,0,0]\n'+key+'[-1,0,0]'
+        self.assertEqual(yaw.resolve(conflict,2)[0],2)
+        self.assertEqual(yaw.resolve(key+'broken',-2)[0],-2)
+        self.assertEqual(yaw.resolve(key+'[2,0,0]\n'+key+'[2,5,6]')[0],2)
+        with self.assertRaises(ValueError):
+            yaw.resolve(conflict,4)
+
     def test_cycle(self):
         rng = random.Random(25)
         s = Stub()
