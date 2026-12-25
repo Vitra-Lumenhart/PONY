@@ -12,6 +12,21 @@ class Stub:
 
 
 class TestYaw(unittest.TestCase):
+    def test_missing(self):
+        self.assertEqual(yaw.parse_trim('legs_servo_offset_list = [1, 2]'), 0)
+
+    def test_repeat(self):
+        self.assertEqual(yaw.parse_trim('head_servo_offset_list = [-2,0,1]\n'*2), -2)
+
+    def test_conflict(self):
+        with self.assertRaises(ValueError):
+            yaw.parse_trim('head_servo_offset_list=[1,2,3]\nhead_servo_offset_list=[0,2,3]')
+
+    def test_invalid(self):
+        for row in ('[99,0,0]', '[0]', '[1e999,0,0]'):
+            with self.assertRaises(ValueError):
+                yaw.parse_trim('head_servo_offset_list='+row)
+
     def test_cycle(self):
         rng = random.Random(25)
         s = Stub()
