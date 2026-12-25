@@ -1,3 +1,5 @@
+R072B: Missing head entries use the Robot HAT zero-trim default. This is not measured alignment. Identical duplicate entries are accepted. Conflicting entries stop deployment. Starts automatically at boot with linger, retries abnormal termination, stops on Python errors.
+
 # Little Wonder | Topgro source checkpoint, R072
 
 **Mission:** let PiDog look around continuously. Record whether the head actually turns, returns to center and continues after the laptop disconnects. A servo write is not a position measurement.
