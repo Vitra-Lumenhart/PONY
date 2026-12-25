@@ -29,38 +29,58 @@ def travel(servo, trim, start, end, wait, stopping):
     return start
 
 
-def calibration():
-    if socket.gethostname().split('.')[0] != 'pony':
-        raise RuntimeError('Unexpected host')
-    conf = Path.home()/'.config/pidog/pidog.conf'
-    return parse_trim(conf.read_text(encoding='utf-8-sig'))
+def resolve(text, previous=None):
+    values = set()
+    found = False
+    for line in text.splitlines():
+        key, _, raw = line.partition('=')
+        key = key.strip().lower()
+        if not key.startswith('head_servo_offset'):
+            continue
+        found = True
+        if key != 'head_servo_offset_list':
+            continue
+        try:
+            row = ast.literal_eval(raw.strip())
+            if not isinstance(row, (list, tuple)) or len(row)!=3:
+                continue
+            value = row[0]
+            if type(value) in (int, float) and -20 <= value <= 20:
+                values.add(float(value))
+        except (SyntaxError, ValueError, RecursionError):
+            continue
+    if len(values)==1:
+        return values.pop(), 'saved yaw'
+    if type(previous) in (int,float) and -20 <= previous <= 20:
+        if not values or previous in values:
+            return float(previous), 'restored local yaw'
+    if not found and text.strip():
+        return 0., 'vendor default (unmeasured)'
+    raise ValueError('No unambiguous yaw reference')
 
 
 def parse_trim(text):
-    values = set()
-    for line in text.splitlines():
-        key, sep, raw = line.partition('=')
-        key = key.strip()
-        if key.startswith(('#', ';')):
-            continue
-        if key != 'head_servo_offset_list':
-            if key.lower().startswith('head_servo_offset'):
-                raise ValueError('Unrecognized head trim format')
-            continue
-        offsets = ast.literal_eval(raw.strip())
-        if not isinstance(offsets, (list, tuple)) or len(offsets) != 3:
-            raise ValueError('Expected three head offsets')
-        row = tuple(float(v) for v in offsets)
-        if not all(map(math.isfinite, row)) or abs(row[0]) > 20:
-            raise ValueError('Unexpected head trim')
-        values.add(row)
-    if len(values) > 1:
-        raise ValueError('Conflicting head trims')
-    if not values:
-        print('Yaw trim 0 degrees | Robot HAT default, no saved head entry')
-        return 0.0
-    trim = values.pop()[0]
-    print('Saved yaw trim', trim)
+    return resolve(text)[0]
+
+
+def calibration():
+    conf = Path.home()/'.config/pidog/pidog.conf'
+    cache = Path.home()/'pony/little-wonder-r072/trim.json'
+    machine = Path('/etc/machine-id').read_text().strip()
+    previous = None
+    try:
+        old = json.loads(cache.read_text())
+        if machine and isinstance(old,dict) and old.get('machine')==machine:
+            previous = old.get('p4')
+    except (OSError,ValueError):
+        pass
+    trim, source = resolve(conf.read_text(encoding='utf-8-sig'),previous)
+    if source=='saved yaw' and machine and previous!=trim:
+        import tempfile
+        with tempfile.NamedTemporaryFile(mode='w',dir=cache.parent,delete=False) as tmp:
+            json.dump(dict(machine=machine,p4=trim),tmp)
+        os.replace(tmp.name,cache)
+    print('P4',source,trim,flush=True)
     return trim
 
 
@@ -72,7 +92,16 @@ def report(pos, event):
 def main():
     signal.signal(signal.SIGTERM, lambda *_: STOP.set())
     signal.signal(signal.SIGINT, lambda *_: STOP.set())
-    trim = calibration()
+    if socket.gethostname().split('.')[0] != 'pony':
+        raise RuntimeError('Unexpected host')
+    while True:
+        try:
+            trim = calibration()
+            break
+        except (ValueError,OSError) as err:
+            print('CALIBRATION WAIT |',err,'| retry in 15s',flush=True)
+            if STOP.wait(15):
+                return
     locks = []
     for path in (Path.home()/'pony/motor-control.lock', Path('/tmp/pony-actuation.lock')):
         fd = os.open(path, os.O_CREAT|os.O_RDWR|os.O_NOFOLLOW, 0o600)
