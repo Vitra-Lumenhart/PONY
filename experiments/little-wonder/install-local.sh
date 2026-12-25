@@ -6,10 +6,10 @@ py="$HOME/pony/.venv/bin/python"
 "$py" -B test_yaw.py
 "$py" -B - <<'PY'
 import importlib.util, yaw
-yaw.calibration()
+trim=yaw.calibration()
 if not importlib.util.find_spec('robot_hat'):
     raise SystemExit('robot_hat missing')
-print('PONY | calibration and environment present')
+print('PONY | environment and trim policy checked')
 PY
 unit=pony-little-wonder.service
 folder="$HOME/pony/little-wonder-r072"
@@ -34,18 +34,21 @@ Type=simple
 WorkingDirectory=%h/pony/little-wonder-r072
 ExecStart=%h/pony/.venv/bin/python -Bu %h/pony/little-wonder-r072/yaw.py
 NoNewPrivileges=yes
-Restart=no
+Restart=on-abnormal
+RestartSec=15
 TimeoutStopSec=5
 [Install]
 WantedBy=default.target
 UNIT
 systemctl --user daemon-reload
 if [[ $(loginctl show-user "$(id -un)" -p Linger --value) != yes ]];then
- loginctl --no-ask-password enable-linger "$(id -un)" || echo 'WARN: boot persistence unconfirmed'
+ loginctl --no-ask-password enable-linger "$(id -un)" || { echo 'STOP: login persistence unavailable'; exit 1; }
 fi
+test "$(loginctl show-user "$(id -un)" -p Linger --value)" = yes
 systemctl --user enable --now "$unit"
+systemctl --user is-enabled "$unit"
 sleep 9
-journalctl --user -u "$unit" -n 6 --no-pager
+journalctl --user -u "$unit" -n 6 --no-pager || true
 systemctl --user is-active "$unit"
 loginctl show-user "$(id -un)" -p Linger
 echo 'Commands only. Verify physical head motion directly.'
