@@ -8,6 +8,12 @@ Explore the SunFounder PiDog V2 from your own computer. Preview head movement, a
 
 ![Projected locations for the same eleven chest LEDs under two mounting assumptions. Circles show the vertical board and crosses show the tilted board.](docs/chest-projection.svg)
 
+## Habitat · PiDog and Cloarks
+
+[Explore the shared light field](habitat/README.md) · [Device inventory](habitat/targets.json)
+
+Replay a turn through the PiDog neck rig, place directional measurements in centimetre voxels and test alternating camera observations. The synthetic suite runs without a robot. Hardware integrations are optional.
+
 ## Little Wonder
 
 See how a PiDog looks around with a small, repeatable head movement experiment. From the extracted repository, run this command with Python 3.10 or later. No robot or additional packages are needed.

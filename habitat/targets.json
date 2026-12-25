@@ -1,0 +1,8 @@
+{
+  "shared": ["habitat/pose.py","habitat/light.py","third_party/joel_pidog_ros2/pidog_description/urdf/pidog.urdf","third_party/joel_pidog_ros2/LICENSE","third_party/joel_pidog_ros2/pidog_description/LICENSE","LICENSE"],
+  "PiDog": ["@shared","habitat/pony_sensor.py"],
+  "Topgro": ["@shared","habitat/client.py","habitat/ros_bridge.py","habitat/habitat.launch.py"],
+  "Cloarks-A": ["habitat/pony-light-store.sh","LICENSE"],
+  "Cloarks-B": ["habitat/pony-light-store.sh","LICENSE"],
+  "Android": ["habitat/Rotation.kt","LICENSE"]
+}
