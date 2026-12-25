@@ -33,13 +33,34 @@ def calibration():
     if socket.gethostname().split('.')[0] != 'pony':
         raise RuntimeError('Unexpected host')
     conf = Path.home()/'.config/pidog/pidog.conf'
-    keys = [l.partition('=')[2] for l in conf.read_text().splitlines()
-            if l.partition('=')[0].strip() == 'head_servo_offset_list']
-    if len(keys)!=1:
-        raise RuntimeError('Missing or ambiguous head calibration')
-    trim = float(ast.literal_eval(keys[0].strip())[0])
-    if not math.isfinite(trim) or abs(trim)>20:
-        raise ValueError('Unexpected trim')
+    return parse_trim(conf.read_text(encoding='utf-8-sig'))
+
+
+def parse_trim(text):
+    values = set()
+    for line in text.splitlines():
+        key, sep, raw = line.partition('=')
+        key = key.strip()
+        if key.startswith(('#', ';')):
+            continue
+        if key != 'head_servo_offset_list':
+            if key.lower().startswith('head_servo_offset'):
+                raise ValueError('Unrecognized head trim format')
+            continue
+        offsets = ast.literal_eval(raw.strip())
+        if not isinstance(offsets, (list, tuple)) or len(offsets) != 3:
+            raise ValueError('Expected three head offsets')
+        row = tuple(float(v) for v in offsets)
+        if not all(map(math.isfinite, row)) or abs(row[0]) > 20:
+            raise ValueError('Unexpected head trim')
+        values.add(row)
+    if len(values) > 1:
+        raise ValueError('Conflicting head trims')
+    if not values:
+        print('Yaw trim 0 degrees | Robot HAT default, no saved head entry')
+        return 0.0
+    trim = values.pop()[0]
+    print('Saved yaw trim', trim)
     return trim
 
 
