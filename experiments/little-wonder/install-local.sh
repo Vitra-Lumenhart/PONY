@@ -40,12 +40,12 @@ TimeoutStopSec=5
 WantedBy=default.target
 UNIT
 systemctl --user daemon-reload
-if [[ $(loginctl show-user "$USER" -p Linger --value) != yes ]];then
- loginctl --no-ask-password enable-linger "$USER" || echo 'WARN: boot persistence unconfirmed'
+if [[ $(loginctl show-user "$(id -un)" -p Linger --value) != yes ]];then
+ loginctl --no-ask-password enable-linger "$(id -un)" || echo 'WARN: boot persistence unconfirmed'
 fi
 systemctl --user enable --now "$unit"
 sleep 9
 journalctl --user -u "$unit" -n 6 --no-pager
 systemctl --user is-active "$unit"
-loginctl show-user "$USER" -p Linger
+loginctl show-user "$(id -un)" -p Linger
 echo 'Commands only. Verify physical head motion directly.'
