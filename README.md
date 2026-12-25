@@ -2,11 +2,21 @@
 
 **How much can a camera learn from eleven lights on a robot dog?**
 
-PONY brings together a poseable Blender model, two optical simulations and an inertial replay tool for the SunFounder PiDog V2. You can explore all three on a laptop. If you have a PiDog, a single measurement can help settle a question the software cannot answer.
+Explore the SunFounder PiDog V2 from your own computer. Preview head movement, analyze light in a photo, open the Blender model or replay inertial measurements. If you have a PiDog, a single measurement can help settle a question the software cannot answer.
 
-[Explore the optics](#start-with-the-lights) · [Run the demo](#run-the-demo) · [Open the rig](#open-the-rig) · [Contribute a measurement](#which-hip-spacing-matches-your-dog)
+[Try Little Wonder](experiments/little-wonder/) · [Explore the optics](#start-with-the-lights) · [Run the demo](#run-the-demo) · [Open the rig](#open-the-rig) · [Contribute a measurement](#which-hip-spacing-matches-your-dog)
 
 ![Projected locations for the same eleven chest LEDs under two mounting assumptions. Circles show the vertical board and crosses show the tilted board.](docs/chest-projection.svg)
+
+## Little Wonder
+
+See how a PiDog looks around with a small, repeatable head movement experiment. From the extracted repository, run this command with Python 3.10 or later. No robot or additional packages are needed.
+
+```sh
+python3 experiments/little-wonder/preview.py
+```
+
+[Open the Little Wonder guide](experiments/little-wonder/) for photo analysis and optional robot setup. The hardware version runs independently on the Pi after installation.
 
 ## Start with the lights
 
