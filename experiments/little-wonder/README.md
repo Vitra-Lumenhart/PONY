@@ -1,4 +1,4 @@
-R072B: Missing head entries use the Robot HAT zero-trim default. This is not measured alignment. Identical duplicate entries are accepted. Conflicting entries stop deployment. Starts automatically at boot with linger, retries abnormal termination, stops on Python errors.
+R072C: At startup resolve P4 separately. Save unambiguous configuration yaw locally for this machine. Recover from malformed rows or conflicts matching the backup. Otherwise retry every 15 seconds without writing servos. A missing key in a nonempty file with no backup uses vendor default zero. No physical alignment measurement. Remove the local trim.json after mechanical reindexing. Reinstall restarts this service.
 
 # Little Wonder | Topgro source checkpoint, R072
 
