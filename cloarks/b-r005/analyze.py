@@ -18,12 +18,14 @@ if test:
         d.rectangle((x,20,x+1,21),fill=color)
     d.rectangle((10,50,80,80),fill='orange')
     d.line((0,40,99,40),fill='red')
-    assert [p['c'] for p in detect(im)]==list('RAGU')
-    print('PASS synthetic RGB peaks, white clipping, line and broad patch')
+    d.rectangle((72,17,78,23),fill='red')
+    d.rectangle((75,20,76,21),fill='white')
+    assert [(p['x'],p['y']) for p in detect(im)]==[(15,20),(75,20)]
+    print('PASS red and white-core red, rejected amber, green, line and patch')
     sys.exit()
 folder=Path.home()/'Downloads'
 folder.mkdir(exist_ok=True)
-out=tempfile.NamedTemporaryFile(prefix='CLOARKS_B_R005_RESULT_',suffix='.zip',dir=folder,delete=False)
+out=tempfile.NamedTemporaryFile(prefix='CLOARKS_B_R005R_RESULT_',suffix='.zip',dir=folder,delete=False)
 out.close()
 report={'source':'Topgro gateway B processed RGB, physical mapping unverified','samples':[]}
 with zipfile.ZipFile(out.name,'w',zipfile.ZIP_DEFLATED) as z:
@@ -58,7 +60,7 @@ with zipfile.ZipFile(out.name,'w',zipfile.ZIP_DEFLATED) as z:
             if not report['samples']:
                 w,h=im.size
                 report['reference_regions']={}
-                for name,x,y in [('red_core',.220,.864),('cushion',.611,.760),('amber_candidate',.260,.705)]:
+                for name,x,y in [('red_core',.220,.864),('cushion',.611,.760),('wire',.19,.64)]:
                     left,top=int((x-.025)*w),int((y-.04)*h)
                     crop=im.crop((left,top,int((x+.025)*w),int((y+.04)*h)))
                     report['reference_regions'][name]=dict(origin=[left,top],rgb_ranges=crop.getextrema(),
@@ -71,7 +73,7 @@ with zipfile.ZipFile(out.name,'w',zipfile.ZIP_DEFLATED) as z:
             assert all(f['size']==im.size for f in frames)
             history=[]
             for f in frames[-3:]:
-                pts={c:[] for c in 'RAG'}
+                pts={c:[] for c in 'R'}
                 for p in f['hits']:
                     c=p['c'];x=p['x'];y=p['y']
                     if c in pts: pts[c].append([round((x+.5)/w,6),round((y+.5)/h,6)])
