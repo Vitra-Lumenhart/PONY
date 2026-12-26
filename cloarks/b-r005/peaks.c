@@ -14,9 +14,10 @@ int main(int argc,char **argv){
   unsigned char *p=im+3*(y*w+x);
   int v=peak(p);
   if(v<150)continue;
-  for(int j=-2;j<=2;j++)for(int i=-2;i<=2;i++){
+  for(int j=-4;j<=4;j++)for(int i=-4;i<=4;i++){
    int d=j*w+i,q=peak(p+3*d);
-   if(q>v||(q==v&&d<0))goto skip;
+   unsigned char *a=p+3*d; int diff=a[0]+a[1]+a[2]-p[0]-p[1]-p[2];
+   if(q>v||(q==v&&(diff>0||(diff==0&&d<0))))goto skip;
   }
   for(int radius=4;radius<=8;radius*=2){
    int bg[3]={0},n=0,dim=0;
@@ -27,18 +28,18 @@ int main(int argc,char **argv){
     for(int k=0;k<3;k++)bg[k]+=q[k];
    }
    if(dim*100<92*n)continue;
+   // A bright white core may carry color only in its surrounding pixels.
    int sum[3]={0},used=0;
-   for(int j=-radius/2;j<=radius/2;j++)for(int i=-radius/2;i<=radius/2;i++){
+   for(int j=-radius+1;j<radius;j++)for(int i=-radius+1;i<radius;i++){
     unsigned char *q=p+3*(j*w+i);
-    if(peak(q)<v-85||(q[0]>=248&&q[1]>=248&&q[2]>=248))continue;
+    int red=q[0]-bg[0]/n;
+    if(red<45 || q[0]<125 || q[0]-max(q[1],q[2])<55)continue;
     used++;
     for(int k=0;k<3;k++)sum[k]+=q[k]-bg[k]/n;
    }
    int r=sum[0],g=sum[1],b=sum[2];
-   char c='U';
-   if(used&&r>35*used&&r>b+22*used&&g*10<4*r)c='R';
-   else if(used&&r>35*used&&r>=g&&10*g>=4*r&&g>b+16*used)c='A';
-   else if(used&&g>35*used&&g>max(r,b)+22*used)c='G';
+   if(v<190||used<3||r<75*used||max(g,b)*10>6*r)continue;
+   char c='R';
    printf("%c %d %d %d %d %d %d %d %d\n",c,x,y,v,r,g,b,used,radius);
    if(++count==4096){free(im);return 4;}
    break;
