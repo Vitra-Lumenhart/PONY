@@ -1,0 +1,12 @@
+            # Acoustic bench
+            if p=='/acoustic':
+                self.send((POV/'acoustic.html').read_text().replace('<!-- NAV -->',header(p,'White Fang · Acoustics')).encode(),'text/html; charset=utf-8');return
+            if p=='/v1/head':
+                import json as _j,os as _o,time as _t
+                try:
+                    _s=_j.loads((Path('/dev/shm')/('wf-ribbon-'+str(_o.getuid()))/'sense.json').read_text())
+                    _s['age']=max(0,_t.time()-_s['time'])
+                    if _s['age']>2 or _s['time']>_t.time()+2:raise ValueError()
+                    _s['live']=True
+                except Exception:_s={'live':False}
+                self.send(_j.dumps(_s).encode(),'application/json');return

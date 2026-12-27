@@ -8,6 +8,10 @@ Explore the SunFounder PiDog V2 from your own computer. Preview head movement, a
 
 ![Projected locations for the same eleven chest LEDs under two mounting assumptions. Circles show the vertical board and crosses show the tilted board.](docs/chest-projection.svg)
 
+## [White Fang · Echo and acoustic direction](white-fang/echo/)
+
+Follow a moving head’s ultrasonic range or try three-microphone delay estimation with synthetic sound. The stock collar reports a bearing. Live three-track mixing needs a separate compatible audio input.
+
 ## [PiDog V2 field guide](field-guide/)
 
 [Illustrated head wiring repair](field-guide/visuals/README.md#four-loose-head-wires) · [Manufacturer image addresses](field-guide/visuals/map.json)

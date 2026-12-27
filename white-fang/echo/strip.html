@@ -1,0 +1,24 @@
+<div id="echoStrip"><style>
+#echoStrip{background:#14272b;border:1px solid #345055;border-radius:14px;padding:14px 18px;margin:14px 0;color:#a5dace;font:12px system-ui}
+#echoStrip .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:10px 0}
+#echoStrip strong{font:600 clamp(16px,3vw,28px) monospace;color:#f1c3af;display:block}
+#echoStrip progress{display:block;width:100%;accent-color:#85d9c5;height:9px;margin:6px 0}
+</style><b>ULTRASOUND　 /　 LAST LOOK BY COMMANDED YAW</b>
+<div class="slots"></div><span class="now">Waiting for the head feed…</span>　·　<a style="color:#f4bfad" href="/acoustic">Acoustic bench ↗</a>　·　<a style="color:#99dfcf" href="https://docs.sunfounder.com/projects/pidog/en/latest/_shared/component/cpn_ultrasonic_module.html">T / R diagram ↗</a>
+<script>
+(()=>{
+const root=document.querySelector('#echoStrip'), keys=['left','center','right'];
+root.querySelector('.slots').innerHTML=keys.map(k=>'<div>'+k.toUpperCase()+'<strong>—</strong><progress max="400" value="0"></progress><span></span></div>').join('');
+async function poll(){
+let s;
+try{s=await (await fetch('/v1/head?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(1800)})).json()}catch{}
+const live=s?.live;
+root.querySelector('.now').textContent=live?'Live beam · '+(s.cm==null?'No consistent echo':s.cm.toFixed(1)+' cm')+' · one beam, successive looks':'Head feed offline';
+[...root.querySelector('.slots').children].forEach((el,i)=>{
+const v=live&&s.sectors?.[keys[i]],age=v?s.age+s.time-v.time:Infinity,valid=age>=0&&age<45;
+el.querySelector('strong').textContent=valid?v.cm.toFixed(1)+' cm':'—';
+el.querySelector('progress').value=valid?v.cm:0;
+el.querySelector('span').textContent=valid?v.yaw+'° · '+age.toFixed(1)+' s ago':'Awaiting look';
+});setTimeout(poll,320)}
+poll()})()
+</script></div>

@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acoustic bench · White Fang</title><link rel="stylesheet" href="/nav.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0e191c;color:#e1eeeb;font:16px system-ui;color-scheme:dark}
+main{max-width:1180px;padding:3vw;margin:auto}h1{font-size:clamp(31px,5vw,58px);margin:8px 0;letter-spacing:-.05em}
+small{font:600 12px monospace;letter-spacing:.14em;color:#94ddcb}p{color:#b0c6c7;line-height:1.6}a{color:#99e6d3}
+section,.channel{padding:18px;background:#17292e;border:1px solid #355056;border-radius:14px}
+.grid{display:grid;grid-template-columns:1fr 1.25fr;gap:16px;margin:18px 0}
+canvas{display:block;width:100%}#dial{max-width:420px;margin:auto}button{border-radius:7px;border:1px solid #527271;padding:10px;background:#213a41;color:#daeee9;cursor:pointer;margin:4px}
+button[aria-pressed=true]{background:#a4e4d1;color:#102426}output{color:#ffbea5;font:16px monospace}
+input{accent-color:#f2b59b;max-width:100%}.channel{background:#102125;margin:10px 0;padding:10px}
+.channel canvas{height:48px}label{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px}#status{padding:8px;color:#ffccab} @media(max-width:780px){.grid{grid-template-columns:1fr}}
+</style><body><!-- NAV --><main><small>WHITE FANG　 /　 ACOUSTIC LOCALIZATION</small>
+<h1>Where did that sound begin?</h1>
+<p>Clap near Little Wonder. The collar processor reports a bearing. Compare it with three arrival times in the mixer below.</p>
+<section><small>01　 /　 PIDOG · LIVE SPI</small><p><output id="bearing">Checking the head feed…</output></p>
+<a href="/perspective">Return to PiDog POV</a>　·　<a href="https://docs.sunfounder.com/projects/pidog/en/latest/hardware/cpn_sound_direction.html">Sensor reference ↗</a></section>
+<div class="grid"><section><small>02　 /　 TIME DIFFERENCE OF ARRIVAL</small><canvas id="dial" width="480" height="480"></canvas>
+<output id="estimate"></output><p id="lags"></p>
+<label>Array side, cm <input id="spacing" type="number" min="3" max="40" value="12"></label>
+<p>Equilateral array viewed from above. A faces front, B sits rear right, C rear left. A distant source reaches the closest mic first. Two delay differences give a bearing. A second array or another known viewpoint is needed to intersect bearings for position.</p>
+</section><section><small>03　 /　 MIXER · PRE-FADER ANALYSIS</small>
+<div><button id="demo" aria-pressed="true">Test signal</button><button id="capture">Live 3-channel input</button><button id="stop">Stop</button></div>
+<div id="status" role="status">Synthetic noise · drag the bearing to steer</div>
+<label>Test bearing <input type="range" min="0" max="359" value="55" id="angle"><output id="deg"></output></label>
+<div id="strips"></div>
+<label><input id="monitor" type="checkbox"> Headphone monitor · low level</label>
+<p>Live input uses a synchronized three-channel interface on this browser’s computer. No recording or upload. The stock collar supplies a direction only. A mono or stereo device cannot supply the three tracks.</p>
+</section></div></main>
+<script>
+const $=id=>document.getElementById(id),tau=2*Math.PI,xy=[[0,1],[Math.sqrt(.75),-.5],[-Math.sqrt(.75),-.5]],colors=['#ffbea5','#98e7d2','#a4bff8'];
+const ctx=$('dial').getContext('2d'),N=1024;
+let ac,stream,src,an=[],gain=[],mode='demo',rate=48000,serial=0,master;
+const panels=xy.map((_,i)=>{
+let d=document.createElement('div');d.className='channel';d.innerHTML='<small style="color:'+colors[i]+'">MIC '+ 'ABC'[i]+'</small>　<output></output><canvas width="520" height="70"></canvas><label>Gain <input type="range" min="-48" max="6" value="-9"></label> <label><input type="checkbox"> Mute</label>';
+$('strips').append(d);return d});
+function lag(a,b,max){
+ let best=-2,L=0;
+ for(let t=-max;t<=max;t++){
+ let aa=0,bb=0,ab=0;
+ for(let j=max;j<N-max;j++){const x=a[j],y=b[j+t];aa+=x*x;bb+=y*y;ab+=x*y}
+ const r=ab/Math.sqrt(aa*bb+1e-20);if(r>best){L=t;best=r}
+ }return [L,best]
+}
+function solve(arr,side,fs){
+ const max=Math.ceil(side*fs/343),[b,r]=lag(arr[0],arr[1],max),[c,s]=lag(arr[0],arr[2],max),[bc,t]=lag(arr[1],arr[2],max);
+ const x=(c-b)*343/(side*fs),y=(b+c)*343/(Math.sqrt(3)*side*fs);
+ if(Math.min(r,s,t)<.38||Math.abs(c-b-bc)>2||Math.abs(Math.hypot(x,y)-1)>.25)return null;
+ return {deg:(360+Math.atan2(x,y)*360/tau)%360,b,c}
+}
+function side(){return Math.min(40,Math.max(3,+$('spacing').value||12))/100}
+function delays(fs){
+ const u=+$('angle').value*tau/360;
+ return xy.map(([x,y])=>Math.round(fs*side()*(1/Math.sqrt(3))*(1-x*Math.sin(u)-y*Math.cos(u))/343))
+}
+function synthetic(){
+ const a=Float32Array.from({length:N+250},()=>Math.random()*.28-.14);
+ return delays(rate).map(n=>a.slice(200-n,200-n+N))
+}
+function levels(i){
+ const [f,m]=panels[i].querySelectorAll('input');return m.checked?0:10**(+f.value/20)
+}
+function render(){
+ const a=mode==='live'?an.map(n=>{let b=new Float32Array(N);n.getFloatTimeDomainData(b);return b}):mode==='demo'?synthetic():null;
+ const result=a&&solve(a,side(),rate);
+ $('deg').textContent=$('angle').value+'°';
+ $('estimate').textContent=result?'Estimated '+(Math.round(result.deg)%360)+'°':'No reliable bearing';
+ $('lags').textContent=result?'B − A '+Math.round(result.b*1e6/rate)+' µs　 C − A '+Math.round(result.c*1e6/rate)+' µs':'Waiting for a consistent wavefront';
+ ctx.clearRect(0,0,480,480);ctx.save();ctx.translate(240,240);ctx.textAlign='center';ctx.font='16px monospace';
+ for(let n=1;n<=4;n++){ctx.strokeStyle='#36545b';ctx.beginPath();ctx.arc(0,0,n*48,0,tau);ctx.stroke()}
+ for(let i=0;i<12;i++){ctx.fillStyle='#a4c6c7';ctx.fillText(i*30+'°',215*Math.sin(tau*i/12),-215*Math.cos(tau*i/12)+5)}
+ if(result){ctx.save();ctx.rotate(result.deg*tau/360);ctx.beginPath();ctx.moveTo(0,0);ctx.arc(0,0,192,-1.73,-1.41);ctx.closePath();ctx.fillStyle='#f6b89c44';ctx.fill();ctx.fillStyle='#ffbea5';ctx.fillRect(-2,-192,4,192);ctx.restore()}
+ ctx.strokeStyle='#79aba2';ctx.beginPath();xy.forEach(([x,y])=>ctx.lineTo(99*x,-99*y));ctx.closePath();ctx.stroke();
+ xy.forEach(([x,y],i)=>{ctx.fillStyle=colors[i];ctx.beginPath();ctx.arc(99*x,-99*y,17,0,tau);ctx.fill();ctx.fillStyle='#142428';ctx.fillText('ABC'[i],99*x,6-99*y)});ctx.restore();
+ panels.forEach((p,i)=>{
+ const g=levels(i),c=p.querySelector('canvas').getContext('2d');c.clearRect(0,0,520,70);
+ if(gain[i])gain[i].gain.setTargetAtTime(g,ac.currentTime,.015);
+ let sum=0;c.strokeStyle=colors[i];c.beginPath();if(a)a[i].forEach((x,j)=>{sum+=(x*g)**2;c.lineTo(j*520/N,35-125*x*g)});c.stroke();
+ p.querySelector('output').textContent=sum?(10*Math.log10(sum/N)).toFixed(1)+' dBFS':'—';
+ });if(master)master.gain.setTargetAtTime($('monitor').checked?.08:0,ac.currentTime,.02)
+}
+function closeAll(){
+ serial++;stream?.getTracks().forEach(t=>t.stop());stream=null;ac?.close();ac=null;an=[];gain=[];master=null;mode='off';
+ $('monitor').checked=false;$('status').textContent='Stopped';['demo','capture'].forEach(k=>$(k).setAttribute('aria-pressed','false'))
+}
+async function begin(live){
+ closeAll();const token=serial;
+ try{
+ ac=new AudioContext();await ac.resume();if(token!==serial)return;
+ rate=ac.sampleRate;let inputs=[];
+ if(live){
+ const st=await navigator.mediaDevices.getUserMedia({audio:{channelCount:{exact:3},echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+ if(token!==serial){st.getTracks().forEach(t=>t.stop());return}
+ stream=st;const track=st.getAudioTracks()[0];if(track.getSettings().channelCount!==3)throw Error('Three discrete channels required');
+ track.onended=()=>{if(token===serial)closeAll()};
+ src=ac.createMediaStreamSource(st);const split=ac.createChannelSplitter(3);src.connect(split);inputs=xy.map((_,i)=>[split,i]);
+ }else{
+ src=ac.createBufferSource();src.buffer=ac.createBuffer(1,rate,rate);let data=src.buffer.getChannelData(0);
+ for(let i=0;i<data.length;i++)data[i]=Math.random()*.28-.14;
+ src.loop=true;src.start();inputs=xy.map((_,i)=>{let d=ac.createDelay(.1);src.connect(d);d.delayTime.value=delays(rate)[i]/rate;return [d,0]});
+ $('angle').oninput=$('spacing').oninput=()=>{if(token===serial)inputs.forEach(([d],i)=>d.delayTime.value=delays(rate)[i]/rate)}
+ }
+ master=ac.createGain();master.gain.value=0;master.connect(ac.destination);
+ inputs.forEach(([node,i],j)=>{let m=ac.createAnalyser();m.fftSize=N;node.connect(m,i);an.push(m);let g=ac.createGain();g.gain.value=levels(j);m.connect(g);g.connect(master);gain.push(g)});
+ mode=live?'live':'demo';$('status').textContent=live?'LIVE · browser interface · '+rate+' Hz':'Synthetic noise · steering enabled';
+ $(live?'capture':'demo').setAttribute('aria-pressed','true');
+ }catch(e){if(token===serial){closeAll();$('status').textContent='Unavailable · '+e.message}}
+}
+$('demo').onclick=()=>begin(false);$('capture').onclick=()=>begin(true);$('stop').onclick=closeAll;
+$('monitor').onchange=async()=>{if(!ac&&mode==='demo'){await begin(false);if(ac)$('monitor').checked=true}};
+window.addEventListener('pagehide',closeAll);
+async function poll(){
+ let msg='Head feed offline';
+ try{let s=await (await fetch('/v1/head?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(2000)})).json();
+ if(s.live)msg=s.bearing&&s.age+s.time-s.bearing.time<5?s.bearing.deg+'° clockwise from front · '+(s.age+s.time-s.bearing.time).toFixed(1)+' s ago':s.sound||'Direction unavailable'
+ }catch{}$('bearing').textContent=msg;setTimeout(poll,450)
+}
+poll();render();setInterval(render,100)
+</script></body></html>
