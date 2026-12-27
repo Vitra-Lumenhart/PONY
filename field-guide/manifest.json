@@ -1,0 +1,33 @@
+{
+  "schema": "pony.field-guide.v1",
+  "revision": "02",
+  "reviewed": "2026-12-26",
+  "scope": "PiDog V2, Pi 4, Robot HAT 5",
+  "start": "README.md",
+  "retrieval": "records.jsonl",
+  "database": "catalog/parts.sqlite",
+  "viewer": "catalog/index.html",
+  "regions": "atlas/atlas.json",
+  "catalog": "catalog/catalog.json",
+  "sources": {
+    "assemble_video": "https://docs.sunfounder.com/projects/pidog/en/latest/assemble_video.html",
+    "hardware": "https://docs.sunfounder.com/projects/pidog/en/latest/hardware/cpn_hardware.html",
+    "calibrate": "https://docs.sunfounder.com/projects/pidog/en/latest/python/py_0_calibrate.html",
+    "sound_direction": "https://docs.sunfounder.com/projects/pidog/en/latest/hardware/cpn_sound_direction.html",
+    "6dof_imu": "https://docs.sunfounder.com/projects/pidog/en/latest/hardware/cpn_6dof_imu.html",
+    "dual_touch": "https://docs.sunfounder.com/projects/pidog/en/latest/hardware/cpn_dual_touch.html",
+    "rgb_board": "https://docs.sunfounder.com/projects/pidog/en/latest/hardware/cpn_rgb_board.html",
+    "ultrasonic_module": "https://docs.sunfounder.com/projects/pidog/en/latest/_shared/component/cpn_ultrasonic_module.html",
+    "hat": "https://docs.sunfounder.com/projects/pidog/en/latest/hardware/cpn_robot_hat.html",
+    "camera": "https://docs.sunfounder.com/projects/pidog/en/latest/_shared/component/cpn_camera_module.html",
+    "servo": "https://docs.sunfounder.com/projects/pidog/en/latest/_shared/component/cpn_servo_sf006pro.html"
+  },
+  "faq": "https://docs.sunfounder.com/projects/pidog/en/latest/faq.html",
+  "counts": {
+    "parts": 143,
+    "issues": 21,
+    "regions": 107,
+    "posters": 12
+  },
+  "links": "Join part.faq and part.context to issue.id. Use issue.regions with atlas.id. Only faq indicates direct relevance. Neither relation diagnoses a fault."
+}

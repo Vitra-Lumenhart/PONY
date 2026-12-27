@@ -1,0 +1,3826 @@
+[
+  {
+    "group": "Views",
+    "id": "pi4",
+    "title": "The Raspberry Pi 4 stack",
+    "page": 1,
+    "rect": [
+      847.6923076923076,
+      53.84615384615385,
+      1115.3846153846152,
+      773.8461538461538
+    ],
+    "uv": [
+      0.30206759538998446,
+      0.06784186312988111,
+      0.39745736235524265,
+      0.97498449012372
+    ],
+    "pixels": [
+      804,
+      2161
+    ],
+    "image": "clips/pi4.png",
+    "href": "index.html#pi4",
+    "note": "Bottom to top • Sound direction board on Plate A → Raspberry Pi 4 → Robot HAT 5. Follow 1, 2, 4, 5, then 6. The orange branch at step 3 is for Pi 5. Use the pink FFC route at step 4 for this chassis.",
+    "related": [
+      "01",
+      "02",
+      "04",
+      "05",
+      "06",
+      "66",
+      "study-under"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=847.7,53.8,267.7,720.0",
+    "issues": [
+      "Q1",
+      "Q2",
+      "Q7"
+    ],
+    "parts": [
+      "SYS",
+      "PI4",
+      "A0",
+      "A1",
+      "A2",
+      "A3",
+      "A4"
+    ]
+  },
+  {
+    "id": "01",
+    "title": "Sound board & seven-pin lead",
+    "group": "Pi 3 / 4 / 5",
+    "page": 1,
+    "rect": [
+      847.69,
+      52.31,
+      1115.38,
+      227.69
+    ],
+    "uv": [
+      0.302068,
+      0.065904,
+      0.397457,
+      0.286874
+    ],
+    "pixels": [
+      1551,
+      1017
+    ],
+    "image": "clips/01.png",
+    "href": "index.html#01",
+    "note": "SunFounder assembly sheet 1 · Pi 3 / 4 / 5. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "pi4",
+      "02",
+      "study-under",
+      "skin-sound"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=847.7,52.3,267.7,175.4",
+    "issues": [
+      "Q14"
+    ],
+    "parts": [
+      "SND",
+      "MIC",
+      "SEVEN",
+      "ST-A",
+      "SPI",
+      "TR"
+    ]
+  },
+  {
+    "id": "01-zero",
+    "title": "Sound board & long posts",
+    "group": "Zero 2 W",
+    "page": 1,
+    "rect": [
+      578.46,
+      52.31,
+      844.62,
+      227.69
+    ],
+    "uv": [
+      0.20613,
+      0.065904,
+      0.300971,
+      0.286874
+    ],
+    "pixels": [
+      1551,
+      1023
+    ],
+    "image": "clips/01-zero.png",
+    "href": "index.html#01-zero",
+    "note": "SunFounder assembly sheet 1 · Zero 2 W. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "stack"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=578.5,52.3,266.2,175.4",
+    "issues": [
+      "Q20"
+    ],
+    "parts": [
+      "Standoff-M2.5x30",
+      "ZERO2"
+    ]
+  },
+  {
+    "id": "02",
+    "title": "Pi 4 above the sound board",
+    "group": "Pi 3 / 4 / 5",
+    "page": 1,
+    "rect": [
+      852.3076923076923,
+      229.23076923076923,
+      1110.7692307692307,
+      375.38461538461536
+    ],
+    "uv": [
+      0.30371224654455786,
+      0.28881250303863676,
+      0.3958127112006693,
+      0.4729547029625997
+    ],
+    "pixels": [
+      777,
+      440
+    ],
+    "image": "clips/02.png",
+    "href": "index.html#02",
+    "note": "The horizontal blue board above the sound sensor is the Raspberry Pi. The standoffs keep this layer clear of the HAT.",
+    "related": [
+      "01",
+      "04",
+      "05",
+      "pi4"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=852.3,229.2,258.5,146.2",
+    "issues": [
+      "Q10"
+    ],
+    "parts": [
+      "PI4",
+      "Standoff-M2.5x20",
+      "SP"
+    ]
+  },
+  {
+    "id": "02-zero",
+    "title": "Seven-pin cable at the lower board",
+    "group": "Zero 2 W",
+    "page": 1,
+    "rect": [
+      578.46,
+      227.69,
+      844.62,
+      356.92
+    ],
+    "uv": [
+      0.20613,
+      0.286874,
+      0.300971,
+      0.449695
+    ],
+    "pixels": [
+      1551,
+      753
+    ],
+    "image": "clips/02-zero.png",
+    "href": "index.html#02-zero",
+    "note": "SunFounder assembly sheet 1 · Zero 2 W. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=578.5,227.7,266.2,129.2",
+    "issues": [],
+    "parts": [
+      "ZERO2"
+    ]
+  },
+  {
+    "id": "03",
+    "title": "Pi 5 only · orange FPC",
+    "group": "Pi 3 / 4 / 5",
+    "page": 1,
+    "rect": [
+      938.4615384615385,
+      360.0,
+      1115.3846153846152,
+      521.5384615384615
+    ],
+    "uv": [
+      0.33441240142992834,
+      0.4535713134969194,
+      0.39745736235524265,
+      0.6570969028865628
+    ],
+    "pixels": [
+      532,
+      485
+    ],
+    "image": "clips/03.png",
+    "href": "index.html#03",
+    "note": "Alternate platform. For the Pi 4 select step 4.",
+    "related": [
+      "04",
+      "pi4"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=938.5,360.0,176.9,161.5",
+    "issues": [],
+    "parts": [
+      "FPC",
+      "PI5"
+    ]
+  },
+  {
+    "id": "03-zero",
+    "title": "Zero 2 W header",
+    "group": "Zero 2 W",
+    "page": 1,
+    "rect": [
+      578.46,
+      356.92,
+      844.62,
+      489.23
+    ],
+    "uv": [
+      0.20613,
+      0.449695,
+      0.300971,
+      0.616392
+    ],
+    "pixels": [
+      1551,
+      772
+    ],
+    "image": "clips/03-zero.png",
+    "href": "index.html#03-zero",
+    "note": "SunFounder assembly sheet 1 · Zero 2 W. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=578.5,356.9,266.2,132.3",
+    "issues": [
+      "Q20"
+    ],
+    "parts": [
+      "ZERO2"
+    ]
+  },
+  {
+    "id": "04",
+    "title": "Pi 3 / 4 · pink FFC",
+    "group": "Pi 3 / 4 / 5",
+    "page": 1,
+    "rect": [
+      843.0769230769231,
+      487.6923076923077,
+      1064.6153846153845,
+      641.5384615384615
+    ],
+    "uv": [
+      0.30042294423541105,
+      0.6144534460620661,
+      0.37936619965493507,
+      0.8082873407188693
+    ],
+    "pixels": [
+      665,
+      462
+    ],
+    "image": "clips/04.png",
+    "href": "index.html#04",
+    "note": "Pi 4 camera end. Follow the three latch details and compare the other end at step 66. Disconnect power before handling the ribbon.",
+    "related": [
+      "pi4",
+      "66",
+      "study-lens"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=843.1,487.7,221.5,153.8",
+    "issues": [
+      "Q11"
+    ],
+    "parts": [
+      "PI4",
+      "CAM",
+      "FFC",
+      "PI3"
+    ]
+  },
+  {
+    "id": "04-zero",
+    "title": "Camera cable orientation",
+    "group": "Zero 2 W",
+    "page": 1,
+    "rect": [
+      578.46,
+      489.23,
+      844.62,
+      623.08
+    ],
+    "uv": [
+      0.20613,
+      0.616392,
+      0.300971,
+      0.785027
+    ],
+    "pixels": [
+      1551,
+      780
+    ],
+    "image": "clips/04-zero.png",
+    "href": "index.html#04-zero",
+    "note": "SunFounder assembly sheet 1 · Zero 2 W. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=578.5,489.2,266.2,133.9",
+    "issues": [],
+    "parts": [
+      "ZERO2"
+    ]
+  },
+  {
+    "id": "05",
+    "title": "Robot HAT 5 seating",
+    "group": "Pi 3 / 4 / 5",
+    "page": 1,
+    "rect": [
+      847.69,
+      629.23,
+      1115.38,
+      778.46
+    ],
+    "uv": [
+      0.302068,
+      0.792781,
+      0.397457,
+      0.9808
+    ],
+    "pixels": [
+      1551,
+      865
+    ],
+    "image": "clips/05.png",
+    "href": "index.html#05",
+    "note": "SunFounder assembly sheet 1 · Pi 3 / 4 / 5. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "pi4",
+      "04",
+      "06",
+      "skin-hat"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=847.7,629.2,267.7,149.2",
+    "issues": [
+      "Q10",
+      "Q12",
+      "Q13"
+    ],
+    "parts": [
+      "HAT",
+      "GPIO",
+      "SPK",
+      "AUDIO"
+    ]
+  },
+  {
+    "id": "05-zero",
+    "title": "Robot HAT 5 seating",
+    "group": "Zero 2 W",
+    "page": 1,
+    "rect": [
+      578.46,
+      623.08,
+      844.62,
+      778.46
+    ],
+    "uv": [
+      0.20613,
+      0.785027,
+      0.300971,
+      0.9808
+    ],
+    "pixels": [
+      1551,
+      906
+    ],
+    "image": "clips/05-zero.png",
+    "href": "index.html#05-zero",
+    "note": "SunFounder assembly sheet 1 · Zero 2 W. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=578.5,623.1,266.2,155.4",
+    "issues": [],
+    "parts": [
+      "ZERO2"
+    ]
+  },
+  {
+    "id": "06",
+    "title": "Check the stacked headers",
+    "group": "Power",
+    "page": 1,
+    "rect": [
+      1130.77,
+      52.31,
+      1406.15,
+      221.54
+    ],
+    "uv": [
+      0.40294,
+      0.065904,
+      0.50107,
+      0.279121
+    ],
+    "pixels": [
+      1551,
+      953
+    ],
+    "image": "clips/06.png",
+    "href": "index.html#06",
+    "note": "SunFounder assembly sheet 1 · Power. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "pi4",
+      "05",
+      "01-zero"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=1130.8,52.3,275.4,169.2",
+    "issues": [
+      "Q10",
+      "Q14"
+    ],
+    "parts": [
+      "HAT",
+      "SND",
+      "SEVEN"
+    ]
+  },
+  {
+    "id": "07",
+    "title": "Mount the tail servo",
+    "group": "Power",
+    "page": 1,
+    "rect": [
+      1130.77,
+      221.54,
+      1406.15,
+      340.0
+    ],
+    "uv": [
+      0.40294,
+      0.279121,
+      0.50107,
+      0.428373
+    ],
+    "pixels": [
+      1551,
+      668
+    ],
+    "image": "clips/07.png",
+    "href": "index.html#07",
+    "note": "SunFounder assembly sheet 1 · Power. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=1130.8,221.5,275.4,118.5",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "08",
+    "title": "Battery loop tape",
+    "group": "Power",
+    "page": 1,
+    "rect": [
+      1130.77,
+      340.0,
+      1406.15,
+      483.08
+    ],
+    "uv": [
+      0.40294,
+      0.428373,
+      0.50107,
+      0.608638
+    ],
+    "pixels": [
+      1551,
+      806
+    ],
+    "image": "clips/08.png",
+    "href": "index.html#08",
+    "note": "SunFounder assembly sheet 1 · Power. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=1130.8,340.0,275.4,143.1",
+    "issues": [
+      "Q19"
+    ],
+    "parts": [
+      "BAT",
+      "LoopTape"
+    ]
+  },
+  {
+    "id": "09",
+    "title": "Fit the pack",
+    "group": "Power",
+    "page": 1,
+    "rect": [
+      1130.77,
+      483.08,
+      1406.15,
+      636.92
+    ],
+    "uv": [
+      0.40294,
+      0.608638,
+      0.50107,
+      0.802472
+    ],
+    "pixels": [
+      1551,
+      867
+    ],
+    "image": "clips/09.png",
+    "href": "index.html#09",
+    "note": "SunFounder assembly sheet 1 · Power. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=1130.8,483.1,275.4,153.8",
+    "issues": [
+      "Q19"
+    ],
+    "parts": [
+      "BAT"
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Connect battery lead",
+    "group": "Power",
+    "page": 1,
+    "rect": [
+      1130.77,
+      636.92,
+      1406.15,
+      778.46
+    ],
+    "uv": [
+      0.40294,
+      0.802472,
+      0.50107,
+      0.9808
+    ],
+    "pixels": [
+      1551,
+      798
+    ],
+    "image": "clips/10.png",
+    "href": "index.html#10",
+    "note": "SunFounder assembly sheet 1 · Power. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-hat",
+      "power"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=1130.8,636.9,275.4,141.5",
+    "issues": [
+      "Q19"
+    ],
+    "parts": [
+      "BAT"
+    ]
+  },
+  {
+    "id": "11",
+    "title": "USB-C, P11 & ZERO",
+    "group": "Power",
+    "page": 1,
+    "rect": [
+      1401.54,
+      52.31,
+      1658.46,
+      770.77
+    ],
+    "uv": [
+      0.499426,
+      0.065904,
+      0.590978,
+      0.971108
+    ],
+    "pixels": [
+      555,
+      1551
+    ],
+    "image": "clips/11.png",
+    "href": "index.html#11",
+    "note": "SunFounder assembly sheet 1 · Power. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "study-zero",
+      "10",
+      "44"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=1401.5,52.3,256.9,718.5",
+    "issues": [
+      "Q8",
+      "Q19"
+    ],
+    "parts": [
+      "SER",
+      "USB"
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Plate B & tail arm",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      1701.54,
+      52.31,
+      1964.62,
+      218.46
+    ],
+    "uv": [
+      0.606328,
+      0.065904,
+      0.700073,
+      0.275244
+    ],
+    "pixels": [
+      1551,
+      980
+    ],
+    "image": "clips/12.png",
+    "href": "index.html#12",
+    "note": "SunFounder assembly sheet 1 · Legs. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "study-tail"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=1701.5,52.3,263.1,166.2",
+    "issues": [],
+    "parts": [
+      "ARM",
+      "TAIL",
+      "ST-B",
+      "Screw-M1.5x3",
+      "CableTie"
+    ]
+  },
+  {
+    "id": "13",
+    "title": "Tail horn alignment",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      1701.54,
+      218.46,
+      1964.62,
+      464.62
+    ],
+    "uv": [
+      0.606328,
+      0.275244,
+      0.700073,
+      0.585378
+    ],
+    "pixels": [
+      1551,
+      1451
+    ],
+    "image": "clips/13.png",
+    "href": "index.html#13",
+    "note": "SunFounder assembly sheet 1 · Legs. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "study-tail"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=1701.5,218.5,263.1,246.2",
+    "issues": [],
+    "parts": [
+      "TAIL"
+    ]
+  },
+  {
+    "id": "14",
+    "title": "Identify mirrored legs",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      1701.54,
+      464.62,
+      1964.62,
+      773.85
+    ],
+    "uv": [
+      0.606328,
+      0.585378,
+      0.700073,
+      0.974984
+    ],
+    "pixels": [
+      1320,
+      1551
+    ],
+    "image": "clips/14.png",
+    "href": "index.html#14",
+    "note": "SunFounder assembly sheet 1 · Legs. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "plates"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=1701.5,464.6,263.1,309.2",
+    "issues": [
+      "Q9"
+    ],
+    "parts": [
+      "front_left_leg_a",
+      "front_left_leg_b",
+      "front_left_acrylic",
+      "front_right_leg_a",
+      "front_right_leg_b",
+      "front_right_acrylic",
+      "back_left_leg_a",
+      "back_left_leg_b",
+      "back_left_acrylic",
+      "back_right_leg_a",
+      "back_right_leg_b",
+      "back_right_acrylic",
+      "ST-C",
+      "ST-D",
+      "RedDotSticker"
+    ]
+  },
+  {
+    "id": "15",
+    "title": "Four leg horns",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      1969.23,
+      52.31,
+      2212.31,
+      209.23
+    ],
+    "uv": [
+      0.701718,
+      0.065904,
+      0.788336,
+      0.263614
+    ],
+    "pixels": [
+      1551,
+      1002
+    ],
+    "image": "clips/15.png",
+    "href": "index.html#15",
+    "note": "SunFounder assembly sheet 1 · Legs. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=1969.2,52.3,243.1,156.9",
+    "issues": [],
+    "parts": [
+      "ARM"
+    ]
+  },
+  {
+    "id": "16",
+    "title": "Knee hardware",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      1969.23,
+      209.23,
+      2212.31,
+      369.23
+    ],
+    "uv": [
+      0.701718,
+      0.263614,
+      0.788336,
+      0.465201
+    ],
+    "pixels": [
+      1551,
+      1021
+    ],
+    "image": "clips/16.png",
+    "href": "index.html#16",
+    "note": "SunFounder assembly sheet 1 · Legs. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=1969.2,209.2,243.1,160.0",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "17",
+    "title": "Link the shins",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      1969.23,
+      369.23,
+      2212.31,
+      540.0
+    ],
+    "uv": [
+      0.701718,
+      0.465201,
+      0.788336,
+      0.680357
+    ],
+    "pixels": [
+      1551,
+      1090
+    ],
+    "image": "clips/17.png",
+    "href": "index.html#17",
+    "note": "SunFounder assembly sheet 1 · Legs. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=1969.2,369.2,243.1,170.8",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "18",
+    "title": "Foot pads",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      1969.23,
+      540.0,
+      2212.31,
+      615.38
+    ],
+    "uv": [
+      0.701718,
+      0.680357,
+      0.788336,
+      0.775336
+    ],
+    "pixels": [
+      1551,
+      482
+    ],
+    "image": "clips/18.png",
+    "href": "index.html#18",
+    "note": "SunFounder assembly sheet 1 · Legs. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "acrylic"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=1969.2,540.0,243.1,75.4",
+    "issues": [],
+    "parts": [
+      "AC-D"
+    ]
+  },
+  {
+    "id": "19",
+    "title": "Pair the feet",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      1969.23,
+      615.38,
+      2212.31,
+      778.46
+    ],
+    "uv": [
+      0.701718,
+      0.775336,
+      0.788336,
+      0.9808
+    ],
+    "pixels": [
+      1551,
+      1040
+    ],
+    "image": "clips/19.png",
+    "href": "index.html#19",
+    "note": "SunFounder assembly sheet 1 · Legs. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=1969.2,615.4,243.1,163.1",
+    "issues": [
+      "Q9"
+    ],
+    "parts": [
+      "front_left_leg_a",
+      "front_left_leg_b",
+      "front_left_acrylic",
+      "front_right_leg_a",
+      "front_right_leg_b",
+      "front_right_acrylic",
+      "back_left_leg_a",
+      "back_left_leg_b",
+      "back_left_acrylic",
+      "back_right_leg_a",
+      "back_right_leg_b",
+      "back_right_acrylic"
+    ]
+  },
+  {
+    "id": "20",
+    "title": "First P11 connection",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      2256.92,
+      52.31,
+      2535.38,
+      236.92
+    ],
+    "uv": [
+      0.804234,
+      0.065904,
+      0.903462,
+      0.298504
+    ],
+    "pixels": [
+      1551,
+      1028
+    ],
+    "image": "clips/20.png",
+    "href": "index.html#20",
+    "note": "SunFounder assembly sheet 1 · Legs. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=2256.9,52.3,278.5,184.6",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "21",
+    "title": "Index the first pair",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      2256.92,
+      52.31,
+      2535.38,
+      235.38
+    ],
+    "uv": [
+      0.804234,
+      0.065904,
+      0.903462,
+      0.296566
+    ],
+    "pixels": [
+      1551,
+      1020
+    ],
+    "image": "clips/21.png",
+    "href": "index.html#21",
+    "note": "SunFounder assembly sheet 1 · Legs. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=2256.9,52.3,278.5,183.1",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "22",
+    "title": "Second P11 connection",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      2256.92,
+      232.31,
+      2535.38,
+      412.31
+    ],
+    "uv": [
+      0.804234,
+      0.292689,
+      0.903462,
+      0.519475
+    ],
+    "pixels": [
+      1551,
+      1003
+    ],
+    "image": "clips/22.png",
+    "href": "index.html#22",
+    "note": "SunFounder assembly sheet 1 · Legs. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=2256.9,232.3,278.5,180.0",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "23",
+    "title": "Index the opposite pair",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      2256.92,
+      232.31,
+      2535.38,
+      412.31
+    ],
+    "uv": [
+      0.804234,
+      0.292689,
+      0.903462,
+      0.519475
+    ],
+    "pixels": [
+      1551,
+      1003
+    ],
+    "image": "clips/23.png",
+    "href": "index.html#23",
+    "note": "SunFounder assembly sheet 1 · Legs. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=2256.9,232.3,278.5,180.0",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "24",
+    "title": "Upper plate horns",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      2256.92,
+      410.77,
+      2533.85,
+      775.38
+    ],
+    "uv": [
+      0.804234,
+      0.517536,
+      0.902913,
+      0.976923
+    ],
+    "pixels": [
+      1178,
+      1551
+    ],
+    "image": "clips/24.png",
+    "href": "index.html#24",
+    "note": "SunFounder assembly sheet 1 · Legs. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=2256.9,410.8,276.9,364.6",
+    "issues": [],
+    "parts": [
+      "ARM",
+      "ST-E"
+    ]
+  },
+  {
+    "id": "25",
+    "title": "P11 & first side",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      2543.08,
+      243.08,
+      2793.85,
+      487.69
+    ],
+    "uv": [
+      0.906203,
+      0.306258,
+      0.995562,
+      0.614453
+    ],
+    "pixels": [
+      1551,
+      1513
+    ],
+    "image": "clips/25.png",
+    "href": "index.html#25",
+    "note": "SunFounder assembly sheet 1 · Legs. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=2543.1,243.1,250.8,244.6",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "26",
+    "title": "Fit the first side",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      2543.08,
+      243.08,
+      2793.85,
+      489.23
+    ],
+    "uv": [
+      0.906203,
+      0.306258,
+      0.995562,
+      0.616392
+    ],
+    "pixels": [
+      1551,
+      1522
+    ],
+    "image": "clips/26.png",
+    "href": "index.html#26",
+    "note": "SunFounder assembly sheet 1 · Legs. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=2543.1,243.1,250.8,246.2",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "27",
+    "title": "Opposite P11 connection",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      2543.08,
+      486.15,
+      2793.85,
+      776.92
+    ],
+    "uv": [
+      0.906203,
+      0.612515,
+      0.995562,
+      0.978861
+    ],
+    "pixels": [
+      1338,
+      1551
+    ],
+    "image": "clips/27.png",
+    "href": "index.html#27",
+    "note": "SunFounder assembly sheet 1 · Legs. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=2543.1,486.1,250.8,290.8",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "28",
+    "title": "Fit the opposite side",
+    "group": "Legs",
+    "page": 1,
+    "rect": [
+      2543.08,
+      487.69,
+      2793.85,
+      776.92
+    ],
+    "uv": [
+      0.906203,
+      0.614453,
+      0.995562,
+      0.978861
+    ],
+    "pixels": [
+      1345,
+      1551
+    ],
+    "image": "clips/28.png",
+    "href": "index.html#28",
+    "note": "SunFounder assembly sheet 1 · Legs. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=1&viewrect=2543.1,487.7,250.8,289.2",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "29",
+    "title": "Power off",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      21.54,
+      49.23,
+      250.77,
+      144.62
+    ],
+    "uv": [
+      0.007675,
+      0.062027,
+      0.089359,
+      0.182204
+    ],
+    "pixels": [
+      1551,
+      646
+    ],
+    "image": "clips/29.png",
+    "href": "index.html#29",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=21.5,49.2,229.2,95.4",
+    "issues": [],
+    "parts": [
+      "SW"
+    ]
+  },
+  {
+    "id": "30",
+    "title": "Controller stack on the chassis",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      21.54,
+      144.62,
+      287.69,
+      384.62
+    ],
+    "uv": [
+      0.007675,
+      0.182204,
+      0.102517,
+      0.484585
+    ],
+    "pixels": [
+      1551,
+      1398
+    ],
+    "image": "clips/30.png",
+    "href": "index.html#30",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=21.5,144.6,266.1,240.0",
+    "issues": [],
+    "parts": [
+      "BODY"
+    ]
+  },
+  {
+    "id": "31",
+    "title": "Plate F & rivets",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      269.23,
+      49.23,
+      550.77,
+      193.85
+    ],
+    "uv": [
+      0.095938,
+      0.062027,
+      0.196262,
+      0.244231
+    ],
+    "pixels": [
+      1551,
+      797
+    ],
+    "image": "clips/31.png",
+    "href": "index.html#31",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=269.2,49.2,281.5,144.6",
+    "issues": [],
+    "parts": [
+      "ST-F"
+    ]
+  },
+  {
+    "id": "32",
+    "title": "Tail servo · P9",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      278.46,
+      187.69,
+      544.62,
+      360.0
+    ],
+    "uv": [
+      0.099227,
+      0.236477,
+      0.194069,
+      0.453571
+    ],
+    "pixels": [
+      1551,
+      1004
+    ],
+    "image": "clips/32.png",
+    "href": "index.html#32",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "legs",
+      "study-tail"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=278.5,187.7,266.2,172.3",
+    "issues": [
+      "Q5"
+    ],
+    "parts": [
+      "TAIL",
+      "P9"
+    ]
+  },
+  {
+    "id": "33",
+    "title": "Leg harness · P0–P3",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      23.08,
+      367.69,
+      547.69,
+      583.08
+    ],
+    "uv": [
+      0.008223,
+      0.463263,
+      0.195165,
+      0.73463
+    ],
+    "pixels": [
+      1551,
+      637
+    ],
+    "image": "clips/33.png",
+    "href": "index.html#33",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-hat",
+      "legs"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=23.1,367.7,524.6,215.4",
+    "issues": [],
+    "parts": [
+      "P0",
+      "P1",
+      "P2",
+      "P3"
+    ]
+  },
+  {
+    "id": "34",
+    "title": "Leg harness · P7, P8, P10, P11",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      32.31,
+      575.38,
+      544.62,
+      783.08
+    ],
+    "uv": [
+      0.011513,
+      0.724939,
+      0.194069,
+      0.986615
+    ],
+    "pixels": [
+      1551,
+      630
+    ],
+    "image": "clips/34.png",
+    "href": "index.html#34",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "legs"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=32.3,575.4,512.3,207.7",
+    "issues": [],
+    "parts": [
+      "P7",
+      "P8",
+      "P10",
+      "P11"
+    ]
+  },
+  {
+    "id": "35",
+    "title": "Chest light bar",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      573.85,
+      49.23,
+      815.38,
+      146.15
+    ],
+    "uv": [
+      0.204485,
+      0.062027,
+      0.290555,
+      0.184142
+    ],
+    "pixels": [
+      1551,
+      623
+    ],
+    "image": "clips/35.png",
+    "href": "index.html#35",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-rgb",
+      "study-pixels"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=573.9,49.2,241.5,96.9",
+    "issues": [
+      "Q17"
+    ],
+    "parts": [
+      "RGB",
+      "PIX",
+      "ST-G",
+      "Rivet-R2655",
+      "LED00",
+      "LED01",
+      "LED02",
+      "LED03",
+      "LED04",
+      "LED05",
+      "LED06",
+      "LED07",
+      "LED08",
+      "LED09",
+      "LED10"
+    ]
+  },
+  {
+    "id": "36",
+    "title": "RGB cable polarity",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      573.85,
+      146.15,
+      815.38,
+      355.38
+    ],
+    "uv": [
+      0.204485,
+      0.184142,
+      0.290555,
+      0.447756
+    ],
+    "pixels": [
+      1551,
+      1344
+    ],
+    "image": "clips/36.png",
+    "href": "index.html#36",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-rgb",
+      "leads",
+      "study-pixels"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=573.9,146.2,241.5,209.2",
+    "issues": [
+      "Q17",
+      "Q18"
+    ],
+    "parts": [
+      "RGB",
+      "FOUR"
+    ]
+  },
+  {
+    "id": "37",
+    "title": "6-DOF IMU lead",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      573.85,
+      355.38,
+      815.38,
+      498.46
+    ],
+    "uv": [
+      0.204485,
+      0.447756,
+      0.290555,
+      0.628022
+    ],
+    "pixels": [
+      1551,
+      919
+    ],
+    "image": "clips/37.png",
+    "href": "index.html#37",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-imu",
+      "leads",
+      "study-body"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=573.9,355.4,241.5,143.1",
+    "issues": [
+      "Q6",
+      "Q18"
+    ],
+    "parts": [
+      "IMU",
+      "FOUR",
+      "I2C",
+      "JST"
+    ]
+  },
+  {
+    "id": "38",
+    "title": "Close the front",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      573.85,
+      498.46,
+      815.38,
+      636.92
+    ],
+    "uv": [
+      0.204485,
+      0.628022,
+      0.290555,
+      0.802472
+    ],
+    "pixels": [
+      1551,
+      890
+    ],
+    "image": "clips/38.png",
+    "href": "index.html#38",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=573.9,498.5,241.5,138.5",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "39",
+    "title": "IMU orientation",
+    "group": "Chassis",
+    "page": 2,
+    "rect": [
+      573.85,
+      636.92,
+      815.38,
+      778.46
+    ],
+    "uv": [
+      0.204485,
+      0.802472,
+      0.290555,
+      0.9808
+    ],
+    "pixels": [
+      1551,
+      909
+    ],
+    "image": "clips/39.png",
+    "href": "index.html#39",
+    "note": "SunFounder assembly sheet 2 · Chassis. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-imu",
+      "study-body"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=573.9,636.9,241.5,141.5",
+    "issues": [
+      "Q18"
+    ],
+    "parts": [
+      "IMU"
+    ]
+  },
+  {
+    "id": "40",
+    "title": "Plate H & rear closure",
+    "group": "Stand",
+    "page": 2,
+    "rect": [
+      830.77,
+      49.23,
+      1103.08,
+      210.77
+    ],
+    "uv": [
+      0.296037,
+      0.062027,
+      0.393072,
+      0.265552
+    ],
+    "pixels": [
+      1551,
+      920
+    ],
+    "image": "clips/40.png",
+    "href": "index.html#40",
+    "note": "SunFounder assembly sheet 2 · Stand. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=830.8,49.2,272.3,161.5",
+    "issues": [],
+    "parts": [
+      "BODY",
+      "ST-H"
+    ]
+  },
+  {
+    "id": "41",
+    "title": "Acrylic support frame",
+    "group": "Stand",
+    "page": 2,
+    "rect": [
+      830.77,
+      210.77,
+      1103.08,
+      349.23
+    ],
+    "uv": [
+      0.296037,
+      0.265552,
+      0.393072,
+      0.440003
+    ],
+    "pixels": [
+      1551,
+      789
+    ],
+    "image": "clips/41.png",
+    "href": "index.html#41",
+    "note": "SunFounder assembly sheet 2 · Stand. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "acrylic",
+      "study-support"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=830.8,210.8,272.3,138.5",
+    "issues": [
+      "Q4"
+    ],
+    "parts": [
+      "STAND",
+      "AC-A",
+      "AC-B"
+    ]
+  },
+  {
+    "id": "42",
+    "title": "Stand clearance",
+    "group": "Stand",
+    "page": 2,
+    "rect": [
+      830.77,
+      349.23,
+      1103.08,
+      630.77
+    ],
+    "uv": [
+      0.296037,
+      0.440003,
+      0.393072,
+      0.794719
+    ],
+    "pixels": [
+      1500,
+      1551
+    ],
+    "image": "clips/42.png",
+    "href": "index.html#42",
+    "note": "SunFounder assembly sheet 2 · Stand. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "study-support",
+      "41",
+      "43"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=830.8,349.2,272.3,281.5",
+    "issues": [
+      "Q4"
+    ],
+    "parts": [
+      "STAND"
+    ]
+  },
+  {
+    "id": "43",
+    "title": "Plate I & horn",
+    "group": "Stand",
+    "page": 2,
+    "rect": [
+      830.77,
+      630.77,
+      1103.08,
+      778.46
+    ],
+    "uv": [
+      0.296037,
+      0.794719,
+      0.393072,
+      0.9808
+    ],
+    "pixels": [
+      1551,
+      842
+    ],
+    "image": "clips/43.png",
+    "href": "index.html#43",
+    "note": "SunFounder assembly sheet 2 · Stand. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=830.8,630.8,272.3,147.7",
+    "issues": [],
+    "parts": [
+      "ARM",
+      "ST-I"
+    ]
+  },
+  {
+    "id": "44",
+    "title": "P5 & ZERO routine",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1124.62,
+      49.23,
+      1389.23,
+      338.46
+    ],
+    "uv": [
+      0.400747,
+      0.062027,
+      0.49504,
+      0.426435
+    ],
+    "pixels": [
+      1419,
+      1551
+    ],
+    "image": "clips/44.png",
+    "href": "index.html#44",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "study-zero"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1124.6,49.2,264.6,289.2",
+    "issues": [
+      "Q8",
+      "Q10"
+    ],
+    "parts": [
+      "SER",
+      "ZERO"
+    ]
+  },
+  {
+    "id": "45",
+    "title": "P5 connection and bracket",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1123.08,
+      338.46,
+      1393.85,
+      513.85
+    ],
+    "uv": [
+      0.400198,
+      0.426435,
+      0.496685,
+      0.647405
+    ],
+    "pixels": [
+      1551,
+      1005
+    ],
+    "image": "clips/45.png",
+    "href": "index.html#45",
+    "note": "SunFounder assembly sheet 2 · Neck. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1123.1,338.5,270.8,175.4",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "46",
+    "title": "Bracket on servo",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1123.08,
+      338.46,
+      1393.85,
+      513.85
+    ],
+    "uv": [
+      0.400198,
+      0.426435,
+      0.496685,
+      0.647405
+    ],
+    "pixels": [
+      1551,
+      1005
+    ],
+    "image": "clips/46.png",
+    "href": "index.html#46",
+    "note": "SunFounder assembly sheet 2 · Neck. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1123.1,338.5,270.8,175.4",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "47",
+    "title": "Servo & fasteners",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1124.62,
+      513.85,
+      1393.85,
+      641.54
+    ],
+    "uv": [
+      0.400747,
+      0.647405,
+      0.496685,
+      0.808287
+    ],
+    "pixels": [
+      1551,
+      736
+    ],
+    "image": "clips/47.png",
+    "href": "index.html#47",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1124.6,513.9,269.2,127.7",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "48",
+    "title": "Offset standoff",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1124.62,
+      640.0,
+      1389.23,
+      776.92
+    ],
+    "uv": [
+      0.400747,
+      0.806349,
+      0.49504,
+      0.978861
+    ],
+    "pixels": [
+      1551,
+      803
+    ],
+    "image": "clips/48.png",
+    "href": "index.html#48",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1124.6,640.0,264.6,136.9",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "49",
+    "title": "Plate J & servo",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1400.0,
+      49.23,
+      1687.69,
+      152.31
+    ],
+    "uv": [
+      0.498878,
+      0.062027,
+      0.601394,
+      0.191896
+    ],
+    "pixels": [
+      1551,
+      556
+    ],
+    "image": "clips/49.png",
+    "href": "index.html#49",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1400.0,49.2,287.7,103.1",
+    "issues": [],
+    "parts": [
+      "ST-J"
+    ]
+  },
+  {
+    "id": "50",
+    "title": "Plate K & horn",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1400.0,
+      152.31,
+      1687.69,
+      266.15
+    ],
+    "uv": [
+      0.498878,
+      0.191896,
+      0.601394,
+      0.335333
+    ],
+    "pixels": [
+      1551,
+      614
+    ],
+    "image": "clips/50.png",
+    "href": "index.html#50",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1400.0,152.3,287.7,113.8",
+    "issues": [],
+    "parts": [
+      "ARM",
+      "ST-K"
+    ]
+  },
+  {
+    "id": "51",
+    "title": "Spring washer stack",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1400.0,
+      266.15,
+      1687.69,
+      378.46
+    ],
+    "uv": [
+      0.498878,
+      0.335333,
+      0.601394,
+      0.476831
+    ],
+    "pixels": [
+      1551,
+      607
+    ],
+    "image": "clips/51.png",
+    "href": "index.html#51",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "hardware",
+      "study-pivot"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1400.0,266.1,287.7,112.3",
+    "issues": [],
+    "parts": [
+      "Washer-Spring"
+    ]
+  },
+  {
+    "id": "52",
+    "title": "P5 & horn joint",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1396.92,
+      376.92,
+      1690.77,
+      538.46
+    ],
+    "uv": [
+      0.497781,
+      0.474893,
+      0.602491,
+      0.678419
+    ],
+    "pixels": [
+      1551,
+      853
+    ],
+    "image": "clips/52.png",
+    "href": "index.html#52",
+    "note": "SunFounder assembly sheet 2 · Neck. This view shares a drawing with the adjacent operation.",
+    "related": [
+      "study-zero"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1396.9,376.9,293.8,161.5",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "53",
+    "title": "Horn joint hardware",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1396.92,
+      376.92,
+      1690.77,
+      538.46
+    ],
+    "uv": [
+      0.497781,
+      0.474893,
+      0.602491,
+      0.678419
+    ],
+    "pixels": [
+      1551,
+      853
+    ],
+    "image": "clips/53.png",
+    "href": "index.html#53",
+    "note": "SunFounder assembly sheet 2 · Neck. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1396.9,376.9,293.8,161.5",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "54",
+    "title": "Plate L standoffs",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1400.0,
+      536.92,
+      1687.69,
+      655.38
+    ],
+    "uv": [
+      0.498878,
+      0.67648,
+      0.601394,
+      0.825732
+    ],
+    "pixels": [
+      1551,
+      640
+    ],
+    "image": "clips/54.png",
+    "href": "index.html#54",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "study-pivot"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1400.0,536.9,287.7,118.5",
+    "issues": [],
+    "parts": [
+      "ST-L",
+      "Standoff-M3x11"
+    ]
+  },
+  {
+    "id": "55",
+    "title": "Metal pivot washer",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1400.0,
+      655.38,
+      1687.69,
+      781.54
+    ],
+    "uv": [
+      0.498878,
+      0.825732,
+      0.601394,
+      0.984676
+    ],
+    "pixels": [
+      1551,
+      680
+    ],
+    "image": "clips/55.png",
+    "href": "index.html#55",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "hardware",
+      "neck",
+      "study-pivot"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1400.0,655.4,287.7,126.2",
+    "issues": [],
+    "parts": [
+      "Washer-Metal"
+    ]
+  },
+  {
+    "id": "56",
+    "title": "Plate M & servo",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1692.31,
+      49.23,
+      1980.0,
+      183.08
+    ],
+    "uv": [
+      0.603039,
+      0.062027,
+      0.705555,
+      0.230662
+    ],
+    "pixels": [
+      1551,
+      722
+    ],
+    "image": "clips/56.png",
+    "href": "index.html#56",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1692.3,49.2,287.7,133.9",
+    "issues": [],
+    "parts": [
+      "ST-M"
+    ]
+  },
+  {
+    "id": "57",
+    "title": "Plate N & horn",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1692.31,
+      183.08,
+      1980.0,
+      323.08
+    ],
+    "uv": [
+      0.603039,
+      0.230662,
+      0.705555,
+      0.407051
+    ],
+    "pixels": [
+      1551,
+      755
+    ],
+    "image": "clips/57.png",
+    "href": "index.html#57",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1692.3,183.1,287.7,140.0",
+    "issues": [],
+    "parts": [
+      "ARM",
+      "ST-N"
+    ]
+  },
+  {
+    "id": "58",
+    "title": "P5 & lower bracket",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1689.23,
+      324.62,
+      1980.0,
+      536.92
+    ],
+    "uv": [
+      0.601942,
+      0.40899,
+      0.705555,
+      0.67648
+    ],
+    "pixels": [
+      1551,
+      1133
+    ],
+    "image": "clips/58.png",
+    "href": "index.html#58",
+    "note": "SunFounder assembly sheet 2 · Neck. This view shares a drawing with the adjacent operation.",
+    "related": [
+      "study-zero"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1689.2,324.6,290.8,212.3",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "59",
+    "title": "Lower bracket screw",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1689.23,
+      324.62,
+      1980.0,
+      536.92
+    ],
+    "uv": [
+      0.601942,
+      0.40899,
+      0.705555,
+      0.67648
+    ],
+    "pixels": [
+      1551,
+      1133
+    ],
+    "image": "clips/59.png",
+    "href": "index.html#59",
+    "note": "SunFounder assembly sheet 2 · Neck. This view shares a drawing with the adjacent operation.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1689.2,324.6,290.8,212.3",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "60",
+    "title": "Power off",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1689.23,
+      535.38,
+      1980.0,
+      629.23
+    ],
+    "uv": [
+      0.601942,
+      0.674542,
+      0.705555,
+      0.792781
+    ],
+    "pixels": [
+      1551,
+      502
+    ],
+    "image": "clips/60.png",
+    "href": "index.html#60",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1689.2,535.4,290.8,93.9",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "61",
+    "title": "Pivot washer & rivet",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1689.23,
+      629.23,
+      1980.0,
+      780.0
+    ],
+    "uv": [
+      0.601942,
+      0.792781,
+      0.705555,
+      0.982738
+    ],
+    "pixels": [
+      1551,
+      804
+    ],
+    "image": "clips/61.png",
+    "href": "index.html#61",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "hardware",
+      "neck",
+      "study-pivot"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1689.2,629.2,290.8,150.8",
+    "issues": [],
+    "parts": [
+      "Washer-Metal"
+    ]
+  },
+  {
+    "id": "62",
+    "title": "Join the pivots",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1978.46,
+      49.23,
+      2218.46,
+      186.15
+    ],
+    "uv": [
+      0.705007,
+      0.062027,
+      0.790529,
+      0.234539
+    ],
+    "pixels": [
+      1551,
+      886
+    ],
+    "image": "clips/62.png",
+    "href": "index.html#62",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1978.5,49.2,240.0,136.9",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "63",
+    "title": "Head PWM · P4 yaw, P6 roll, P5 pitch",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1978.46,
+      186.15,
+      2218.46,
+      323.08
+    ],
+    "uv": [
+      0.705007,
+      0.234539,
+      0.790529,
+      0.407051
+    ],
+    "pixels": [
+      1551,
+      885
+    ],
+    "image": "clips/63.png",
+    "href": "index.html#63",
+    "note": "Final head connections on the PWM bank. The drawing labels P4, P6 and P5. The installed driver assigns yaw, roll and pitch in that order.",
+    "related": [
+      "neck",
+      "study-zero",
+      "44",
+      "64"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1978.5,186.2,240.0,136.9",
+    "issues": [
+      "Q5",
+      "Q8"
+    ],
+    "parts": [
+      "SER",
+      "P4",
+      "P5",
+      "P6",
+      "N1",
+      "N2",
+      "N3",
+      "PWM"
+    ]
+  },
+  {
+    "id": "64",
+    "title": "Spring washer placement",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1978.46,
+      323.08,
+      2218.46,
+      441.54
+    ],
+    "uv": [
+      0.705007,
+      0.407051,
+      0.790529,
+      0.556303
+    ],
+    "pixels": [
+      1551,
+      766
+    ],
+    "image": "clips/64.png",
+    "href": "index.html#64",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "hardware",
+      "neck",
+      "study-pivot"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1978.5,323.1,240.0,118.5",
+    "issues": [],
+    "parts": [
+      "Washer-Spring"
+    ]
+  },
+  {
+    "id": "65",
+    "title": "Plate O mount",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1978.46,
+      441.54,
+      2218.46,
+      567.69
+    ],
+    "uv": [
+      0.705007,
+      0.556303,
+      0.790529,
+      0.715247
+    ],
+    "pixels": [
+      1551,
+      816
+    ],
+    "image": "clips/65.png",
+    "href": "index.html#65",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=1978.5,441.5,240.0,126.2",
+    "issues": [],
+    "parts": [
+      "ST-O"
+    ]
+  },
+  {
+    "id": "66",
+    "title": "Camera ribbon latch",
+    "group": "Neck",
+    "page": 2,
+    "rect": [
+      1978.46,
+      567.69,
+      2218.46,
+      780.0
+    ],
+    "uv": [
+      0.705007,
+      0.715247,
+      0.790529,
+      0.982738
+    ],
+    "pixels": [
+      1551,
+      1372
+    ],
+    "image": "clips/66.png",
+    "href": "index.html#66",
+    "note": "SunFounder assembly sheet 2 · Neck. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-camera",
+      "leads",
+      "face",
+      "study-lens"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1978.5,567.7,240.0,212.3",
+    "issues": [
+      "Q7",
+      "Q11"
+    ],
+    "parts": [
+      "CAM",
+      "FFC",
+      "CSI"
+    ]
+  },
+  {
+    "id": "67",
+    "title": "Camera in Plate P",
+    "group": "Head",
+    "page": 2,
+    "rect": [
+      2244.62,
+      49.23,
+      2466.15,
+      201.54
+    ],
+    "uv": [
+      0.799849,
+      0.062027,
+      0.878792,
+      0.253922
+    ],
+    "pixels": [
+      1551,
+      1067
+    ],
+    "image": "clips/67.png",
+    "href": "index.html#67",
+    "note": "SunFounder assembly sheet 2 · Head. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-camera",
+      "plates",
+      "study-lens"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=2244.6,49.2,221.5,152.3",
+    "issues": [
+      "Q11"
+    ],
+    "parts": [
+      "CAM",
+      "ST-P"
+    ]
+  },
+  {
+    "id": "68",
+    "title": "Plate Q face",
+    "group": "Head",
+    "page": 2,
+    "rect": [
+      2244.62,
+      201.54,
+      2466.15,
+      330.77
+    ],
+    "uv": [
+      0.799849,
+      0.253922,
+      0.878792,
+      0.416743
+    ],
+    "pixels": [
+      1551,
+      905
+    ],
+    "image": "clips/68.png",
+    "href": "index.html#68",
+    "note": "SunFounder assembly sheet 2 · Head. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "plates"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=2244.6,201.5,221.5,129.2",
+    "issues": [],
+    "parts": [
+      "ST-Q"
+    ]
+  },
+  {
+    "id": "69",
+    "title": "Ultrasound mounting",
+    "group": "Head",
+    "page": 2,
+    "rect": [
+      2244.62,
+      330.77,
+      2466.15,
+      495.38
+    ],
+    "uv": [
+      0.799849,
+      0.416743,
+      0.878792,
+      0.624145
+    ],
+    "pixels": [
+      1551,
+      1152
+    ],
+    "image": "clips/69.png",
+    "href": "index.html#69",
+    "note": "SunFounder assembly sheet 2 · Head. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-eyes",
+      "face"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=2244.6,330.8,221.5,164.6",
+    "issues": [
+      "Q16"
+    ],
+    "parts": [
+      "US",
+      "AC-E",
+      "Screw-M2x10"
+    ]
+  },
+  {
+    "id": "70",
+    "title": "Ultrasound lead",
+    "group": "Head",
+    "page": 2,
+    "rect": [
+      2244.62,
+      495.38,
+      2466.15,
+      646.15
+    ],
+    "uv": [
+      0.799849,
+      0.624145,
+      0.878792,
+      0.814102
+    ],
+    "pixels": [
+      1551,
+      1056
+    ],
+    "image": "clips/70.png",
+    "href": "index.html#70",
+    "note": "SunFounder assembly sheet 2 · Head. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-eyes",
+      "digital",
+      "study-echo"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=2244.6,495.4,221.5,150.8",
+    "issues": [
+      "Q16"
+    ],
+    "parts": [
+      "US",
+      "FOUR",
+      "D0",
+      "D1"
+    ]
+  },
+  {
+    "id": "71",
+    "title": "Touch board & lead",
+    "group": "Head",
+    "page": 2,
+    "rect": [
+      2244.62,
+      646.15,
+      2466.15,
+      780.0
+    ],
+    "uv": [
+      0.799849,
+      0.814102,
+      0.878792,
+      0.982738
+    ],
+    "pixels": [
+      1551,
+      938
+    ],
+    "image": "clips/71.png",
+    "href": "index.html#71",
+    "note": "SunFounder assembly sheet 2 · Head. Select the sheet map to inspect surrounding parts.",
+    "related": [
+      "skin-touch",
+      "digital",
+      "face",
+      "study-echo"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=2244.6,646.1,221.5,133.9",
+    "issues": [
+      "Q15"
+    ],
+    "parts": [
+      "TOUCH",
+      "FOUR",
+      "D2",
+      "D3"
+    ]
+  },
+  {
+    "id": "72",
+    "title": "Digital header · GPIO 22, 27, 4, 17",
+    "group": "Head",
+    "page": 2,
+    "rect": [
+      2450.77,
+      49.23,
+      2792.31,
+      292.31
+    ],
+    "uv": [
+      0.87331,
+      0.062027,
+      0.995014,
+      0.368284
+    ],
+    "pixels": [
+      1551,
+      1104
+    ],
+    "image": "clips/72.png",
+    "href": "index.html#72",
+    "note": "Touch • yellow 22, green 27. Ultrasound • yellow 4, white 17. Each harness has red 3V3 and black GND. These are GPIO labels on DIGITAL. Disconnect power and trace the two yellow wires before moving plugs.",
+    "related": [
+      "digital",
+      "study-echo",
+      "70",
+      "71",
+      "skin-hat"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=2450.8,49.2,341.5,243.1",
+    "issues": [
+      "Q15",
+      "Q16"
+    ],
+    "parts": [
+      "US",
+      "TOUCH",
+      "D0",
+      "D1",
+      "D2",
+      "D3",
+      "3V3",
+      "GND",
+      "DIG"
+    ]
+  },
+  {
+    "id": "73",
+    "title": "Attach head to neck",
+    "group": "Head",
+    "page": 2,
+    "rect": [
+      2450.77,
+      292.31,
+      2792.31,
+      516.92
+    ],
+    "uv": [
+      0.87331,
+      0.368284,
+      0.995014,
+      0.651282
+    ],
+    "pixels": [
+      1551,
+      1020
+    ],
+    "image": "clips/73.png",
+    "href": "index.html#73",
+    "note": "SunFounder assembly sheet 2 · Head. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=2450.8,292.3,341.5,224.6",
+    "issues": [],
+    "parts": [
+      "HEAD"
+    ]
+  },
+  {
+    "id": "74",
+    "title": "Side cover & calibration link",
+    "group": "Head",
+    "page": 2,
+    "rect": [
+      2450.77,
+      516.92,
+      2792.31,
+      781.54
+    ],
+    "uv": [
+      0.87331,
+      0.651282,
+      0.995014,
+      0.984676
+    ],
+    "pixels": [
+      1551,
+      1202
+    ],
+    "image": "clips/74.png",
+    "href": "index.html#74",
+    "note": "SunFounder assembly sheet 2 · Head. Select the sheet map to inspect surrounding parts.",
+    "related": [],
+    "pdf": "manual.pdf#page=2&viewrect=2450.8,516.9,341.5,264.6",
+    "issues": [],
+    "parts": [
+      "HEAD"
+    ]
+  },
+  {
+    "id": "skin-hat",
+    "title": "Robot HAT 5",
+    "group": "Skins",
+    "page": 1,
+    "rect": [
+      420.0,
+      415.38,
+      552.31,
+      503.08
+    ],
+    "uv": [
+      0.149663,
+      0.523352,
+      0.19681,
+      0.633837
+    ],
+    "pixels": [
+      927,
+      615
+    ],
+    "image": "clips/skin-hat.png",
+    "href": "index.html#skin-hat",
+    "note": "Match the speaker end and the long headers before orienting an overlay. Use the perspective views to resolve which row a plug occupies.",
+    "related": [
+      "05",
+      "10",
+      "33",
+      "63",
+      "72"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=420.0,415.4,132.3,87.7",
+    "issues": [
+      "Q12",
+      "Q13"
+    ],
+    "parts": [
+      "HAT",
+      "A0",
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "ADC",
+      "UART",
+      "RST",
+      "USR",
+      "MOT",
+      "MCU",
+      "DRV",
+      "IND",
+      "PWR",
+      "AUDIO"
+    ]
+  },
+  {
+    "id": "skin-sound",
+    "title": "Sound direction board",
+    "group": "Skins",
+    "page": 1,
+    "rect": [
+      316.92,
+      415.38,
+      418.46,
+      503.08
+    ],
+    "uv": [
+      0.112933,
+      0.523352,
+      0.149115,
+      0.633837
+    ],
+    "pixels": [
+      712,
+      615
+    ],
+    "image": "clips/skin-sound.png",
+    "href": "index.html#skin-sound",
+    "note": "The board sits under the Pi. Mark the mounting holes and seven-pin edge before the stack hides them. Its sound bearing needs a measured zero relative to the body.",
+    "related": [
+      "01",
+      "02",
+      "06"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=316.9,415.4,101.5,87.7",
+    "issues": [
+      "Q14"
+    ],
+    "parts": [
+      "SND",
+      "MIC"
+    ]
+  },
+  {
+    "id": "skin-eyes",
+    "title": "Ultrasonic face",
+    "group": "Skins",
+    "page": 1,
+    "rect": [
+      458.46,
+      89.23,
+      536.92,
+      133.85
+    ],
+    "uv": [
+      0.163369,
+      0.112424,
+      0.191328,
+      0.168635
+    ],
+    "pixels": [
+      550,
+      313
+    ],
+    "image": "clips/skin-eyes.png",
+    "href": "index.html#skin-eyes",
+    "note": "The two circles belong to one ranging module. Draw one widening beam from the face and keep the two apertures distinct in the skin.",
+    "related": [
+      "69",
+      "70",
+      "72"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=458.5,89.2,78.5,44.6",
+    "issues": [],
+    "parts": [
+      "US"
+    ]
+  },
+  {
+    "id": "skin-rgb",
+    "title": "RGB strip",
+    "group": "Skins",
+    "page": 1,
+    "rect": [
+      452.31,
+      155.38,
+      541.54,
+      180.0
+    ],
+    "uv": [
+      0.161176,
+      0.195772,
+      0.192972,
+      0.226786
+    ],
+    "pixels": [
+      625,
+      173
+    ],
+    "image": "clips/skin-rgb.png",
+    "href": "index.html#skin-rgb",
+    "note": "Use the row of packages to register individual light locations. The drawing alone cannot tell you which end is pixel zero.",
+    "related": [
+      "35",
+      "36"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=452.3,155.4,89.2,24.6",
+    "issues": [
+      "Q17"
+    ],
+    "parts": [
+      "RGB",
+      "LED00",
+      "LED01",
+      "LED02",
+      "LED03",
+      "LED04",
+      "LED05",
+      "LED06",
+      "LED07",
+      "LED08",
+      "LED09",
+      "LED10"
+    ]
+  },
+  {
+    "id": "skin-touch",
+    "title": "Touch switch",
+    "group": "Skins",
+    "page": 1,
+    "rect": [
+      472.31,
+      201.54,
+      520.0,
+      247.69
+    ],
+    "uv": [
+      0.168303,
+      0.253922,
+      0.185297,
+      0.312073
+    ],
+    "pixels": [
+      334,
+      324
+    ],
+    "image": "clips/skin-touch.png",
+    "href": "index.html#skin-touch",
+    "note": "Track the connector edge to orient the two contact regions. Confirm their order with separate touch events before animating a stroke.",
+    "related": [
+      "71",
+      "72"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=472.3,201.5,47.7,46.2",
+    "issues": [],
+    "parts": [
+      "TOUCH"
+    ]
+  },
+  {
+    "id": "skin-imu",
+    "title": "6-DOF IMU",
+    "group": "Skins",
+    "page": 1,
+    "rect": [
+      475.38,
+      275.38,
+      518.46,
+      313.85
+    ],
+    "uv": [
+      0.169399,
+      0.346963,
+      0.184749,
+      0.395421
+    ],
+    "pixels": [
+      303,
+      270
+    ],
+    "image": "clips/skin-imu.png",
+    "href": "index.html#skin-imu",
+    "note": "Use the central component and screw pattern for orientation. Confirm axis signs experimentally before transferring rotation to Blender.",
+    "related": [
+      "37",
+      "39"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=475.4,275.4,43.1,38.5",
+    "issues": [],
+    "parts": [
+      "IMU"
+    ]
+  },
+  {
+    "id": "skin-camera",
+    "title": "Camera board",
+    "group": "Skins",
+    "page": 1,
+    "rect": [
+      475.38,
+      340.0,
+      518.46,
+      381.54
+    ],
+    "uv": [
+      0.169399,
+      0.428373,
+      0.184749,
+      0.480708
+    ],
+    "pixels": [
+      303,
+      291
+    ],
+    "image": "clips/skin-camera.png",
+    "href": "index.html#skin-camera",
+    "note": "Use the lens center as a landmark. A printed outline cannot establish focal length or the optical center in chassis coordinates.",
+    "related": [
+      "03",
+      "04",
+      "66",
+      "67"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=475.4,340.0,43.1,41.5",
+    "issues": [],
+    "parts": [
+      "CAM"
+    ]
+  },
+  {
+    "id": "inventory",
+    "title": "Complete kit inventory",
+    "group": "Tables",
+    "page": 1,
+    "rect": [
+      21.54,
+      21.54,
+      558.46,
+      775.38
+    ],
+    "uv": [
+      0.007675,
+      0.027137,
+      0.199003,
+      0.976923
+    ],
+    "pixels": [
+      1105,
+      1551
+    ],
+    "image": "clips/inventory.png",
+    "href": "index.html#inventory",
+    "note": "Start here when a letter identifies more than one part. Structural and acrylic plates have separate alphabets.",
+    "related": [
+      "plates",
+      "acrylic",
+      "hardware",
+      "leads"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=21.5,21.5,536.9,753.8",
+    "issues": [],
+    "parts": [
+      "SYS",
+      "Screw-M2x6",
+      "Screw-M2.5x6",
+      "Screw-M3x6",
+      "Screw-M3x12",
+      "Nut-M2",
+      "Nut-M3",
+      "Rivet-R2048",
+      "Rivet-R2056",
+      "Rivet-R3055",
+      "Rivet-R3090",
+      "Standoff-M2.5x8+6",
+      "LoopTape",
+      "CableTie",
+      "CableWrap",
+      "RedDotSticker",
+      "Screwdriver",
+      "Wrench"
+    ]
+  },
+  {
+    "id": "plates",
+    "title": "Structural plates A–Q",
+    "group": "Tables",
+    "page": 1,
+    "rect": [
+      30.77,
+      83.08,
+      453.85,
+      406.15
+    ],
+    "uv": [
+      0.010964,
+      0.10467,
+      0.161724,
+      0.511721
+    ],
+    "pixels": [
+      1551,
+      1184
+    ],
+    "image": "clips/plates.png",
+    "href": "index.html#plates",
+    "note": "Pair the repeated leg plates before placing rivets. Plate P encloses the camera above the two apertures in Q.",
+    "related": [
+      "14",
+      "67",
+      "68"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=30.8,83.1,423.1,323.1",
+    "issues": [],
+    "parts": [
+      "ST-A",
+      "ST-B",
+      "ST-C",
+      "ST-D",
+      "ST-E",
+      "ST-F",
+      "ST-G",
+      "ST-H",
+      "ST-I",
+      "ST-J",
+      "ST-K",
+      "ST-L",
+      "ST-M",
+      "ST-N",
+      "ST-O",
+      "ST-P",
+      "ST-Q"
+    ]
+  },
+  {
+    "id": "acrylic",
+    "title": "Acrylic parts and stand",
+    "group": "Tables",
+    "page": 1,
+    "rect": [
+      32.31,
+      406.15,
+      312.31,
+      590.77
+    ],
+    "uv": [
+      0.011513,
+      0.511721,
+      0.111288,
+      0.744322
+    ],
+    "pixels": [
+      1551,
+      1023
+    ],
+    "image": "clips/acrylic.png",
+    "href": "index.html#acrylic",
+    "note": "Acrylic A and B form the bench support. The same letters in the structural group identify different pieces.",
+    "related": [
+      "41",
+      "42",
+      "18"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=32.3,406.1,280.0,184.6",
+    "issues": [],
+    "parts": [
+      "AC-A",
+      "AC-B",
+      "AC-D",
+      "AC-E"
+    ]
+  },
+  {
+    "id": "hardware",
+    "title": "Hardware quantities",
+    "group": "Tables",
+    "page": 1,
+    "rect": [
+      26.15,
+      590.77,
+      313.85,
+      772.31
+    ],
+    "uv": [
+      0.00932,
+      0.744322,
+      0.111836,
+      0.973046
+    ],
+    "pixels": [
+      1551,
+      979
+    ],
+    "image": "clips/hardware.png",
+    "href": "index.html#hardware",
+    "note": "The inventory separates ten spring washers and four metal washers. Their symbols reappear at the neck pivots.",
+    "related": [
+      "51",
+      "55",
+      "61",
+      "64"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=26.1,590.8,287.7,181.5",
+    "issues": [],
+    "parts": [
+      "Screw-M1.5x3",
+      "Screw-M2x6",
+      "Screw-M2x10",
+      "Screw-M2.5x6",
+      "Screw-M3x6",
+      "Screw-M3x12",
+      "Nut-M2",
+      "Nut-M3",
+      "Washer-Spring",
+      "Washer-Metal",
+      "Rivet-R2048",
+      "Rivet-R2056",
+      "Rivet-R2655",
+      "Rivet-R3055",
+      "Rivet-R3090",
+      "Standoff-M2.5x8+6",
+      "Standoff-M2.5x20",
+      "Standoff-M2.5x30",
+      "Standoff-M3x11"
+    ]
+  },
+  {
+    "id": "leads",
+    "title": "Cable families",
+    "group": "Tables",
+    "page": 1,
+    "rect": [
+      310.77,
+      676.92,
+      553.85,
+      773.85
+    ],
+    "uv": [
+      0.11074,
+      0.852869,
+      0.197358,
+      0.974984
+    ],
+    "pixels": [
+      1551,
+      619
+    ],
+    "image": "clips/leads.png",
+    "href": "index.html#leads",
+    "note": "Compare the flat camera cable with the four- and seven-pin bundles. Equal conductor counts do not establish electrical compatibility.",
+    "related": [
+      "01",
+      "04",
+      "36",
+      "37",
+      "66",
+      "72"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=310.8,676.9,243.1,96.9",
+    "issues": [],
+    "parts": [
+      "SEVEN",
+      "FOUR"
+    ]
+  },
+  {
+    "id": "digital",
+    "title": "Digital header close-up",
+    "group": "Views",
+    "page": 2,
+    "rect": [
+      2587.69,
+      66.15,
+      2787.69,
+      267.69
+    ],
+    "uv": [
+      0.922101,
+      0.083349,
+      0.993369,
+      0.337271
+    ],
+    "pixels": [
+      1401,
+      1411
+    ],
+    "image": "clips/digital.png",
+    "href": "index.html#digital",
+    "note": "Read the label strip in the pictured orientation. The two red leads belong on 3V3. Trace each yellow wire to its own module before connecting.",
+    "related": [
+      "72",
+      "70",
+      "71",
+      "skin-hat"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=2587.7,66.2,200.0,201.5",
+    "issues": [
+      "Q15",
+      "Q16"
+    ],
+    "parts": [
+      "D0",
+      "D1",
+      "D2",
+      "D3",
+      "3V3",
+      "GND"
+    ]
+  },
+  {
+    "id": "power",
+    "title": "Stack, pack and power",
+    "group": "Views",
+    "page": 1,
+    "rect": [
+      1130.77,
+      53.85,
+      1658.46,
+      776.92
+    ],
+    "uv": [
+      0.40294,
+      0.067842,
+      0.590978,
+      0.978861
+    ],
+    "pixels": [
+      1133,
+      1551
+    ],
+    "image": "clips/power.png",
+    "href": "index.html#power",
+    "note": "The view follows the seven-pin lead beneath the stack, battery restraint, pack connector and USB-C activation. Keep cable access in the Blender model.",
+    "related": [
+      "01",
+      "06",
+      "10",
+      "11"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=1130.8,53.9,527.7,723.1",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "legs",
+    "title": "All leg signal routes",
+    "group": "Views",
+    "page": 2,
+    "rect": [
+      23.08,
+      364.62,
+      550.77,
+      780.0
+    ],
+    "uv": [
+      0.008223,
+      0.459386,
+      0.196262,
+      0.982738
+    ],
+    "pixels": [
+      1551,
+      1222
+    ],
+    "image": "clips/legs.png",
+    "href": "index.html#legs",
+    "note": "Follow the two four-channel groups from each joint to the PWM row. The gaps in the numbering accommodate the head and tail.",
+    "related": [
+      "32",
+      "33",
+      "34",
+      "63"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=23.1,364.6,527.7,415.4",
+    "issues": [
+      "Q9"
+    ],
+    "parts": [
+      "SER",
+      "front_left_leg_a",
+      "front_left_leg_b",
+      "front_left_acrylic",
+      "front_right_leg_a",
+      "front_right_leg_b",
+      "front_right_acrylic",
+      "back_left_leg_a",
+      "back_left_leg_b",
+      "back_left_acrylic",
+      "back_right_leg_a",
+      "back_right_leg_b",
+      "back_right_acrylic"
+    ]
+  },
+  {
+    "id": "neck",
+    "title": "Neck assembly in context",
+    "group": "Views",
+    "page": 2,
+    "rect": [
+      1687.69,
+      49.23,
+      2221.54,
+      781.54
+    ],
+    "uv": [
+      0.601394,
+      0.062027,
+      0.791625,
+      0.984676
+    ],
+    "pixels": [
+      1131,
+      1551
+    ],
+    "image": "clips/neck.png",
+    "href": "index.html#neck",
+    "note": "Compare the pivot washers, three-servo stack and cable exits together. Use the assembled P4/P6/P5 view for final routing.",
+    "related": [
+      "55",
+      "61",
+      "63",
+      "64"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1687.7,49.2,533.8,732.3",
+    "issues": [],
+    "parts": [
+      "N1",
+      "N2",
+      "N3"
+    ]
+  },
+  {
+    "id": "face",
+    "title": "Exploded head and cable routes",
+    "group": "Views",
+    "page": 2,
+    "rect": [
+      2243.08,
+      49.23,
+      2792.31,
+      781.54
+    ],
+    "uv": [
+      0.7993,
+      0.062027,
+      0.995014,
+      0.984676
+    ],
+    "pixels": [
+      1164,
+      1551
+    ],
+    "image": "clips/face.png",
+    "href": "index.html#face",
+    "note": "Trace the camera ribbon, range module and touch board separately before the face is enclosed.",
+    "related": [
+      "66",
+      "69",
+      "71",
+      "72"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=2243.1,49.2,549.2,732.3",
+    "issues": [
+      "Q6"
+    ],
+    "parts": [
+      "HEAD"
+    ]
+  },
+  {
+    "id": "stack",
+    "title": "Two computing platforms",
+    "group": "Views",
+    "page": 1,
+    "rect": [
+      578.46,
+      52.31,
+      1118.46,
+      778.46
+    ],
+    "uv": [
+      0.20613,
+      0.065904,
+      0.398554,
+      0.9808
+    ],
+    "pixels": [
+      1154,
+      1551
+    ],
+    "image": "clips/stack.png",
+    "href": "index.html#stack",
+    "note": "The left branch is for Zero 2 W. The right branch separates Pi 5 and Pi 3/4 camera cable details before both rejoin at step 6.",
+    "related": [
+      "01-zero",
+      "03",
+      "04",
+      "06"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=578.5,52.3,540.0,726.2",
+    "issues": [
+      "Q1",
+      "Q3",
+      "Q21"
+    ],
+    "parts": [
+      "FPC",
+      "PI3",
+      "PI5"
+    ]
+  },
+  {
+    "id": "study-echo",
+    "title": "Two yellow leads, two different jobs",
+    "group": "Studies",
+    "page": 2,
+    "rect": [
+      2481.54,
+      50.77,
+      2789.23,
+      269.23
+    ],
+    "uv": [
+      0.884274,
+      0.063965,
+      0.993917,
+      0.339209
+    ],
+    "pixels": [
+      1551,
+      1102
+    ],
+    "image": "clips/study-echo.png",
+    "href": "index.html#study-echo",
+    "note": "The head has two independent four-wire harnesses. Pair the yellow beside green with the touch board and the yellow beside white with ultrasound. A poster can highlight each physical wire when its channel reports. A missing echo should leave the range unknown.",
+    "related": [
+      "digital",
+      "70",
+      "71",
+      "72"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=2481.5,50.8,307.7,218.5",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "study-under",
+    "title": "The microphone board disappears",
+    "group": "Studies",
+    "page": 1,
+    "rect": [
+      850.77,
+      56.92,
+      1113.85,
+      353.85
+    ],
+    "uv": [
+      0.303164,
+      0.071719,
+      0.396909,
+      0.445818
+    ],
+    "pixels": [
+      1374,
+      1551
+    ],
+    "image": "clips/study-under.png",
+    "href": "index.html#study-under",
+    "note": "The carrier plate hides the sound board beneath the computer. Preserve a cutaway view and mark the seven-pin route. Compare a known sound bearing at two head yaws to test whether the reference belongs to the body or head.",
+    "related": [
+      "skin-sound",
+      "01",
+      "06"
+    ],
+    "pdf": "manual.pdf#page=1&viewrect=850.8,56.9,263.1,296.9",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "study-body",
+    "title": "A witness for body movement",
+    "group": "Studies",
+    "page": 2,
+    "rect": [
+      576.92,
+      350.77,
+      812.31,
+      775.38
+    ],
+    "uv": [
+      0.205581,
+      0.441941,
+      0.289459,
+      0.976923
+    ],
+    "pixels": [
+      861,
+      1551
+    ],
+    "image": "clips/study-body.png",
+    "href": "index.html#study-body",
+    "note": "The IMU mounts to the chassis. Compare a stationary interval with a commanded look for evidence of vibration. The gyro can reveal body rotation but cannot directly measure the neck angle.",
+    "related": [
+      "37",
+      "39",
+      "skin-imu"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=576.9,350.8,235.4,424.6",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "study-pixels",
+    "title": "Give every chest light an address",
+    "group": "Studies",
+    "page": 2,
+    "rect": [
+      575.38,
+      49.23,
+      809.23,
+      346.15
+    ],
+    "uv": [
+      0.205033,
+      0.062027,
+      0.288362,
+      0.436126
+    ],
+    "pixels": [
+      1222,
+      1551
+    ],
+    "image": "clips/study-pixels.png",
+    "href": "index.html#study-pixels",
+    "note": "The bar is a useful registration target. Illuminate one pixel at a time and match the observed order to the CAD positions. Record misses and glare as well as successes. Verify connector orientation first.",
+    "related": [
+      "35",
+      "36",
+      "skin-rgb"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=575.4,49.2,233.9,296.9",
+    "issues": [],
+    "parts": [
+      "PIX"
+    ]
+  },
+  {
+    "id": "study-zero",
+    "title": "Why P5 appears so often",
+    "group": "Studies",
+    "page": 2,
+    "rect": [
+      1126.15,
+      49.23,
+      1686.15,
+      778.46
+    ],
+    "uv": [
+      0.401295,
+      0.062027,
+      0.600846,
+      0.9808
+    ],
+    "pixels": [
+      1191,
+      1551
+    ],
+    "image": "clips/study-zero.png",
+    "href": "index.html#study-zero",
+    "note": "P5 appears repeatedly during assembly and zeroing. The final harness in step 63 uses three separate PWM outputs. Keep the assembly reference pose separate from measured trim and operational limits.",
+    "related": [
+      "11",
+      "44",
+      "52",
+      "58",
+      "63"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1126.2,49.2,560.0,729.2",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "study-pivot",
+    "title": "A washer can change the experiment",
+    "group": "Studies",
+    "page": 2,
+    "rect": [
+      1398.46,
+      256.92,
+      1684.62,
+      778.46
+    ],
+    "uv": [
+      0.498329,
+      0.323703,
+      0.600298,
+      0.9808
+    ],
+    "pixels": [
+      851,
+      1551
+    ],
+    "image": "clips/study-pivot.png",
+    "href": "index.html#study-pivot",
+    "note": "The drawing explicitly distinguishes spring hardware from pivot washers. If a joint sticks, compare the stack at each bearing with the matching view before changing servo gains. This is an inspection lead, not a diagnosis.",
+    "related": [
+      "51",
+      "54",
+      "55",
+      "61",
+      "64"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1398.5,256.9,286.2,521.5",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "study-lens",
+    "title": "Two ends of one camera cable",
+    "group": "Studies",
+    "page": 2,
+    "rect": [
+      1981.54,
+      561.54,
+      2444.62,
+      773.85
+    ],
+    "uv": [
+      0.706104,
+      0.707494,
+      0.871117,
+      0.974984
+    ],
+    "pixels": [
+      1551,
+      712
+    ],
+    "image": "clips/study-lens.png",
+    "href": "index.html#study-lens",
+    "note": "Follow the flexible ribbon from the camera latch back to the host-specific connector. If no camera enumerates, inspect both ends with power disconnected. The four digital signal pins serve other instruments.",
+    "related": [
+      "stack",
+      "03",
+      "04",
+      "66",
+      "67"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=1981.5,561.5,463.1,212.3",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "study-support",
+    "title": "A repeatable bench frame",
+    "group": "Studies",
+    "page": 2,
+    "rect": [
+      832.31,
+      212.31,
+      1096.92,
+      624.62
+    ],
+    "uv": [
+      0.296585,
+      0.267491,
+      0.390879,
+      0.786966
+    ],
+    "pixels": [
+      996,
+      1551
+    ],
+    "image": "clips/study-support.png",
+    "href": "index.html#study-support",
+    "note": "Use the acrylic stand to repeat a camera viewpoint while the leg joints are clear. Register the stand corners as reference points and compare successive poses. A repeatable pose still needs a measured scale.",
+    "related": [
+      "acrylic",
+      "41",
+      "42"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=832.3,212.3,264.6,412.3",
+    "issues": [],
+    "parts": []
+  },
+  {
+    "id": "study-tail",
+    "title": "The twelfth actuator",
+    "group": "Studies",
+    "page": 2,
+    "rect": [
+      270.77,
+      180.0,
+      546.15,
+      364.62
+    ],
+    "uv": [
+      0.096486,
+      0.226786,
+      0.194617,
+      0.459386
+    ],
+    "pixels": [
+      1551,
+      1040
+    ],
+    "image": "clips/study-tail.png",
+    "href": "index.html#study-tail",
+    "note": "The tail occupies P9 between leg channels. Include it in any whole-body receipt stream. A mark on the tip could give an external camera a visible timing witness when commanded motion is compared with video.",
+    "related": [
+      "12",
+      "13",
+      "32",
+      "legs"
+    ],
+    "pdf": "manual.pdf#page=2&viewrect=270.8,180.0,275.4,184.6",
+    "issues": [],
+    "parts": []
+  }
+]

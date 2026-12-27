@@ -1,0 +1,376 @@
+term,part
+3V3,3V3
+4-pin wire,FOUR
+6-DOF IMU,IMU
+7-pin wire,SEVEN
+A0,A0
+A1,A1
+A2,A2
+A3,A3
+A4,A4
+AC-A,AC-A
+AC-B,AC-B
+AC-D,AC-D
+AC-E,AC-E
+ADC,A0
+ADC,A1
+ADC,A2
+ADC,A3
+ADC,A4
+ADC,ADC
+ADC Header,ADC
+ARM,ARM
+Accelerometer,IMU
+Acrylic Plate A,AC-A
+Acrylic Plate B,AC-B
+Acrylic Plate D,AC-D
+Acrylic Plate E,AC-E
+Acrylic stand,STAND
+Activity LED,PWR
+Analog 0,A0
+Analog 1,A1
+Analog 2,A2
+Analog 3,A3
+Analog 4,A4
+Assembly Stand,STAND
+BAT,BAT
+BODY,BODY
+Back Left A,back_left_leg_a
+Back Left B,back_left_leg_b
+Back Left Foot,back_left_acrylic
+Back Right A,back_right_leg_a
+Back Right B,back_right_leg_b
+Back Right Foot,back_right_acrylic
+Battery,BAT
+Battery LED,PWR
+Battery pack,BAT
+Board Spacer,SP
+Body,BODY
+CAM,CAM
+CSI,CAM
+CSI,CSI
+CSI,FFC
+CSI,PI4
+CSI Connector,CSI
+Cable Tie,CableTie
+Cable Wrap,CableWrap
+CableTie,CableTie
+CableWrap,CableWrap
+Camera,CAM
+Camera Module,CAM
+Camera ribbon,FFC
+Charge LED,PWR
+Chassis,BODY
+Chest LED,PIX
+Chest LED 0,LED00
+Chest LED 1,LED01
+Chest LED 10,LED10
+Chest LED 2,LED02
+Chest LED 3,LED03
+Chest LED 4,LED04
+Chest LED 5,LED05
+Chest LED 6,LED06
+Chest LED 7,LED07
+Chest LED 8,LED08
+Chest LED 9,LED09
+Copper standoff,Standoff-M3x11
+D0,D0
+D1,D1
+D2,D2
+D3,D3
+DIG,DIG
+DIGITAL,DIG
+DRV,DRV
+Digital Header,DIG
+Dual Touch,TOUCH
+Ears,SND
+Echo,D0
+Eyes,US
+FFC,FFC
+FFC Cable,FFC
+FOUR,FOUR
+FPC,FPC
+FPC Cable,FPC
+Flex cable,FPC
+Four-pin Wire,FOUR
+Front Left A,front_left_leg_a
+Front Left B,front_left_leg_b
+Front Left Foot,front_left_acrylic
+Front Right A,front_right_leg_a
+Front Right B,front_right_leg_b
+Front Right Foot,front_right_acrylic
+GND,GND
+GPIO,GPIO
+GPIO 17,D0
+GPIO 22,D3
+GPIO 27,D2
+GPIO 4,D1
+GPIO Header,GPIO
+GPIO17,D0
+GPIO22,D3
+GPIO27,D2
+GPIO4,D1
+GPIO6,SND
+Gyroscope,IMU
+HAT,HAT
+HEAD,HEAD
+Head,HEAD
+Head unit,HEAD
+I2C,I2C
+I2C,IMU
+I2C,PI4
+I2C Socket,I2C
+IMU,IMU
+IMU Connector,JST
+IND,IND
+Inductor,IND
+JST,JST
+LED00,LED00
+LED01,LED01
+LED02,LED02
+LED03,LED03
+LED04,LED04
+LED05,LED05
+LED06,LED06
+LED07,LED07
+LED08,LED08
+LED09,LED09
+LED10,LED10
+Leg servo P0,P0
+Leg servo P1,P1
+Leg servo P10,P10
+Leg servo P11,P11
+Leg servo P2,P2
+Leg servo P3,P3
+Leg servo P7,P7
+Leg servo P8,P8
+Little Wonder,SYS
+Loop Tape,LoopTape
+LoopTape,LoopTape
+M1.5x3 Screw,Screw-M1.5x3
+M2 Nut,Nut-M2
+M2.5x20 Standoff,Standoff-M2.5x20
+M2.5x30 Standoff,Standoff-M2.5x30
+M2.5x6 Screw,Screw-M2.5x6
+M2.5x8+6 Standoff,Standoff-M2.5x8+6
+M2x10 Screw,Screw-M2x10
+M2x6 Screw,Screw-M2x6
+M3 Nut,Nut-M3
+M3x11 Standoff,Standoff-M3x11
+M3x12 Screw,Screw-M3x12
+M3x6 Screw,Screw-M3x6
+MCU,MCU
+MIC,MIC
+MOT,MOT
+Metal Washer,Washer-Metal
+Microcontroller,MCU
+Microphone,MIC
+Microphone array,MIC
+Motor Driver,DRV
+Motor Socket,MOT
+N1,N1
+N2,N2
+N3,N3
+Neck 1,N1
+Neck 2,N2
+Neck 3,N3
+Nut-M2,Nut-M2
+Nut-M3,Nut-M3
+OV5647,CAM
+P0,P0
+P1,P1
+P10,P10
+P11,P11
+P2,P2
+P3,P3
+P4,P4
+P5,P5
+P6,P6
+P7,P7
+P8,P8
+P9,P9
+P9,TAIL
+PI3,PI3
+PI4,PI4
+PI5,PI5
+PIX,PIX
+PWM,PWM
+PWM Header,PWM
+PWR,PWR
+Pi 3,PI3
+Pi 4,PI4
+Pi 5,PI5
+PiDog V2,SYS
+Pitch servo P5,P5
+Plate A,ST-A
+Plate B,ST-B
+Plate C,ST-C
+Plate D,ST-D
+Plate E,ST-E
+Plate F,ST-F
+Plate G,ST-G
+Plate H,ST-H
+Plate I,ST-I
+Plate J,ST-J
+Plate K,ST-K
+Plate L,ST-L
+Plate M,ST-M
+Plate N,ST-N
+Plate O,ST-O
+Plate P,ST-P
+Plate Q,ST-Q
+Power LED,PWR
+Power Switch,SW
+R2048 Rivet,Rivet-R2048
+R2056 Rivet,Rivet-R2056
+R2655 Rivet,Rivet-R2655
+R3055 Rivet,Rivet-R3055
+R3090 Rivet,Rivet-R3090
+RGB,RGB
+RGB Board,RGB
+RGB Pixel,PIX
+RGB strip,RGB
+RST,RST
+Rangefinder,US
+Raspberry Pi 3,PI3
+Raspberry Pi 4,PI4
+Raspberry Pi 5,PI5
+Red Dot Sticker,RedDotSticker
+RedDotSticker,RedDotSticker
+Reset Button,RST
+Rivet-R2048,Rivet-R2048
+Rivet-R2056,Rivet-R2056
+Rivet-R2655,Rivet-R2655
+Rivet-R3055,Rivet-R3055
+Rivet-R3090,Rivet-R3090
+Robot HAT,HAT
+Robot HAT 5,HAT
+Roll servo P6,P6
+SBC,PI4
+SER,SER
+SEVEN,SEVEN
+SH3001,IMU
+SND,SND
+SP,SP
+SPI,SPI
+SPI Header,SPI
+SPI0,SND
+SPK,SPK
+ST-A,ST-A
+ST-B,ST-B
+ST-C,ST-C
+ST-D,ST-D
+ST-E,ST-E
+ST-F,ST-F
+ST-G,ST-G
+ST-H,ST-H
+ST-I,ST-I
+ST-J,ST-J
+ST-K,ST-K
+ST-L,ST-L
+ST-M,ST-M
+ST-N,ST-N
+ST-O,ST-O
+ST-P,ST-P
+ST-Q,ST-Q
+STAND,STAND
+SW,SW
+SYS,SYS
+Screw-M1.5x3,Screw-M1.5x3
+Screw-M2.5x6,Screw-M2.5x6
+Screw-M2x10,Screw-M2x10
+Screw-M2x6,Screw-M2x6
+Screw-M3x12,Screw-M3x12
+Screw-M3x6,Screw-M3x6
+Screwdriver,Screwdriver
+Self-tapping screw,Screw-M1.5x3
+Servo,SER
+Servo Arm,ARM
+Servo horn,ARM
+Servomotor,SER
+Seven-pin Wire,SEVEN
+Sonar,US
+Sound Direction Sensor,SND
+Sound Processor,TR
+Sound board,SND
+Speaker,SPK
+Speaker cone,SPK
+Speaker port,SPK
+Speaker rim,SPK
+Spring Washer,Washer-Spring
+Standoff-M2.5x20,Standoff-M2.5x20
+Standoff-M2.5x30,Standoff-M2.5x30
+Standoff-M2.5x8+6,Standoff-M2.5x8+6
+Standoff-M3x11,Standoff-M3x11
+Status LED,PWR
+Structural Plate A,ST-A
+Structural Plate B,ST-B
+Structural Plate C,ST-C
+Structural Plate D,ST-D
+Structural Plate E,ST-E
+Structural Plate F,ST-F
+Structural Plate G,ST-G
+Structural Plate H,ST-H
+Structural Plate I,ST-I
+Structural Plate J,ST-J
+Structural Plate K,ST-K
+Structural Plate L,ST-L
+Structural Plate M,ST-M
+Structural Plate N,ST-N
+Structural Plate O,ST-O
+Structural Plate P,ST-P
+Structural Plate Q,ST-Q
+SunFounder PiDog,SYS
+TAIL,TAIL
+TOUCH,TOUCH
+TR,TR
+TR16F064B,TR
+TTP223,TOUCH
+Tail,TAIL
+Tail link,TAIL
+Tail servo P9,P9
+Touch L,D2
+Touch R,D3
+Touch Switch Module,TOUCH
+Touch Touch L,D2
+Touch Touch R,D3
+Touch sensor,TOUCH
+Trigger,D1
+UART,UART
+UART Header,UART
+US,US
+USB,USB
+USB-C,USB
+USR,USR
+Ultrasonic Echo,D0
+Ultrasonic Module,US
+Ultrasonic Trigger,D1
+User Button,USR
+User LED,PWR
+Washer-Metal,Washer-Metal
+Washer-Spring,Washer-Spring
+Wrench,Wrench
+Yaw servo P4,P4
+ZERO,ZERO
+ZERO Button,ZERO
+ZERO2,ZERO2
+Zero 2 W,ZERO2
+back_left_acrylic,back_left_acrylic
+back_left_leg_a,back_left_leg_a
+back_left_leg_b,back_left_leg_b
+back_right_acrylic,back_right_acrylic
+back_right_leg_a,back_right_leg_a
+back_right_leg_b,back_right_leg_b
+front_left_acrylic,front_left_acrylic
+front_left_leg_a,front_left_leg_a
+front_left_leg_b,front_left_leg_b
+front_right_acrylic,front_right_acrylic
+front_right_leg_a,front_right_leg_a
+front_right_leg_b,front_right_leg_b
+HAT Microphone,AUDIO
+Capture,AUDIO
+Audio input,AUDIO
+AUDIO,AUDIO
+Array Microphone,MIC
+0x74,RGB
+I2C light board,RGB

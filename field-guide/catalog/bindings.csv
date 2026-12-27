@@ -1,0 +1,306 @@
+object,bone,part,status
+6-DOF IMU - provisional vertical PCB,base_link,IMU,candidate
+ADC_0_0_base,base_link,ADC,detail
+ADC_0_0_pin,base_link,ADC,detail
+ADC_0_1_base,base_link,ADC,detail
+ADC_0_1_pin,base_link,ADC,detail
+ADC_0_2_base,base_link,ADC,detail
+ADC_0_2_pin,base_link,ADC,detail
+ADC_1_0_base,base_link,ADC,detail
+ADC_1_0_pin,base_link,ADC,detail
+ADC_1_1_base,base_link,ADC,detail
+ADC_1_1_pin,base_link,ADC,detail
+ADC_1_2_base,base_link,ADC,detail
+ADC_1_2_pin,base_link,ADC,detail
+ADC_2_0_base,base_link,ADC,detail
+ADC_2_0_pin,base_link,ADC,detail
+ADC_2_1_base,base_link,ADC,detail
+ADC_2_1_pin,base_link,ADC,detail
+ADC_2_2_base,base_link,ADC,detail
+ADC_2_2_pin,base_link,ADC,detail
+ADC_3_0_base,base_link,ADC,detail
+ADC_3_0_pin,base_link,ADC,detail
+ADC_3_1_base,base_link,ADC,detail
+ADC_3_1_pin,base_link,ADC,detail
+ADC_3_2_base,base_link,ADC,detail
+ADC_3_2_pin,base_link,ADC,detail
+back_left_acrylic | acrylic,back_left_leg_b_to_a,back_left_acrylic,reference
+back_left_leg_a | leg_a,back_left_leg_b_to_a,back_left_leg_a,reference
+back_left_leg_b | leg_b,body_to_back_left_leg_b,back_left_leg_b,reference
+back_right_acrylic | acrylic,back_right_leg_b_to_a,back_right_acrylic,reference
+back_right_leg_a | leg_a,back_right_leg_b_to_a,back_right_leg_a,reference
+back_right_leg_b | leg_b,body_to_back_right_leg_b,back_right_leg_b,reference
+Battery_housing,base_link,BAT,detail
+Battery_LED_1,base_link,PWR,marker
+Battery_LED_2,base_link,PWR,marker
+Battery_socket,base_link,BAT,detail
+body | body,base_link,BODY,reference
+Charge_LED,base_link,PWR,marker
+Digital_0_0_base,base_link,DIG,detail
+Digital_0_0_pin,base_link,DIG,detail
+Digital_0_1_base,base_link,DIG,detail
+Digital_0_1_pin,base_link,DIG,detail
+Digital_0_2_base,base_link,DIG,detail
+Digital_0_2_pin,base_link,DIG,detail
+Digital_1_0_base,base_link,DIG,detail
+Digital_1_0_pin,base_link,DIG,detail
+Digital_1_1_base,base_link,DIG,detail
+Digital_1_1_pin,base_link,DIG,detail
+Digital_1_2_base,base_link,DIG,detail
+Digital_1_2_pin,base_link,DIG,detail
+Digital_2_0_base,base_link,DIG,detail
+Digital_2_0_pin,base_link,DIG,detail
+Digital_2_1_base,base_link,DIG,detail
+Digital_2_1_pin,base_link,DIG,detail
+Digital_2_2_base,base_link,DIG,detail
+Digital_2_2_pin,base_link,DIG,detail
+Digital_3_0_base,base_link,DIG,detail
+Digital_3_0_pin,base_link,DIG,detail
+Digital_3_1_base,base_link,DIG,detail
+Digital_3_1_pin,base_link,DIG,detail
+Digital_3_2_base,base_link,DIG,detail
+Digital_3_2_pin,base_link,DIG,detail
+Driver,base_link,DRV,detail
+eyes | eyes,neck3_to_motor_11,US,candidate
+front_left_acrylic | acrylic,front_left_leg_b_to_a,front_left_acrylic,reference
+front_left_leg_a | leg_a,front_left_leg_b_to_a,front_left_leg_a,reference
+front_left_leg_b | leg_b,body_to_front_left_leg_b,front_left_leg_b,reference
+front_right_acrylic | acrylic,front_right_leg_b_to_a,front_right_acrylic,reference
+front_right_leg_a | leg_a,front_right_leg_b_to_a,front_right_leg_a,reference
+front_right_leg_b | leg_b,body_to_front_right_leg_b,front_right_leg_b,reference
+GPIO socket envelope (provisional),base_link,GPIO,detail
+GPIO_0_0,base_link,GPIO,detail
+GPIO_0_1,base_link,GPIO,detail
+GPIO_0_10,base_link,GPIO,detail
+GPIO_0_11,base_link,GPIO,detail
+GPIO_0_12,base_link,GPIO,detail
+GPIO_0_13,base_link,GPIO,detail
+GPIO_0_14,base_link,GPIO,detail
+GPIO_0_15,base_link,GPIO,detail
+GPIO_0_16,base_link,GPIO,detail
+GPIO_0_17,base_link,GPIO,detail
+GPIO_0_18,base_link,GPIO,detail
+GPIO_0_19,base_link,GPIO,detail
+GPIO_0_2,base_link,GPIO,detail
+GPIO_0_3,base_link,GPIO,detail
+GPIO_0_4,base_link,GPIO,detail
+GPIO_0_5,base_link,GPIO,detail
+GPIO_0_6,base_link,GPIO,detail
+GPIO_0_7,base_link,GPIO,detail
+GPIO_0_8,base_link,GPIO,detail
+GPIO_0_9,base_link,GPIO,detail
+GPIO_1_0,base_link,GPIO,detail
+GPIO_1_1,base_link,GPIO,detail
+GPIO_1_10,base_link,GPIO,detail
+GPIO_1_11,base_link,GPIO,detail
+GPIO_1_12,base_link,GPIO,detail
+GPIO_1_13,base_link,GPIO,detail
+GPIO_1_14,base_link,GPIO,detail
+GPIO_1_15,base_link,GPIO,detail
+GPIO_1_16,base_link,GPIO,detail
+GPIO_1_17,base_link,GPIO,detail
+GPIO_1_18,base_link,GPIO,detail
+GPIO_1_19,base_link,GPIO,detail
+GPIO_1_2,base_link,GPIO,detail
+GPIO_1_3,base_link,GPIO,detail
+GPIO_1_4,base_link,GPIO,detail
+GPIO_1_5,base_link,GPIO,detail
+GPIO_1_6,base_link,GPIO,detail
+GPIO_1_7,base_link,GPIO,detail
+GPIO_1_8,base_link,GPIO,detail
+GPIO_1_9,base_link,GPIO,detail
+HAT BAT1 candidate,,PWR,marker
+HAT BAT2 candidate,,PWR,marker
+HAT CHG candidate,,PWR,marker
+HAT PWR candidate,,PWR,marker
+HAT USER candidate,,PWR,marker
+HAT_PWR_UNCALIBRATED,,PWR,marker
+head | head,neck3_to_motor_11,HEAD,reference
+I2C_housing,base_link,I2C,detail
+I2C_socket,base_link,I2C,detail
+IMU J1 - provisional SH1.0 connector,,JST,candidate
+IMU J2 - provisional SH1.0 connector,,JST,candidate
+IMU_SH3001 envelope,,IMU,candidate
+Inductor050,base_link,IND,detail
+Inductor1040,base_link,IND,detail
+Lower spacer 8mm,base_link,SP,candidate
+Lower spacer 8mm.001,base_link,SP,candidate
+Lower spacer 8mm.002,base_link,SP,candidate
+Lower spacer 8mm.003,base_link,SP,candidate
+MARK_HAT_BAT1,,PWR,marker
+MARK_HAT_BAT2,,PWR,marker
+MARK_HAT_CHG,,PWR,marker
+MARK_HAT_MSTA,base_link,PWR,marker
+MARK_HAT_PWR,base_link,PWR,marker
+MARK_HAT_USR,,PWR,marker
+MARK_IMU_PWR,,PWR,marker
+MARK_PI_ACT,base_link,PWR,marker
+MARK_PI_ETH_G,base_link,PWR,marker
+MARK_PI_ETH_Y,base_link,PWR,marker
+MARK_PI_PWR,base_link,PWR,marker
+MARK_RGB_00,base_link,LED00,marker
+MARK_RGB_01,base_link,LED01,marker
+MARK_RGB_02,base_link,LED02,marker
+MARK_RGB_03,base_link,LED03,marker
+MARK_RGB_04,base_link,LED04,marker
+MARK_RGB_05,base_link,LED05,marker
+MARK_RGB_06,base_link,LED06,marker
+MARK_RGB_07,base_link,LED07,marker
+MARK_RGB_08,base_link,LED08,marker
+MARK_RGB_09,base_link,LED09,marker
+MARK_RGB_10,base_link,LED10,marker
+MARK_SOUND_G,,PWR,marker
+MARK_SOUND_R,,PWR,marker
+MCU,base_link,MCU,reference
+Motor1_housing,base_link,MOT,detail
+Motor1_socket,base_link,MOT,detail
+Motor2_housing,base_link,MOT,detail
+Motor2_socket,base_link,MOT,detail
+Motor3_housing,base_link,MOT,detail
+Motor3_socket,base_link,MOT,detail
+Motor4_housing,base_link,MOT,detail
+Motor4_socket,base_link,MOT,detail
+motor_0 | motor,body_to_back_right_leg_b,SER,candidate
+motor_1 | motor,back_right_leg_b_to_a,SER,candidate
+motor_10 | motor,neck2_to_motor_10,SER,candidate
+motor_11 | motor,neck3_to_motor_11,SER,candidate
+motor_2 | motor,body_to_front_right_leg_b,SER,candidate
+motor_3 | motor,front_right_leg_b_to_a,SER,candidate
+motor_4 | motor,body_to_back_left_leg_b,SER,candidate
+motor_5 | motor,back_left_leg_b_to_a,SER,candidate
+motor_6 | motor,body_to_front_left_leg_b,SER,candidate
+motor_7 | motor,front_left_leg_b_to_a,SER,candidate
+motor_8 | motor,base_link,P9,candidate
+motor_9 | motor,neck1_to_motor_9,SER,candidate
+neck1 | neck1,base_link,N1,reference
+neck2 | neck2,neck1_to_motor_9,N2,reference
+neck3 | neck3,neck2_to_motor_10,N3,reference
+PCB,base_link,HAT,candidate
+Pi ACT candidate,,PWR,marker
+Pi PWR candidate,,PWR,marker
+PowerSwitch,base_link,SW,detail
+PWM1_0_0_base,base_link,PWM,detail
+PWM1_0_0_pin,base_link,PWM,detail
+PWM1_0_1_base,base_link,PWM,detail
+PWM1_0_1_pin,base_link,PWM,detail
+PWM1_0_2_base,base_link,PWM,detail
+PWM1_0_2_pin,base_link,PWM,detail
+PWM1_1_0_base,base_link,PWM,detail
+PWM1_1_0_pin,base_link,PWM,detail
+PWM1_1_1_base,base_link,PWM,detail
+PWM1_1_1_pin,base_link,PWM,detail
+PWM1_1_2_base,base_link,PWM,detail
+PWM1_1_2_pin,base_link,PWM,detail
+PWM1_2_0_base,base_link,PWM,detail
+PWM1_2_0_pin,base_link,PWM,detail
+PWM1_2_1_base,base_link,PWM,detail
+PWM1_2_1_pin,base_link,PWM,detail
+PWM1_2_2_base,base_link,PWM,detail
+PWM1_2_2_pin,base_link,PWM,detail
+PWM1_3_0_base,base_link,PWM,detail
+PWM1_3_0_pin,base_link,PWM,detail
+PWM1_3_1_base,base_link,PWM,detail
+PWM1_3_1_pin,base_link,PWM,detail
+PWM1_3_2_base,base_link,PWM,detail
+PWM1_3_2_pin,base_link,PWM,detail
+PWM2_0_0_base,base_link,PWM,detail
+PWM2_0_0_pin,base_link,PWM,detail
+PWM2_0_1_base,base_link,PWM,detail
+PWM2_0_1_pin,base_link,PWM,detail
+PWM2_0_2_base,base_link,PWM,detail
+PWM2_0_2_pin,base_link,PWM,detail
+PWM2_1_0_base,base_link,PWM,detail
+PWM2_1_0_pin,base_link,PWM,detail
+PWM2_1_1_base,base_link,PWM,detail
+PWM2_1_1_pin,base_link,PWM,detail
+PWM2_1_2_base,base_link,PWM,detail
+PWM2_1_2_pin,base_link,PWM,detail
+PWM2_2_0_base,base_link,PWM,detail
+PWM2_2_0_pin,base_link,PWM,detail
+PWM2_2_1_base,base_link,PWM,detail
+PWM2_2_1_pin,base_link,PWM,detail
+PWM2_2_2_base,base_link,PWM,detail
+PWM2_2_2_pin,base_link,PWM,detail
+PWM2_3_0_base,base_link,PWM,detail
+PWM2_3_0_pin,base_link,PWM,detail
+PWM2_3_1_base,base_link,PWM,detail
+PWM2_3_1_pin,base_link,PWM,detail
+PWM2_3_2_base,base_link,PWM,detail
+PWM2_3_2_pin,base_link,PWM,detail
+PWM3_0_0_base,base_link,PWM,detail
+PWM3_0_0_pin,base_link,PWM,detail
+PWM3_0_1_base,base_link,PWM,detail
+PWM3_0_1_pin,base_link,PWM,detail
+PWM3_0_2_base,base_link,PWM,detail
+PWM3_0_2_pin,base_link,PWM,detail
+PWM3_1_0_base,base_link,PWM,detail
+PWM3_1_0_pin,base_link,PWM,detail
+PWM3_1_1_base,base_link,PWM,detail
+PWM3_1_1_pin,base_link,PWM,detail
+PWM3_1_2_base,base_link,PWM,detail
+PWM3_1_2_pin,base_link,PWM,detail
+PWM3_2_0_base,base_link,PWM,detail
+PWM3_2_0_pin,base_link,PWM,detail
+PWM3_2_1_base,base_link,PWM,detail
+PWM3_2_1_pin,base_link,PWM,detail
+PWM3_2_2_base,base_link,PWM,detail
+PWM3_2_2_pin,base_link,PWM,detail
+PWM3_3_0_base,base_link,PWM,detail
+PWM3_3_0_pin,base_link,PWM,detail
+PWM3_3_1_base,base_link,PWM,detail
+PWM3_3_1_pin,base_link,PWM,detail
+PWM3_3_2_base,base_link,PWM,detail
+PWM3_3_2_pin,base_link,PWM,detail
+RGB chest candidate 01,,PIX,marker
+RGB chest candidate 02,,PIX,marker
+RGB chest candidate 03,,PIX,marker
+RGB chest candidate 04,,PIX,marker
+RGB chest candidate 05,,PIX,marker
+RGB chest candidate 06,,PIX,marker
+RGB chest candidate 07,,PIX,marker
+RGB chest candidate 08,,PIX,marker
+RGB chest candidate 09,,PIX,marker
+RGB chest candidate 10,,PIX,marker
+RGB chest candidate 11,,PIX,marker
+RST,base_link,RST,reference
+RST_cap,base_link,RST,detail
+Sound Direction Sensor - provisional longitudinal PCB,base_link,SND,candidate
+Sound J1 - provisional 7-pin connector,,SND,candidate
+Sound U1 - provisional controller,,TR,candidate
+SOUND_MK1 - provisional microphone envelope,,MIC,candidate
+SOUND_MK2 - provisional microphone envelope,,MIC,candidate
+SOUND_MK3 - provisional microphone envelope,,MIC,candidate
+Speaker,base_link,SPK,detail
+Speaker_cone,base_link,SPK,detail
+Speaker_dustcap,base_link,SPK,detail
+Speaker_rim,base_link,SPK,detail
+SpeakerPort_housing,base_link,SPK,detail
+SpeakerPort_socket,base_link,SPK,detail
+SPI_0,base_link,SPI,detail
+SPI_1,base_link,SPI,detail
+SPI_2,base_link,SPI,detail
+SPI_3,base_link,SPI,detail
+SPI_4,base_link,SPI,detail
+SPI_5,base_link,SPI,detail
+SPI_6,base_link,SPI,detail
+tail | tail,motor_8_to_tail,TAIL,reference
+UART_I2C_0,base_link,UART,detail
+UART_I2C_1,base_link,UART,detail
+UART_I2C_2,base_link,UART,detail
+UART_I2C_3,base_link,UART,detail
+UART_I2C_4,base_link,UART,detail
+UART_I2C_5,base_link,UART,detail
+UART_I2C_6,base_link,UART,detail
+UART_I2C_7,base_link,UART,detail
+Upper spacer 20mm,base_link,SP,candidate
+Upper spacer 20mm.001,base_link,SP,candidate
+Upper spacer 20mm.002,base_link,SP,candidate
+Upper spacer 20mm.003,base_link,SP,candidate
+USB_C,base_link,USB,detail
+User_LED,base_link,PWR,marker
+USR,base_link,USR,reference
+USR_cap,base_link,USR,detail
+WS2812_housing,base_link,RGB,detail
+WS2812_socket,base_link,RGB,detail
+ZERO,base_link,ZERO,reference
+ZERO_cap,base_link,ZERO,detail
