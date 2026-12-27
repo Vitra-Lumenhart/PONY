@@ -1,12 +1,14 @@
 # PiDog V2 | Engineering field guide
 
-**Release 02** · Reference build **Raspberry Pi 4 / Robot HAT 5** · Source review **26 December 2026**
+**Release 03** · Reference build **Raspberry Pi 4 / Robot HAT 5** · Source review **26 December 2026**
 
 [Symptoms](diagnostics.md) · [Parts](parts.md) · [Drawings](atlas/README.md) · [Blender](catalog/README.md) · [Poster crosswalk](catalog/posters.csv) · [Machine entry point](manifest.json)
 
 Choose an observation, then follow the signal to the appropriate instrument. Each record separates the first check from the evidence needed to close it. The reference build and its engineering associations are maintained by PONY. SunFounder supplies the linked operating procedures.
 
 ## Illustrated repairs
+
+**Writing a report?** Start with the [authoring instructions and stylesheet](repair/field.css). Follow the three diagnostic decisions from raw I/O to a single channel, then repeat the original test. [Worked example](repair/head-wires.html)
 
 [Four loose head wires](visuals/README.md#four-loose-head-wires) · [Image register](visuals/README.md) · [Visual addresses](visuals/map.json)
 

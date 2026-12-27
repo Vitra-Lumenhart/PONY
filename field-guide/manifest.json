@@ -1,6 +1,6 @@
 {
   "schema": "pony.field-guide.v1",
-  "revision": "02",
+  "revision": "03",
   "reviewed": "2026-12-26",
   "scope": "PiDog V2, Pi 4, Robot HAT 5",
   "start": "README.md",
@@ -32,5 +32,6 @@
   "links": "Join part.faq and part.context to issue.id. Use issue.regions with atlas.id. Only faq indicates direct relevance. Neither relation diagnoses a fault.",
   "visuals": "visuals/map.json",
   "visual_viewer": "visuals/index.html",
-  "example": "repair/head-wires.html"
+  "example": "repair/head-wires.html",
+  "authoring": "repair/field.css"
 }

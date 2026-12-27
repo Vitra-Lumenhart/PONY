@@ -1,0 +1,84 @@
+/*
+ WHITE FANG OBSERVATORY   /   Little Wonder   /   Instrumentation & control
+ Field report authoring instructions • read before composing a case.
+
+ Start at ../manifest.json. Resolve the question in catalog/catalog.json
+ using terms, aliases and parts. Join part.faq to diagnostics and distinguish
+ context from direct evidence. Follow part.atlas into atlas/atlas.json for
+ sheet and region. Use visuals/map.json → by_id[part or Q number] → views[key].
+ Check board revision, image hash and orientation. xywh is measured from the
+ top left in fractions of source dimensions. Show context before a crop.
+ Link each numbered figure to source. If the figure changes, use the section
+ and withhold the crop. Empty results call for an assembly drawing or an
+ explicitly labeled schematic. Never invent a pin assignment from a color.
+
+ Write for an amateur artificer. Alternate PiDog V2 and Little Wonder for
+ the same machine. Describe what the instrument does. Give one observable
+ reason for each action. Keep measured, expected and unknown distinct.
+ Keep private hostnames and logs out of shared examples.
+
+ HALF-SPLITTING • three successive decisions, one variable per test
+ Trace stimulus → transducer → harness → I/O → driver → display. For each
+ level choose the accessible boundary nearest the middle of the surviving
+ chain. Record stimulus, expected result, actual result and both branches.
+ A valid signal moves the search downstream. An absent signal moves it
+ upstream only after verifying the stimulus, reference and test instrument.
+ An ambiguous test leaves both hypotheses open. Never guess a result.
+
+ I    SYSTEM. Reproduce the symptom under known conditions. Compare raw I/O
+      with the reported value. If raw data tracks the stimulus, inspect the
+      software path. Otherwise isolate the field circuit. An exposed lead
+      takes priority over live testing. Use existing evidence or isolate power.
+ II   SUBSYSTEM. Bisect the chosen half. Compare driver output with transport
+      input, or trace sensor terminals to the connector. Check shared supply
+      and return before declaring two failed instruments. Isolate all power
+      and unplug both ends for continuity. Do not bridge live pins.
+ III  CHANNEL. Bisect the remaining interval at a terminal or message field.
+      Test one channel against its documented function. Correct only a proven
+      discrepancy. If unresolved, specify the next discriminating observation.
+      Stop early if isolated. Three levels do not guarantee a diagnosis.
+
+ Close the loop by repeating the original stimulus through the entire chain.
+ Include a negative control, pass criterion, failure route and restoration
+ state. Keep an unperformed test marked pending. Never claim a physical repair
+ from a software receipt. Leave one owner per instrument.
+
+ HTML order: header, h1, .abstract, aside for isolation, main with three h2
+ decisions, footer with sources. Put figure.wrap before its paragraph, give
+ it a stable id and descriptive alt, and cite Fig. n in reading order.
+ Use .wide for a full-width drawing or table. Use real text for signals.
+ For a portable copy inline this CSS, embed verified images and expand links.
+*/
+:root{--ink:#14292e;--sea:#102125;--mint:#a1dfcf;--rose:#efb9a6;--copper:#904936;--paper:#faf8f2;--rule:#c7d2cc}
+*{box-sizing:border-box}
+html{background:var(--sea);color:var(--ink);padding:clamp(0px,3vw,48px)}
+body{margin:auto;max-width:1120px;background:var(--paper);padding:0 5% 2em;counter-reset:fig;font:18px/1.52 Georgia,serif}
+header,footer,figcaption,aside,table,small,.decision{font:500 .82em/1.5 system-ui,sans-serif}
+header{margin:0 -5.56% 2em;padding:1.5em 5.56%;background:#193236;color:var(--mint);border-top:4px solid var(--rose);letter-spacing:.13em;font:600 13px/1.6 monospace}
+header b{color:var(--rose)}
+h1,h2,h3{line-height:1.1;break-after:avoid;text-wrap:balance}
+h1{font-size:clamp(2rem,4.4vw,3.6rem);letter-spacing:-.035em;margin:.45em 0}
+h2{clear:both;border-top:2px solid var(--copper);padding-top:.55em;color:var(--copper);font-size:1.36em;margin:1.2em 0 .55em}
+h2:first-child{margin-top:0}
+p{margin:.65em 0;orphans:3;widows:3}
+.abstract{font-size:1.15em;max-width:80ch}
+aside,.decision{padding:1em;border-left:4px solid var(--copper);background:#f3e6df;break-inside:avoid;margin:1.2em 0}
+.decision{background:#e2efea;border-color:#257366}
+main{columns:2 22em;column-gap:2.5em;column-rule:1px solid var(--rule)}
+figure,table,article{break-inside:avoid}
+figure{counter-increment:fig;margin:1em 0}
+.wrap,article figure{float:right;width:43%;margin:.25em 0 .6em 1em}
+.wide{column-span:all;clear:both}
+img{display:block;width:100%;background:white}
+figcaption{padding:.5em 0;border-bottom:1px solid var(--rule);font-size:.72em}
+figcaption:before{content:"Fig. " counter(fig) "  ";font-weight:800;color:var(--copper)}
+a{color:#00625c;text-underline-offset:.16em;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;text-align:left;margin:1em 0;font-variant-numeric:tabular-nums}
+th,td{padding:.48em;border-bottom:1px solid var(--rule)}
+th{background:var(--sea);color:var(--mint)}
+.sig td{background:#ffedaa}.red td{background:#f6d7d4}.gnd td{background:#dbe1e0}
+article{display:flow-root}
+footer{clear:both;border-top:1px solid var(--copper);margin-top:2em;padding-top:1em}
+@media(max-width:600px){html{padding:0}body{font-size:16px}main{columns:1}table{font-size:12px}td,th{padding:.3em}.wrap{width:46%}}
+@page{margin:16mm}
+@media print{html,body{background:white;padding:0;font-size:10pt}header{margin:0 0 1em;color:var(--ink);background:white}header b{color:var(--copper)}main{columns:2}h1{font-size:26pt}a{color:inherit}img{max-height:52mm;object-fit:contain}}
