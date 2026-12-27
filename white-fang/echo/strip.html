@@ -3,6 +3,27 @@
 #echoStrip .slots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:10px 0}
 #echoStrip strong{font:600 clamp(16px,3vw,28px) monospace;color:#f1c3af;display:block}
 #echoStrip progress{display:block;width:100%;accent-color:#85d9c5;height:9px;margin:6px 0}
+/* echo-layout */
+#echoStrip,#senses,#wf-scan,article>*{min-width:0;overflow-wrap:anywhere}
+#echoStrip{line-height:1.55}
+#echoStrip .slots{grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr))}
+#echoStrip strong{font-size:clamp(17px,2vw,26px);line-height:1.45}
+#senses .sf>*,#echoStrip .slots>*{min-width:0}
+#senses .sf canvas{height:auto;aspect-ratio:320/144;box-sizing:border-box}
+#senses output{position:static;line-height:1.55;min-height:3.1em;white-space:normal}
+#senses canvas[data-frame=held]{outline:1px solid #e6ae94}
+#senses h2,#senses p,#echoStrip span{line-height:1.5}
+#stage .tag{max-width:calc(97% - clamp(99px,20%,174px) - 28px);white-space:normal}
+#stage #note{max-width:54%;font-size:12px}
+#stage #inset small{white-space:normal;width:100%;box-sizing:border-box}
+#wf-scan .meters{flex-wrap:wrap}
+#wf-scan .meters div{min-width:min(118px,100%)}
+@media(max-width:520px){
+ #senses .sf{grid-template-columns:minmax(0,1fr)}
+ #stage .tag{display:none}
+ #stage #note{left:6px;bottom:6px;padding:5px}
+ #stage #inset{width:37%}
+}
 </style><b>ULTRASOUND　 /　 LAST LOOK BY COMMANDED YAW</b>
 <div class="slots"></div><span class="now">Waiting for the head feed…</span>　·　<a style="color:#f4bfad" href="/acoustic">Acoustic bench ↗</a>　·　<a style="color:#99dfcf" href="https://docs.sunfounder.com/projects/pidog/en/latest/_shared/component/cpn_ultrasonic_module.html">T / R diagram ↗</a>
 <script>

@@ -10,11 +10,14 @@ canvas{display:block;width:100%}#dial{max-width:420px;margin:auto}button{border-
 button[aria-pressed=true]{background:#a4e4d1;color:#102426}output{color:#ffbea5;font:16px monospace}
 input{accent-color:#f2b59b;max-width:100%}.channel{background:#102125;margin:10px 0;padding:10px}
 .channel canvas{height:48px}label{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px}#status{padding:8px;color:#ffccab} @media(max-width:780px){.grid{grid-template-columns:1fr}}
+.grid>section{min-width:0;overflow-wrap:anywhere}
+#beamRange{color:#a4e4d1}#bearing,#beamRange{display:block;line-height:1.6}
+.channel label{max-width:100%}input[type=range]{min-width:0}
 </style><body><!-- NAV --><main><small>WHITE FANG　 /　 ACOUSTIC LOCALIZATION</small>
 <h1>Where did that sound begin?</h1>
-<p>Clap near Little Wonder. The collar processor reports a bearing. Compare it with three arrival times in the mixer below.</p>
-<section><small>01　 /　 PIDOG · LIVE SPI</small><p><output id="bearing">Checking the head feed…</output></p>
-<a href="/perspective">Return to PiDog POV</a>　·　<a href="https://docs.sunfounder.com/projects/pidog/en/latest/hardware/cpn_sound_direction.html">Sensor reference ↗</a></section>
+<p>The collar listens for direction. The head measures distance along its gaze. These readings can come from different objects.</p>
+<section><small>01　 /　 PIDOG · COLLAR BEARING</small><p><output id="bearing">Checking the head feed…</output></p>
+<small>ULTRASOUND　 /　 HEAD BEAM</small><p><output id="beamRange">Waiting for echo…</output></p><a href="/perspective">Return to PiDog POV</a>　·　<a href="https://docs.sunfounder.com/projects/pidog/en/latest/hardware/cpn_sound_direction.html">Sensor reference ↗</a></section>
 <div class="grid"><section><small>02　 /　 TIME DIFFERENCE OF ARRIVAL</small><canvas id="dial" width="480" height="480"></canvas>
 <output id="estimate"></output><p id="lags"></p>
 <label>Array side, cm <input id="spacing" type="number" min="3" max="40" value="12"></label>
@@ -110,10 +113,11 @@ $('demo').onclick=()=>begin(false);$('capture').onclick=()=>begin(true);$('stop'
 $('monitor').onchange=async()=>{if(!ac&&mode==='demo'){await begin(false);if(ac)$('monitor').checked=true}};
 window.addEventListener('pagehide',closeAll);
 async function poll(){
- let msg='Head feed offline';
+ let msg='Head feed offline', beam='Head feed offline';
  try{let s=await (await fetch('/v1/head?t='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(2000)})).json();
+ if(s.live)beam=Number.isFinite(s.cm)?s.cm.toFixed(1)+' cm · '+(Number.isFinite(s.yaw)?s.yaw+'° commanded':'between looks'):'No consistent echo';
  if(s.live)msg=s.bearing&&s.age+s.time-s.bearing.time<5?s.bearing.deg+'° clockwise from front · '+(s.age+s.time-s.bearing.time).toFixed(1)+' s ago':s.sound||'Direction unavailable'
- }catch{}$('bearing').textContent=msg;setTimeout(poll,450)
+ }catch{}$('beamRange').textContent=beam;$('bearing').textContent=msg;setTimeout(poll,450)
 }
 poll();render();setInterval(render,100)
 </script></body></html>

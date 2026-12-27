@@ -37,3 +37,11 @@ install.py extends a White Fang gateway with an existing perspective route, sens
 Run python3 test.py with Node installed for synthetic checks. The demos and tests require no raw recordings.
 
 For two existing SSH hosts, relay-example.sh illustrates the relay configuration. Set ROBOT_HOST, OBSERVATORY_HOST, HEAD_DIR and RECEIVER_DIR for your installation. The receiving host must already run the White Fang Senses receiver. The direct loopback version works independently.
+
+## Display refresh
+
+The [range poster](strip.html) and [acoustic bench](acoustic.html) share the read-only head feed. The distance alongside the collar bearing describes the current ultrasonic beam. A sound source can be elsewhere. Browser capture and generated signals use the mixer independently of the robot.
+
+For a gateway already running Echo and Senses, run `python3 refresh.py` in this directory on the gateway host. This backs up and updates three display files, verifies the served pages and restores the originals on verification failure. Reload the browser. No motion, sensor or relay restart is needed. Run it again after reinstalling an older POV renderer.
+
+Each Field Notes tile keeps its last complete image in browser memory until replaced or reloaded. **Held** gives the time since the browser accepted that image. The brightness caption returns with a fresh frame. An empty tile means the session has yet to receive a usable image. Run `node test-camera.js` for synthetic failure and recovery checks.
