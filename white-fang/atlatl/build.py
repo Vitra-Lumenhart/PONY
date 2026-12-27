@@ -17,6 +17,9 @@ css=(root/'style.css').read_text()+navcss
 js=(root/'art.js').read_text()
 for i,r in enumerate(rows,1):
     short,title,guest,repo,color,q,hero,caption,detail,why,ask,test=map(escape,r)
+    companion,=[p for p in (root/'directives').glob(f'{i:02}-*/VITRA.md')]
+    question,_,intent=companion.read_text().split('\n## ',1)[1].splitlines()[:3]
+    assert question.endswith('?') and intent
     page=f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{title} · White Fang</title>
 <style>:root{{--accent:#{color}}}{css}</style>
 <header class="wf-nav"><div class="brand">WHITE FANG <span>/ OPTICAL LABORATORY</span></div><nav>{links}</nav>{row(i)}</header>
@@ -26,6 +29,7 @@ for i,r in enumerate(rows,1):
 <canvas id="hero" width="2000" height="1000" role="img" aria-label="{caption}">{caption}</canvas><p>{caption}</p></article>
 <aside><article><div class="cap"><h2>{detail}</h2></div><canvas id="chart" width="800" height="430" role="img" aria-label="{why}">{why}</canvas><p>{why}</p></article>
 <article class="trial"><small>PROPOSED EXPERIMENT</small><p>{test}</p></article></aside></section>
+<div class="arc"><div><small>VITRA’S QUESTION &nbsp; / &nbsp; {i:02}</small><h2>{escape(question)}</h2></div><p>{escape(intent)}</p></div>
 <footer><div><small>AN OPEN QUESTION &nbsp; / &nbsp; {guest}</small><h2>{ask}</h2></div><a href="/atlatl/{i%12+1:02}.html">Next · {rows[i%12][1]} →</a></footer>
 <div class="note">Independent concept study &nbsp; · &nbsp; Illustrative data only &nbsp; · &nbsp; No live inputs or physical commands</div></main>
 <script>const N={i},accent='#{color}';{js}</script></html>"""
