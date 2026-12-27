@@ -8,7 +8,7 @@ Explore the SunFounder PiDog V2 from your own computer. Preview head movement, a
 
 ![Projected locations for the same eleven chest LEDs under two mounting assumptions. Circles show the vertical board and crosses show the tilted board.](docs/chest-projection.svg)
 
-## [White Fang · Echo and acoustic direction](white-fang/echo/)
+## [White Fang · Cloarks Optical Instrument](white-fang/coi/)\n\nReplay synthetic LED motion or an NV12 recording in C. Compare independent photo, illumination and centroid sampling rates.\n\n## [White Fang · Echo and acoustic direction](white-fang/echo/)
 
 Follow a moving head’s ultrasonic range or try three-microphone delay estimation with synthetic sound. The stock collar reports a bearing. Live three-track mixing needs a separate compatible audio input.
 
