@@ -10,6 +10,8 @@ Explore the SunFounder PiDog V2 from your own computer. Preview head movement, a
 
 ## [PiDog V2 field guide](field-guide/)
 
+[Illustrated head wiring repair](field-guide/visuals/README.md#four-loose-head-wires) · [Manufacturer image addresses](field-guide/visuals/map.json)
+
 Start with a [symptom](field-guide/diagnostics.md), a [part or port](field-guide/catalog/parts.csv), or an [assembly step](field-guide/atlas/README.md). For example, [an ultrasonic return of −1](field-guide/diagnostics.md#q16) leads to the two signal wires, the matching drawing and the manufacturer’s test. [Machine-readable entry point](field-guide/manifest.json).
 
 ## Habitat · PiDog and Cloarks

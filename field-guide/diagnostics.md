@@ -224,6 +224,8 @@ Check SPI availability before opening the direction driver. With power off inspe
 
 ## Q15
 
+[Illustrated repair • four loose head wires](visuals/README.md#four-loose-head-wires)
+
 **No touch event**
 
 Observe each input separately. The contact indication is active low. Trace each lead with power disconnected.
@@ -237,6 +239,8 @@ Observe each input separately. The contact indication is active low. Trace each 
 [SunFounder Q15](https://docs.sunfounder.com/projects/pidog/en/latest/faq.html#q15-why-doesn-t-the-touch-sensor-respond) · [Technical reference](https://docs.sunfounder.com/projects/pidog/en/latest/hardware/cpn_dual_touch.html)
 
 ## Q16
+
+[Illustrated repair • four loose head wires](visuals/README.md#four-loose-head-wires)
 
 **Missing ultrasonic range**
 

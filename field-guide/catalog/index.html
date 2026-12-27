@@ -14,10 +14,11 @@ function showList(){
  $('counter').textContent=rows.length+' records';$('items').innerHTML=rows.map(r=>'<a href="#'+r.id+'" class="'+(r.id===key?'active':'')+'"><small>'+r.id+'</small>'+r.name+'</a>').join('')
 }
 let key;
+function visual(k){return links(a('../visuals/index.html#'+k,'Manufacturer views ↗')+(['D0','D1','D2','D3','HAT','DIG','TOUCH','US','Q15','Q16','GND','3V3'].includes(k)?a('../repair/head-wires.html','Four-wire repair ↗'):''))}
 function show(){
  key=decodeURIComponent(location.hash.slice(1))||'SYS';let r=d.parts[key],idx=key.slice(2),p=d.posters[idx];showList();
  let z=d.diagnostics[key];if(z){
- $('detail').innerHTML='<small>SERVICE REFERENCE　 /　'+key+'</small><h1>'+z.title+'</h1>'+card('<strong>First check</strong><p>'+z.check+'</p>')+card('<strong>Evidence to retain</strong><p>'+z.acceptance+'</p>')+'<p>Disconnect power before moving plugs. Use one active driver per device.</p>'+links(a(z.source,'SunFounder '+key+' ↗')+a(z.reference,'Technical reference ↗'))+'<h2>Parts and channels</h2>'+links(z.parts.map(item).join(''))+'<h2>Assembly</h2>'+links(z.regions.map(j=>a(d.atlas[j].href,j+' · '+d.atlas[j].title)).join(''))+'<h2>All diagnostic routes</h2>'+links(Object.values(d.diagnostics).map(x=>a('#'+x.id,x.id+' · '+x.title)).join(''));return}
+ $('detail').innerHTML='<small>SERVICE REFERENCE　 /　'+key+'</small><h1>'+z.title+'</h1>'+visual(key)+card('<strong>First check</strong><p>'+z.check+'</p>')+card('<strong>Evidence to retain</strong><p>'+z.acceptance+'</p>')+'<p>Disconnect power before moving plugs. Use one active driver per device.</p>'+links(a(z.source,'SunFounder '+key+' ↗')+a(z.reference,'Technical reference ↗'))+'<h2>Parts and channels</h2>'+links(z.parts.map(item).join(''))+'<h2>Assembly</h2>'+links(z.regions.map(j=>a(d.atlas[j].href,j+' · '+d.atlas[j].title)).join(''))+'<h2>All diagnostic routes</h2>'+links(Object.values(d.diagnostics).map(x=>a('#'+x.id,x.id+' · '+x.title)).join(''));return}
  if(key.startsWith('AT')&&p){
  $('detail').innerHTML='<small>ATLATL / '+idx+'</small><h1>'+p.title+'</h1><p>'+p.question+'</p>'+card('<strong>'+p.decision+'</strong><p>'+p.test+'</p>')+links(a(p.directive,'Lab & recipient')+a(p.arc,'Decision rule')+a(p.guest,'Guest reference')+a('#AT'+p.handoff,'Follow → '+p.handoff))+'<h2>Relevant records</h2>'+links(targets(idx).map(x=>item(x.id)).join(''))+'<h2>All posters</h2>'+links(entries.map(([i,x])=>a('#AT'+i,i+' '+x.title)).join(''));return}
  if(!r){$('detail').innerHTML=a('#SYS','Return to the PiDog build');return}
@@ -26,7 +27,7 @@ function show(){
  card('<strong>'+r.kind+'　 ·　 '+(r.qty??'—')+'</strong>　'+r.basis+'<p>'+[r.interface.trim(),r.aliases.split(';').join(' · '),r.parent?item(r.parent):''].filter(Boolean).join('　/　')+'</p>')+
  '<h2>Service references</h2>'+links([...r.faq,...r.context].map(k=>a('#'+k,k+' · '+d.diagnostics[k].title+(r.context.includes(k)?' (context)':''))).join(''))+
  (draw?a(r.address,'<img alt="Assembly reference" src="../atlas/clips/'+r.atlas[0]+'.png">'):'')+
- '<h2>Assembly references</h2>'+links(r.atlas.map(i=>a(d.atlas[i].href,'#'+i+' '+d.atlas[i].title)).join(''))+(draw?'':'<small>Assembly atlas · sheet '+d.atlas[r.atlas[0]].page+'</small>')+
+ visual(key)+'<h2>Assembly references</h2>'+links(r.atlas.map(i=>a(d.atlas[i].href,'#'+i+' '+d.atlas[i].title)).join(''))+(draw?'':'<small>Assembly atlas · sheet '+d.atlas[r.atlas[0]].page+'</small>')+
  (children.length?'<h2>Related records</h2>'+links(children.map(x=>item(x.id)).join('')):'')+
  '<h2>Blender · '+objs.length+' references</h2>'+(objs.length?'<details '+(objs.length<8?'open':'')+'><summary>Object / parent bone / association</summary><table>'+objs.map(o=>'<tr><td>'+o.object+'</td><td>'+(o.bone||'—')+'</td><td>'+o.status+'</td></tr>').join('')+'</table></details>':'<small>No separate object assigned in the reference model.</small>')+
  '<h2>Poster experiments</h2>'+r.posters.map(i=>card(a('#AT'+i,i+'　'+d.posters[i].title)+'<p>'+d.posters[i].test+'</p>')).join('')+'<h2>Related source · PONY</h2>'+links(r.code.map(c=>a(c,c.split('/').at(-1))).join(''))}

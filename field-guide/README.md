@@ -6,6 +6,12 @@
 
 Choose an observation, then follow the signal to the appropriate instrument. Each record separates the first check from the evidence needed to close it. The reference build and its engineering associations are maintained by PONY. SunFounder supplies the linked operating procedures.
 
+## Illustrated repairs
+
+[Four loose head wires](visuals/README.md#four-loose-head-wires) · [Image register](visuals/README.md) · [Visual addresses](visuals/map.json)
+
+Open `repair/head-wires.html` after extracting the repository. The catalog links to the visual viewer by part or FAQ number. Manufacturer figures load from SunFounder when online.
+
 ## Quick reference
 
 | Observation | Check | Evidence |
